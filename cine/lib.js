@@ -75,5 +75,26 @@
   } });
 
 
-  window.LIB = { backdrop, room, view, wall, table };
+  const MORN = { sky: [[0, '#5d8ad6'], [0.5, '#f6c690'], [1, '#ffeec4']], hill: ['#a8ab84', '#6f8c5c'], forest: '#5f7f68', walls: ['#d3ae94', '#b08f7a'], roof: '#85504f', grass: ['#86ad5f', '#52804c'] };
+  const robL = (E, st) => E.layer({ z: -300, w: 1000, h: 1100, draw: (c, w, h, t) => { const blink = (t % 4.3) > 4.15;
+    C.lit(c, { cx: 85, cy: 130, w: 640, h: 660 }, x => C.robbieChair(x, { x: 0, y: 260, s: st.s || 1, flip: true, wheel: st.wheel || 0, breath: Math.sin(t * 1.3), blink, expr: st.expr || 'calm', look: st.look || [1, -0.1] }), { dir: -1, light: 'rgba(255,196,120,.14)' }); } });
+  const uniL = (E, st, z = -350) => E.layer({ z, w: 1300, h: 1300, draw: (c, w, h, t) => { const s = st.s || 0.8;
+    C.lit(c, { cx: 70 * s, cy: 560 - 395 * s, w: 1000 * s + 100, h: 800 * s + 140 }, x => C.unicorn(x, { x: 0, y: 560, s, t, horn: st.horn || 'silver', lower: st.lower || 0, tilt: st.tilt || 0, blink: (t % 3.7) > 3.55, look: st.look, noGlow: true }), { dir: 1, light: 'rgba(255,230,190,.2)' }); C.unicornGlow(c, { x: 0, y: 560, s, t, horn: st.horn || 'silver', lower: st.lower || 0, tilt: st.tilt || 0 }); } });
+  const roomBase = E => { backdrop(E, MORN); const R = room(E, { wx: -150, wall: ['#2d1d33', '#3d2a3a'], bleed: 'rgba(255,200,125,.6)' });
+    E.layer({ z: -690, w: 1500, h: 700, y: 520, add: true, opacity: 0.55, draw: (c) => { c.save(); c.scale(1, 0.18); K.glow(c, -150, 0, 520, 'rgba(255,220,150,.8)'); c.restore(); } });
+    E.layer({ z: -500, w: 1600, h: 2400, add: true, opacity: 0.26, draw: (c) => { c.fillStyle = K.vgrad(c, -700, 900, [[0, 'rgba(255,214,150,0)'], [0.3, 'rgba(255,214,150,.5)'], [1, 'rgba(255,214,150,0)']]); c.beginPath(); c.moveTo(-350, -600); c.lineTo(200, -600); c.lineTo(500, 900); c.lineTo(-600, 900); c.closePath(); c.fill(); } });
+    E.motes({ z: [-450, 300], x: [-500, 500], y: [-600, 500], n: 90, size: 9, vy: 5, alpha: 0.85, color: '#ffe8bd', sway: 20, seed: 51 }); return R; };
+
+  function shelfBase(E) {
+    E.layer({ z: -900, w: 1500, h: 2800, draw: (c, w, h) => { c.fillStyle = K.vgrad(c, -h / 2, h / 2, [[0, '#2a1f35'], [1, '#3a2830']]); c.fillRect(-w / 2, -h / 2, w, h); c.fillStyle = K.vgrad(c, 449, 1400, [[0, '#4a3226'], [1, '#22150f']]); c.fillRect(-w / 2, 449, w, 950); c.fillStyle = '#5a3a2a'; c.fillRect(-w / 2, 436, w, 14); } });
+    E.layer({ z: -700, w: 900, h: 2600, y: -300, draw: (c, w, h) => { c.fillStyle = '#4a3020'; c.fillRect(-380, -1250, 760, 1500); c.fillStyle = '#2c1c14'; c.fillRect(-350, -1220, 700, 1440); const r = rng(7);
+      for (let row = 0; row < 7; row++) { const y = -1200 + row * 205; let x = -340; while (x < 320) { const bw = 26 + r() * 26, bh = 120 + r() * 60, col = ['#8a3a3a', '#3a5a8a', '#6a8a4a', '#8a6a3a', '#5a3a6a', '#3a6a6a'][Math.floor(r() * 6)];
+          c.fillStyle = col; c.fillRect(x, y + 190 - bh, bw, bh); c.fillStyle = 'rgba(255,230,160,.5)'; c.fillRect(x + 4, y + 190 - bh + 14, bw - 8, 5); c.fillRect(x + 4, y + 190 - 22, bw - 8, 4); x += bw + 2; }
+        c.fillStyle = '#6a4630'; c.fillRect(-360, y + 190, 720, 14); } c.fillStyle = 'rgba(255,255,255,.04)'; for (let i = 0; i < 60; i++) c.fillRect(-340 + r() * 680, -1200 + r() * 1400, 3, 3); } });
+    const bookGlow = E.layer({ z: -690, w: 700, h: 700, y: -690, x: 120, add: true, opacity: 0, draw: (c) => { K.glow(c, 0, 0, 300, 'rgba(255,214,120,.85)'); } });
+    E.layer({ z: -690, w: 300, h: 300, y: -690, x: 120, draw: (c) => { c.fillStyle = '#6a4a2a'; c.fillRect(-26, -90, 52, 170); c.fillStyle = '#d9a23a'; c.fillRect(-26, -60, 52, 6); c.fillRect(-26, 20, 52, 6); c.beginPath(); c.arc(0, -20, 12, 0, TAU); c.fill(); } });
+    E.layer({ z: -500, w: 1500, h: 500, y: 330, draw: (c, w, h) => { c.fillStyle = '#6a4630'; c.fillRect(-640, -40, 1280, 70); c.fillStyle = '#4a2f20'; c.fillRect(-620, 30, 40, 150); c.fillRect(580, 30, 40, 150); c.fillStyle = '#e9dcc0'; c.save(); c.rotate(-0.08); c.fillRect(-300, -62, 150, 22); c.restore(); c.fillStyle = '#2a2a30'; c.fillRect(300, -120, 18, 80); c.fillStyle = '#d9a23a'; c.beginPath(); c.arc(309, -126, 40, 0, TAU); c.fill(); } });
+    return { bookGlow };
+  }
+  window.LIB = { backdrop, room, view, wall, table, MORN, robL, uniL, roomBase, shelfBase };
 })();

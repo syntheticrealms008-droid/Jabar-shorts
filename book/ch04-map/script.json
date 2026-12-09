@@ -1,0 +1,58 @@
+{
+ "title": "Robbie and the Glowing Tree — Part 4: The Map in the Margins",
+ "voice": "bf_emma",
+ "speed": 0.95,
+ "hook": {
+  "kicker": "PART FOUR",
+  "lines": [
+   "A MAP THAT GLOWS",
+   "FELL OUT OF A BOOK"
+  ]
+ },
+ "end": {
+  "title": "Robbie and the Glowing Tree",
+  "sub": "Next: Part 5 · Bread, Butter, and Hard Questions"
+ },
+ "lines": [
+  {
+   "scene": "shelf",
+   "text": "The shelf was tall, and the books on it were old, the kind that smelled of dried grass and years."
+  },
+  {
+   "scene": "shelf",
+   "text": "Robbie reached above his usual reach, while Sparkle stood close and steady at his side."
+  },
+  {
+   "scene": "book",
+   "text": "The first three books were familiar. The fourth was different: bound in brown leather, with no title and no author."
+  },
+  {
+   "scene": "book",
+   "text": "Instead of knights or explorers, a folded piece of paper slipped free and spun to the floor."
+  },
+  {
+   "scene": "map",
+   "text": "He unfolded it carefully, the way you handle something that has been waiting."
+  },
+  {
+   "scene": "map",
+   "text": "It was a map of a vast forest, threaded with rivers that glowed faintly, even on paper."
+  },
+  {
+   "scene": "map",
+   "text": "At the center stood one tree, drawn differently from all the others, its crown in gold ink that shifted like a flame."
+  },
+  {
+   "scene": "words",
+   "text": "Beneath it, in careful looping script: \"For the one who dares, the forest reveals the truth.\""
+  },
+  {
+   "scene": "words",
+   "text": "\"You knew this was here,\" he said. Her horn glowed gold, the color it turned for yes."
+  },
+  {
+   "scene": "words",
+   "text": "\"This,\" he said quietly, \"is what I've been waiting for.\""
+  }
+ ]
+}

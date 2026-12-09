@@ -7,9 +7,9 @@ Every Short ends on a cliffhanger line and an end card naming the next part.
 | Part | Chapter title | Book words | Status | Hook (first 3 seconds) |
 |---|---|---|---|---|
 | 1 | Maple Hollow at Dawn (The Boy at the Window) | 934 | published/scheduled in Buffer (Dec 9, 3:30 PM ET) | WHAT DOES ROBBIE SEE FROM HIS WINDOW? |
-| 2 | The Weight of Watching (The Boy at the Window) | 662 | scheduled in Buffer (Dec 10, 3:30 PM ET) | TBD |
+| 2 | The Weight of Watching (The Boy at the Window) | 662 | scheduled in Buffer (Fri Dec 11, 3:30 PM ET) | TBD |
 | 3 | Sparkle (The Boy at the Window) | 603 | BUILT, held (not in Buffer yet) | A UNICORN NO ONE CAN EXPLAIN |
-| 4 | The Map in the Margins (The Boy at the Window) | 566 | planned | TBD |
+| 4 | The Map in the Margins (The Boy at the Window) | 566 | BUILT, held (not in Buffer yet) | A MAP THAT GLOWS FELL OUT OF A BOOK |
 | 5 | Bread, Butter, and Hard Questions (The Boy at the Window) | 535 | planned | TBD |
 | 6 | The Last Night Before (The Boy at the Window) | 666 | planned | TBD |
 | 7 | Over the Threshold (The Forest Gate) | 549 | planned | TBD |

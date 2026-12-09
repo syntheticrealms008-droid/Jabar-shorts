@@ -115,7 +115,7 @@
     cap(ctx, [sh[0] + 8, sh[1] + 20], [90, -108], 26, shirt2, null); ell(ctx, 98, -100, 13, 13, sk[1]);
     C.hair(ctx, hd[0], hd[1], 52, 'curls', '#1c120e'); C.face(ctx, hd[0], hd[1], 52, { skin: sk, expr: o.expr || 'calm', look: o.look || [1, -0.1], blink: o.blink, brow: o.brow || 0 });
     C.hair(ctx, hd[0], hd[1], 52, 'curls', '#1c120e', 0, 'front');
-    const tb = !!o.table, el = tb ? [112, -128] : [92, -142], wr = tb ? [196, -122] : [64, -232 + br];
+    const tb = !!o.table, rc = o.reach || 0, el = tb ? [112, -128] : [92 + 8 * rc, -142 - 120 * rc], wr = tb ? [196, -122] : [64 + 70 * rc, -232 + br - 150 * rc];
     cap(ctx, [sh[0] + 6, sh[1] + 12], el, 30, shirt, mix(shirt, '#ffffff', 0.2)); cap(ctx, el, wr, 25, shirt, mix(shirt, '#ffffff', 0.2)); ell(ctx, wr[0] + (tb ? 8 : -6), wr[1] + (tb ? 0 : -10), 15, 14, sk[0]);
     // big rear wheel in front of the hip: tyre, push rim, spokes
     ctx.save(); ctx.translate(0, 0); ctx.strokeStyle = '#26262f'; ctx.lineWidth = 15; ctx.beginPath(); ctx.arc(0, 0, R, 0, TAU); ctx.stroke();
