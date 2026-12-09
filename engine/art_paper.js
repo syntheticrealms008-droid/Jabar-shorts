@@ -120,7 +120,7 @@ function puppet(parent, kind = 'farmer', opts = {}) {
   const prop = el('g', {}, torso);
   return { g: root, torso, legs, arms, head, eyes, brows, mouth, hat, prop, kind };
 }
-const PMOUTH = { smile: 'M-18 38 Q0 52 18 38', frown: 'M-18 48 Q0 34 18 48', o: 'M-10 42 a10 12 0 1 0 20 0 a10 12 0 1 0 -20 0', flat: 'M-16 44 L16 44', grin: 'M-26 34 Q0 66 26 34 Z', yell: 'M-20 34 Q0 76 20 34 Z' };
+const PMOUTH = { smile: 'M-18 38 Q0 52 18 38', frown: 'M-18 48 Q0 34 18 48', o: 'M-10 42 a10 12 0 1 0 20 0 a10 12 0 1 0 -20 0', flat: 'M-16 44 L16 44', smug: 'M-18 42 Q6 50 24 32', grin: 'M-26 34 Q0 66 26 34 Z', yell: 'M-20 34 Q0 76 20 34 Z' };
 function puppetPose(p, { x = 0, y = 0, s = 1, flip = false, walk = 0, t = 0, tilt = 0, armL = 0, armR = 0, mouth = 'smile', brow = 0, look = 0, bob = 0 } = {}) {
   tf(p.g, x, y, flip ? -s : s, 0, s);
   const sw = walk ? Math.sin(t * walk * Math.PI * 2) : 0, hop = walk ? Math.abs(Math.cos(t * walk * Math.PI * 2)) * 12 : 0;
