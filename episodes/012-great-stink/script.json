@@ -1,0 +1,34 @@
+{
+ "title": "The Great Stink of 1858: London's Worst Summer 💨",
+ "voice": "am_michael",
+ "speed": 1.12,
+ "hook": [
+  "THE SMELL THAT FORCED",
+  "LONDON TO BUILD SEWERS"
+ ],
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "In 1858, London's river smelled so bad that Parliament had to act."
+  },
+  {
+   "scene": "heat",
+   "text": "A hot summer baked the Thames, which was full of the city's waste."
+  },
+  {
+   "scene": "curtains",
+   "text": "Lawmakers soaked the curtains in chloride of lime to block the stench. It didn't work."
+  },
+  {
+   "scene": "law",
+   "text": "So Parliament finally paid for a huge sewer system, designed by Joseph Bazalgette."
+  },
+  {
+   "scene": "end",
+   "text": "London's worst smell led to one of its best fixes."
+  }
+ ],
+ "kits": [
+  "art_paper.js"
+ ]
+}

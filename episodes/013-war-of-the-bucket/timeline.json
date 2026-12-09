@@ -1,0 +1,427 @@
+{
+ "duration": 26.843,
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "In 1325, two Italian cities fought a battle that legend says started over a bucket.",
+   "start": 0.25,
+   "end": 6.886
+  },
+  {
+   "i": 1,
+   "scene": "rivals",
+   "text": "Bologna and Modena were already rivals. Then, the story goes, Modena's soldiers stole a wooden bucket from Bologna.",
+   "start": 7.066,
+   "end": 14.667
+  },
+  {
+   "i": 2,
+   "scene": "battle",
+   "text": "Bologna attacked, and Modena won the Battle of Zappolino.",
+   "start": 14.847,
+   "end": 18.077
+  },
+  {
+   "i": 3,
+   "scene": "prize",
+   "text": "Legend says Modena kept the bucket for centuries.",
+   "start": 18.257,
+   "end": 21.158
+  },
+  {
+   "i": 4,
+   "scene": "end",
+   "text": "Historians say the real fight was bigger than a bucket, but the story stuck.",
+   "start": 21.338,
+   "end": 25.763
+  }
+ ],
+ "words": [
+  {
+   "w": "In",
+   "start": 0.25,
+   "end": 0.492,
+   "line": 0
+  },
+  {
+   "w": "1325,",
+   "start": 0.492,
+   "end": 1.752,
+   "line": 0
+  },
+  {
+   "w": "two",
+   "start": 1.752,
+   "end": 1.994,
+   "line": 0
+  },
+  {
+   "w": "Italian",
+   "start": 1.994,
+   "end": 2.72,
+   "line": 0
+  },
+  {
+   "w": "cities",
+   "start": 2.72,
+   "end": 3.205,
+   "line": 0
+  },
+  {
+   "w": "fought",
+   "start": 3.205,
+   "end": 3.447,
+   "line": 0
+  },
+  {
+   "w": "a",
+   "start": 3.447,
+   "end": 3.689,
+   "line": 0
+  },
+  {
+   "w": "battle",
+   "start": 3.689,
+   "end": 3.931,
+   "line": 0
+  },
+  {
+   "w": "that",
+   "start": 3.931,
+   "end": 4.174,
+   "line": 0
+  },
+  {
+   "w": "legend",
+   "start": 4.174,
+   "end": 4.658,
+   "line": 0
+  },
+  {
+   "w": "says",
+   "start": 4.658,
+   "end": 4.9,
+   "line": 0
+  },
+  {
+   "w": "started",
+   "start": 4.9,
+   "end": 5.385,
+   "line": 0
+  },
+  {
+   "w": "over",
+   "start": 5.385,
+   "end": 5.869,
+   "line": 0
+  },
+  {
+   "w": "a",
+   "start": 5.869,
+   "end": 6.111,
+   "line": 0
+  },
+  {
+   "w": "bucket.",
+   "start": 6.111,
+   "end": 6.886,
+   "line": 0
+  },
+  {
+   "w": "Bologna",
+   "start": 7.066,
+   "end": 7.669,
+   "line": 1
+  },
+  {
+   "w": "and",
+   "start": 7.669,
+   "end": 7.871,
+   "line": 1
+  },
+  {
+   "w": "Modena",
+   "start": 7.871,
+   "end": 8.474,
+   "line": 1
+  },
+  {
+   "w": "were",
+   "start": 8.474,
+   "end": 8.675,
+   "line": 1
+  },
+  {
+   "w": "already",
+   "start": 8.675,
+   "end": 9.278,
+   "line": 1
+  },
+  {
+   "w": "rivals.",
+   "start": 9.278,
+   "end": 9.922,
+   "line": 1
+  },
+  {
+   "w": "Then,",
+   "start": 9.922,
+   "end": 10.364,
+   "line": 1
+  },
+  {
+   "w": "the",
+   "start": 10.364,
+   "end": 10.565,
+   "line": 1
+  },
+  {
+   "w": "story",
+   "start": 10.565,
+   "end": 10.967,
+   "line": 1
+  },
+  {
+   "w": "goes,",
+   "start": 10.967,
+   "end": 11.409,
+   "line": 1
+  },
+  {
+   "w": "Modena's",
+   "start": 11.409,
+   "end": 12.013,
+   "line": 1
+  },
+  {
+   "w": "soldiers",
+   "start": 12.013,
+   "end": 12.415,
+   "line": 1
+  },
+  {
+   "w": "stole",
+   "start": 12.415,
+   "end": 12.616,
+   "line": 1
+  },
+  {
+   "w": "a",
+   "start": 12.616,
+   "end": 12.817,
+   "line": 1
+  },
+  {
+   "w": "wooden",
+   "start": 12.817,
+   "end": 13.219,
+   "line": 1
+  },
+  {
+   "w": "bucket",
+   "start": 13.219,
+   "end": 13.621,
+   "line": 1
+  },
+  {
+   "w": "from",
+   "start": 13.621,
+   "end": 13.822,
+   "line": 1
+  },
+  {
+   "w": "Bologna.",
+   "start": 13.822,
+   "end": 14.667,
+   "line": 1
+  },
+  {
+   "w": "Bologna",
+   "start": 14.847,
+   "end": 15.322,
+   "line": 2
+  },
+  {
+   "w": "attacked,",
+   "start": 15.322,
+   "end": 15.987,
+   "line": 2
+  },
+  {
+   "w": "and",
+   "start": 15.987,
+   "end": 16.145,
+   "line": 2
+  },
+  {
+   "w": "Modena",
+   "start": 16.145,
+   "end": 16.62,
+   "line": 2
+  },
+  {
+   "w": "won",
+   "start": 16.62,
+   "end": 16.778,
+   "line": 2
+  },
+  {
+   "w": "the",
+   "start": 16.778,
+   "end": 16.937,
+   "line": 2
+  },
+  {
+   "w": "Battle",
+   "start": 16.937,
+   "end": 17.095,
+   "line": 2
+  },
+  {
+   "w": "of",
+   "start": 17.095,
+   "end": 17.253,
+   "line": 2
+  },
+  {
+   "w": "Zappolino.",
+   "start": 17.253,
+   "end": 18.077,
+   "line": 2
+  },
+  {
+   "w": "Legend",
+   "start": 18.257,
+   "end": 18.638,
+   "line": 3
+  },
+  {
+   "w": "says",
+   "start": 18.638,
+   "end": 18.829,
+   "line": 3
+  },
+  {
+   "w": "Modena",
+   "start": 18.829,
+   "end": 19.402,
+   "line": 3
+  },
+  {
+   "w": "kept",
+   "start": 19.402,
+   "end": 19.593,
+   "line": 3
+  },
+  {
+   "w": "the",
+   "start": 19.593,
+   "end": 19.784,
+   "line": 3
+  },
+  {
+   "w": "bucket",
+   "start": 19.784,
+   "end": 20.166,
+   "line": 3
+  },
+  {
+   "w": "for",
+   "start": 20.166,
+   "end": 20.357,
+   "line": 3
+  },
+  {
+   "w": "centuries.",
+   "start": 20.357,
+   "end": 21.158,
+   "line": 3
+  },
+  {
+   "w": "Historians",
+   "start": 21.338,
+   "end": 21.959,
+   "line": 4
+  },
+  {
+   "w": "say",
+   "start": 21.959,
+   "end": 22.165,
+   "line": 4
+  },
+  {
+   "w": "the",
+   "start": 22.165,
+   "end": 22.372,
+   "line": 4
+  },
+  {
+   "w": "real",
+   "start": 22.372,
+   "end": 22.579,
+   "line": 4
+  },
+  {
+   "w": "fight",
+   "start": 22.579,
+   "end": 22.786,
+   "line": 4
+  },
+  {
+   "w": "was",
+   "start": 22.786,
+   "end": 22.993,
+   "line": 4
+  },
+  {
+   "w": "bigger",
+   "start": 22.993,
+   "end": 23.406,
+   "line": 4
+  },
+  {
+   "w": "than",
+   "start": 23.406,
+   "end": 23.613,
+   "line": 4
+  },
+  {
+   "w": "a",
+   "start": 23.613,
+   "end": 23.82,
+   "line": 4
+  },
+  {
+   "w": "bucket,",
+   "start": 23.82,
+   "end": 24.481,
+   "line": 4
+  },
+  {
+   "w": "but",
+   "start": 24.481,
+   "end": 24.688,
+   "line": 4
+  },
+  {
+   "w": "the",
+   "start": 24.688,
+   "end": 24.895,
+   "line": 4
+  },
+  {
+   "w": "story",
+   "start": 24.895,
+   "end": 25.309,
+   "line": 4
+  },
+  {
+   "w": "stuck.",
+   "start": 25.309,
+   "end": 25.763,
+   "line": 4
+  }
+ ],
+ "title": "The War of the Bucket: Two Cities Fought Over a Pail \ud83e\udea3"
+}

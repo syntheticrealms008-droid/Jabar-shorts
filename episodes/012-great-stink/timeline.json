@@ -1,0 +1,421 @@
+{
+ "duration": 24.293,
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "In 1858, London's river smelled so bad that Parliament had to act.",
+   "start": 0.25,
+   "end": 5.913
+  },
+  {
+   "i": 1,
+   "scene": "heat",
+   "text": "A hot summer baked the Thames, which was full of the city's waste.",
+   "start": 6.093,
+   "end": 9.564
+  },
+  {
+   "i": 2,
+   "scene": "curtains",
+   "text": "Lawmakers soaked the curtains in chloride of lime to block the stench. It didn't work.",
+   "start": 9.744,
+   "end": 14.578
+  },
+  {
+   "i": 3,
+   "scene": "law",
+   "text": "So Parliament finally paid for a huge sewer system, designed by Joseph Bazalgette.",
+   "start": 14.758,
+   "end": 19.994
+  },
+  {
+   "i": 4,
+   "scene": "end",
+   "text": "London's worst smell led to one of its best fixes.",
+   "start": 20.174,
+   "end": 23.213
+  }
+ ],
+ "words": [
+  {
+   "w": "In",
+   "start": 0.25,
+   "end": 0.503,
+   "line": 0
+  },
+  {
+   "w": "1858,",
+   "start": 0.503,
+   "end": 1.817,
+   "line": 0
+  },
+  {
+   "w": "London's",
+   "start": 1.817,
+   "end": 2.323,
+   "line": 0
+  },
+  {
+   "w": "river",
+   "start": 2.323,
+   "end": 2.828,
+   "line": 0
+  },
+  {
+   "w": "smelled",
+   "start": 2.828,
+   "end": 3.334,
+   "line": 0
+  },
+  {
+   "w": "so",
+   "start": 3.334,
+   "end": 3.587,
+   "line": 0
+  },
+  {
+   "w": "bad",
+   "start": 3.587,
+   "end": 3.84,
+   "line": 0
+  },
+  {
+   "w": "that",
+   "start": 3.84,
+   "end": 4.092,
+   "line": 0
+  },
+  {
+   "w": "Parliament",
+   "start": 4.092,
+   "end": 4.851,
+   "line": 0
+  },
+  {
+   "w": "had",
+   "start": 4.851,
+   "end": 5.104,
+   "line": 0
+  },
+  {
+   "w": "to",
+   "start": 5.104,
+   "end": 5.356,
+   "line": 0
+  },
+  {
+   "w": "act.",
+   "start": 5.356,
+   "end": 5.913,
+   "line": 0
+  },
+  {
+   "w": "A",
+   "start": 6.093,
+   "end": 6.272,
+   "line": 1
+  },
+  {
+   "w": "hot",
+   "start": 6.272,
+   "end": 6.45,
+   "line": 1
+  },
+  {
+   "w": "summer",
+   "start": 6.45,
+   "end": 6.808,
+   "line": 1
+  },
+  {
+   "w": "baked",
+   "start": 6.808,
+   "end": 7.166,
+   "line": 1
+  },
+  {
+   "w": "the",
+   "start": 7.166,
+   "end": 7.345,
+   "line": 1
+  },
+  {
+   "w": "Thames,",
+   "start": 7.345,
+   "end": 7.918,
+   "line": 1
+  },
+  {
+   "w": "which",
+   "start": 7.918,
+   "end": 8.097,
+   "line": 1
+  },
+  {
+   "w": "was",
+   "start": 8.097,
+   "end": 8.276,
+   "line": 1
+  },
+  {
+   "w": "full",
+   "start": 8.276,
+   "end": 8.455,
+   "line": 1
+  },
+  {
+   "w": "of",
+   "start": 8.455,
+   "end": 8.634,
+   "line": 1
+  },
+  {
+   "w": "the",
+   "start": 8.634,
+   "end": 8.813,
+   "line": 1
+  },
+  {
+   "w": "city's",
+   "start": 8.813,
+   "end": 9.171,
+   "line": 1
+  },
+  {
+   "w": "waste.",
+   "start": 9.171,
+   "end": 9.564,
+   "line": 1
+  },
+  {
+   "w": "Lawmakers",
+   "start": 9.744,
+   "end": 10.392,
+   "line": 2
+  },
+  {
+   "w": "soaked",
+   "start": 10.392,
+   "end": 10.823,
+   "line": 2
+  },
+  {
+   "w": "the",
+   "start": 10.823,
+   "end": 11.039,
+   "line": 2
+  },
+  {
+   "w": "curtains",
+   "start": 11.039,
+   "end": 11.471,
+   "line": 2
+  },
+  {
+   "w": "in",
+   "start": 11.471,
+   "end": 11.687,
+   "line": 2
+  },
+  {
+   "w": "chloride",
+   "start": 11.687,
+   "end": 12.118,
+   "line": 2
+  },
+  {
+   "w": "of",
+   "start": 12.118,
+   "end": 12.334,
+   "line": 2
+  },
+  {
+   "w": "lime",
+   "start": 12.334,
+   "end": 12.55,
+   "line": 2
+  },
+  {
+   "w": "to",
+   "start": 12.55,
+   "end": 12.766,
+   "line": 2
+  },
+  {
+   "w": "block",
+   "start": 12.766,
+   "end": 12.981,
+   "line": 2
+  },
+  {
+   "w": "the",
+   "start": 12.981,
+   "end": 13.197,
+   "line": 2
+  },
+  {
+   "w": "stench.",
+   "start": 13.197,
+   "end": 13.672,
+   "line": 2
+  },
+  {
+   "w": "It",
+   "start": 13.672,
+   "end": 13.888,
+   "line": 2
+  },
+  {
+   "w": "didn't",
+   "start": 13.888,
+   "end": 14.104,
+   "line": 2
+  },
+  {
+   "w": "work.",
+   "start": 14.104,
+   "end": 14.578,
+   "line": 2
+  },
+  {
+   "w": "So",
+   "start": 14.758,
+   "end": 14.957,
+   "line": 3
+  },
+  {
+   "w": "Parliament",
+   "start": 14.957,
+   "end": 15.552,
+   "line": 3
+  },
+  {
+   "w": "finally",
+   "start": 15.552,
+   "end": 16.147,
+   "line": 3
+  },
+  {
+   "w": "paid",
+   "start": 16.147,
+   "end": 16.345,
+   "line": 3
+  },
+  {
+   "w": "for",
+   "start": 16.345,
+   "end": 16.543,
+   "line": 3
+  },
+  {
+   "w": "a",
+   "start": 16.543,
+   "end": 16.741,
+   "line": 3
+  },
+  {
+   "w": "huge",
+   "start": 16.741,
+   "end": 16.94,
+   "line": 3
+  },
+  {
+   "w": "sewer",
+   "start": 16.94,
+   "end": 17.336,
+   "line": 3
+  },
+  {
+   "w": "system,",
+   "start": 17.336,
+   "end": 17.971,
+   "line": 3
+  },
+  {
+   "w": "designed",
+   "start": 17.971,
+   "end": 18.566,
+   "line": 3
+  },
+  {
+   "w": "by",
+   "start": 18.566,
+   "end": 18.764,
+   "line": 3
+  },
+  {
+   "w": "Joseph",
+   "start": 18.764,
+   "end": 19.161,
+   "line": 3
+  },
+  {
+   "w": "Bazalgette.",
+   "start": 19.161,
+   "end": 19.994,
+   "line": 3
+  },
+  {
+   "w": "London's",
+   "start": 20.174,
+   "end": 20.602,
+   "line": 4
+  },
+  {
+   "w": "worst",
+   "start": 20.602,
+   "end": 20.816,
+   "line": 4
+  },
+  {
+   "w": "smell",
+   "start": 20.816,
+   "end": 21.03,
+   "line": 4
+  },
+  {
+   "w": "led",
+   "start": 21.03,
+   "end": 21.244,
+   "line": 4
+  },
+  {
+   "w": "to",
+   "start": 21.244,
+   "end": 21.458,
+   "line": 4
+  },
+  {
+   "w": "one",
+   "start": 21.458,
+   "end": 21.886,
+   "line": 4
+  },
+  {
+   "w": "of",
+   "start": 21.886,
+   "end": 22.1,
+   "line": 4
+  },
+  {
+   "w": "its",
+   "start": 22.1,
+   "end": 22.314,
+   "line": 4
+  },
+  {
+   "w": "best",
+   "start": 22.314,
+   "end": 22.528,
+   "line": 4
+  },
+  {
+   "w": "fixes.",
+   "start": 22.528,
+   "end": 23.213,
+   "line": 4
+  }
+ ],
+ "title": "The Great Stink of 1858: London's Worst Summer \ud83d\udca8"
+}

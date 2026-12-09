@@ -1,0 +1,391 @@
+{
+ "duration": 20.063,
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "In World War Two, a tiny Yorkshire Terrier named Smoky served in the Pacific.",
+   "start": 0.25,
+   "end": 4.931
+  },
+  {
+   "i": 1,
+   "scene": "pipe",
+   "text": "Soldiers needed to run telegraph wire through a pipe about seventy feet long.",
+   "start": 5.111,
+   "end": 9.705
+  },
+  {
+   "i": 2,
+   "scene": "collar",
+   "text": "So they tied the wire to Smoky's collar and sent her through.",
+   "start": 9.885,
+   "end": 13.107
+  },
+  {
+   "i": 3,
+   "scene": "fast",
+   "text": "She crawled out in minutes. The job could have taken days.",
+   "start": 13.287,
+   "end": 16.503
+  },
+  {
+   "i": 4,
+   "scene": "end",
+   "text": "Her grave in Ohio has a bronze statue.",
+   "start": 16.683,
+   "end": 18.983
+  }
+ ],
+ "words": [
+  {
+   "w": "In",
+   "start": 0.25,
+   "end": 0.442,
+   "line": 0
+  },
+  {
+   "w": "World",
+   "start": 0.442,
+   "end": 0.634,
+   "line": 0
+  },
+  {
+   "w": "War",
+   "start": 0.634,
+   "end": 0.825,
+   "line": 0
+  },
+  {
+   "w": "Two,",
+   "start": 0.825,
+   "end": 1.247,
+   "line": 0
+  },
+  {
+   "w": "a",
+   "start": 1.247,
+   "end": 1.439,
+   "line": 0
+  },
+  {
+   "w": "tiny",
+   "start": 1.439,
+   "end": 1.823,
+   "line": 0
+  },
+  {
+   "w": "Yorkshire",
+   "start": 1.823,
+   "end": 2.207,
+   "line": 0
+  },
+  {
+   "w": "Terrier",
+   "start": 2.207,
+   "end": 2.59,
+   "line": 0
+  },
+  {
+   "w": "named",
+   "start": 2.59,
+   "end": 2.974,
+   "line": 0
+  },
+  {
+   "w": "Smoky",
+   "start": 2.974,
+   "end": 3.358,
+   "line": 0
+  },
+  {
+   "w": "served",
+   "start": 3.358,
+   "end": 3.741,
+   "line": 0
+  },
+  {
+   "w": "in",
+   "start": 3.741,
+   "end": 3.933,
+   "line": 0
+  },
+  {
+   "w": "the",
+   "start": 3.933,
+   "end": 4.125,
+   "line": 0
+  },
+  {
+   "w": "Pacific.",
+   "start": 4.125,
+   "end": 4.931,
+   "line": 0
+  },
+  {
+   "w": "Soldiers",
+   "start": 5.111,
+   "end": 5.544,
+   "line": 1
+  },
+  {
+   "w": "needed",
+   "start": 5.544,
+   "end": 5.977,
+   "line": 1
+  },
+  {
+   "w": "to",
+   "start": 5.977,
+   "end": 6.194,
+   "line": 1
+  },
+  {
+   "w": "run",
+   "start": 6.194,
+   "end": 6.411,
+   "line": 1
+  },
+  {
+   "w": "telegraph",
+   "start": 6.411,
+   "end": 7.061,
+   "line": 1
+  },
+  {
+   "w": "wire",
+   "start": 7.061,
+   "end": 7.278,
+   "line": 1
+  },
+  {
+   "w": "through",
+   "start": 7.278,
+   "end": 7.495,
+   "line": 1
+  },
+  {
+   "w": "a",
+   "start": 7.495,
+   "end": 7.711,
+   "line": 1
+  },
+  {
+   "w": "pipe",
+   "start": 7.711,
+   "end": 7.928,
+   "line": 1
+  },
+  {
+   "w": "about",
+   "start": 7.928,
+   "end": 8.361,
+   "line": 1
+  },
+  {
+   "w": "seventy",
+   "start": 8.361,
+   "end": 9.012,
+   "line": 1
+  },
+  {
+   "w": "feet",
+   "start": 9.012,
+   "end": 9.228,
+   "line": 1
+  },
+  {
+   "w": "long.",
+   "start": 9.228,
+   "end": 9.705,
+   "line": 1
+  },
+  {
+   "w": "So",
+   "start": 9.885,
+   "end": 10.097,
+   "line": 2
+  },
+  {
+   "w": "they",
+   "start": 10.097,
+   "end": 10.309,
+   "line": 2
+  },
+  {
+   "w": "tied",
+   "start": 10.309,
+   "end": 10.521,
+   "line": 2
+  },
+  {
+   "w": "the",
+   "start": 10.521,
+   "end": 10.733,
+   "line": 2
+  },
+  {
+   "w": "wire",
+   "start": 10.733,
+   "end": 10.945,
+   "line": 2
+  },
+  {
+   "w": "to",
+   "start": 10.945,
+   "end": 11.157,
+   "line": 2
+  },
+  {
+   "w": "Smoky's",
+   "start": 11.157,
+   "end": 11.581,
+   "line": 2
+  },
+  {
+   "w": "collar",
+   "start": 11.581,
+   "end": 12.005,
+   "line": 2
+  },
+  {
+   "w": "and",
+   "start": 12.005,
+   "end": 12.217,
+   "line": 2
+  },
+  {
+   "w": "sent",
+   "start": 12.217,
+   "end": 12.429,
+   "line": 2
+  },
+  {
+   "w": "her",
+   "start": 12.429,
+   "end": 12.641,
+   "line": 2
+  },
+  {
+   "w": "through.",
+   "start": 12.641,
+   "end": 13.107,
+   "line": 2
+  },
+  {
+   "w": "She",
+   "start": 13.287,
+   "end": 13.472,
+   "line": 3
+  },
+  {
+   "w": "crawled",
+   "start": 13.472,
+   "end": 13.842,
+   "line": 3
+  },
+  {
+   "w": "out",
+   "start": 13.842,
+   "end": 14.026,
+   "line": 3
+  },
+  {
+   "w": "in",
+   "start": 14.026,
+   "end": 14.211,
+   "line": 3
+  },
+  {
+   "w": "minutes.",
+   "start": 14.211,
+   "end": 14.987,
+   "line": 3
+  },
+  {
+   "w": "The",
+   "start": 14.987,
+   "end": 15.172,
+   "line": 3
+  },
+  {
+   "w": "job",
+   "start": 15.172,
+   "end": 15.357,
+   "line": 3
+  },
+  {
+   "w": "could",
+   "start": 15.357,
+   "end": 15.542,
+   "line": 3
+  },
+  {
+   "w": "have",
+   "start": 15.542,
+   "end": 15.727,
+   "line": 3
+  },
+  {
+   "w": "taken",
+   "start": 15.727,
+   "end": 16.096,
+   "line": 3
+  },
+  {
+   "w": "days.",
+   "start": 16.096,
+   "end": 16.503,
+   "line": 3
+  },
+  {
+   "w": "Her",
+   "start": 16.683,
+   "end": 16.909,
+   "line": 4
+  },
+  {
+   "w": "grave",
+   "start": 16.909,
+   "end": 17.134,
+   "line": 4
+  },
+  {
+   "w": "in",
+   "start": 17.134,
+   "end": 17.36,
+   "line": 4
+  },
+  {
+   "w": "Ohio",
+   "start": 17.36,
+   "end": 17.811,
+   "line": 4
+  },
+  {
+   "w": "has",
+   "start": 17.811,
+   "end": 18.036,
+   "line": 4
+  },
+  {
+   "w": "a",
+   "start": 18.036,
+   "end": 18.262,
+   "line": 4
+  },
+  {
+   "w": "bronze",
+   "start": 18.262,
+   "end": 18.487,
+   "line": 4
+  },
+  {
+   "w": "statue.",
+   "start": 18.487,
+   "end": 18.983,
+   "line": 4
+  }
+ ],
+ "title": "Smoky: The Tiny Dog Who Crawled Through a Pipe in WWII \ud83d\udc36"
+}

@@ -1,0 +1,34 @@
+{
+ "title": "The Captain of Köpenick: One Uniform Took Over a Town 🎖️",
+ "voice": "am_michael",
+ "speed": 1.12,
+ "hook": [
+  "A SHOEMAKER BOUGHT A UNIFORM",
+  "AND TOOK OVER A TOWN"
+ ],
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "In 1906, a poor shoemaker named Wilhelm Voigt bought a used army captain's uniform."
+  },
+  {
+   "scene": "soldiers",
+   "text": "Dressed as a captain, he stopped some soldiers and ordered them to follow him to the town of Köpenick."
+  },
+  {
+   "scene": "hall",
+   "text": "They seized the town hall and arrested the mayor, because the uniform said he was in charge."
+  },
+  {
+   "scene": "money",
+   "text": "Voigt walked away with about four thousand marks."
+  },
+  {
+   "scene": "end",
+   "text": "He was caught later, but the Kaiser pardoned him, and Germany loved the story."
+  }
+ ],
+ "kits": [
+  "art_paper.js"
+ ]
+}

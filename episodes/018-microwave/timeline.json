@@ -1,0 +1,391 @@
+{
+ "duration": 24.325,
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "In the 1940s, engineer Percy Spencer was working near a radar machine when a candy bar melted in his pocket.",
+   "start": 0.25,
+   "end": 7.983
+  },
+  {
+   "i": 1,
+   "scene": "popcorn",
+   "text": "He tested popcorn next, and the kernels popped.",
+   "start": 8.163,
+   "end": 10.947
+  },
+  {
+   "i": 2,
+   "scene": "patent",
+   "text": "Raytheon filed a patent for microwave cooking in 1945.",
+   "start": 11.127,
+   "end": 15.556
+  },
+  {
+   "i": 3,
+   "scene": "big",
+   "text": "The first microwave oven was about six feet tall and weighed around seven hundred fifty pounds.",
+   "start": 15.736,
+   "end": 21.386
+  },
+  {
+   "i": 4,
+   "scene": "end",
+   "text": "Today, most kitchens have one.",
+   "start": 21.566,
+   "end": 23.245
+  }
+ ],
+ "words": [
+  {
+   "w": "In",
+   "start": 0.25,
+   "end": 0.489,
+   "line": 0
+  },
+  {
+   "w": "the",
+   "start": 0.489,
+   "end": 0.727,
+   "line": 0
+  },
+  {
+   "w": "1940s,",
+   "start": 0.727,
+   "end": 1.252,
+   "line": 0
+  },
+  {
+   "w": "engineer",
+   "start": 1.252,
+   "end": 1.968,
+   "line": 0
+  },
+  {
+   "w": "Percy",
+   "start": 1.968,
+   "end": 2.446,
+   "line": 0
+  },
+  {
+   "w": "Spencer",
+   "start": 2.446,
+   "end": 2.923,
+   "line": 0
+  },
+  {
+   "w": "was",
+   "start": 2.923,
+   "end": 3.162,
+   "line": 0
+  },
+  {
+   "w": "working",
+   "start": 3.162,
+   "end": 3.639,
+   "line": 0
+  },
+  {
+   "w": "near",
+   "start": 3.639,
+   "end": 3.878,
+   "line": 0
+  },
+  {
+   "w": "a",
+   "start": 3.878,
+   "end": 4.116,
+   "line": 0
+  },
+  {
+   "w": "radar",
+   "start": 4.116,
+   "end": 4.594,
+   "line": 0
+  },
+  {
+   "w": "machine",
+   "start": 4.594,
+   "end": 5.071,
+   "line": 0
+  },
+  {
+   "w": "when",
+   "start": 5.071,
+   "end": 5.31,
+   "line": 0
+  },
+  {
+   "w": "a",
+   "start": 5.31,
+   "end": 5.548,
+   "line": 0
+  },
+  {
+   "w": "candy",
+   "start": 5.548,
+   "end": 6.026,
+   "line": 0
+  },
+  {
+   "w": "bar",
+   "start": 6.026,
+   "end": 6.264,
+   "line": 0
+  },
+  {
+   "w": "melted",
+   "start": 6.264,
+   "end": 6.742,
+   "line": 0
+  },
+  {
+   "w": "in",
+   "start": 6.742,
+   "end": 6.98,
+   "line": 0
+  },
+  {
+   "w": "his",
+   "start": 6.98,
+   "end": 7.219,
+   "line": 0
+  },
+  {
+   "w": "pocket.",
+   "start": 7.219,
+   "end": 7.983,
+   "line": 0
+  },
+  {
+   "w": "He",
+   "start": 8.163,
+   "end": 8.356,
+   "line": 1
+  },
+  {
+   "w": "tested",
+   "start": 8.356,
+   "end": 8.743,
+   "line": 1
+  },
+  {
+   "w": "popcorn",
+   "start": 8.743,
+   "end": 9.13,
+   "line": 1
+  },
+  {
+   "w": "next,",
+   "start": 9.13,
+   "end": 9.555,
+   "line": 1
+  },
+  {
+   "w": "and",
+   "start": 9.555,
+   "end": 9.748,
+   "line": 1
+  },
+  {
+   "w": "the",
+   "start": 9.748,
+   "end": 9.942,
+   "line": 1
+  },
+  {
+   "w": "kernels",
+   "start": 9.942,
+   "end": 10.329,
+   "line": 1
+  },
+  {
+   "w": "popped.",
+   "start": 10.329,
+   "end": 10.947,
+   "line": 1
+  },
+  {
+   "w": "Raytheon",
+   "start": 11.127,
+   "end": 11.589,
+   "line": 2
+  },
+  {
+   "w": "filed",
+   "start": 11.589,
+   "end": 12.05,
+   "line": 2
+  },
+  {
+   "w": "a",
+   "start": 12.05,
+   "end": 12.281,
+   "line": 2
+  },
+  {
+   "w": "patent",
+   "start": 12.281,
+   "end": 12.742,
+   "line": 2
+  },
+  {
+   "w": "for",
+   "start": 12.742,
+   "end": 12.973,
+   "line": 2
+  },
+  {
+   "w": "microwave",
+   "start": 12.973,
+   "end": 13.665,
+   "line": 2
+  },
+  {
+   "w": "cooking",
+   "start": 13.665,
+   "end": 14.126,
+   "line": 2
+  },
+  {
+   "w": "in",
+   "start": 14.126,
+   "end": 14.357,
+   "line": 2
+  },
+  {
+   "w": "1945.",
+   "start": 14.357,
+   "end": 15.556,
+   "line": 2
+  },
+  {
+   "w": "The",
+   "start": 15.736,
+   "end": 15.952,
+   "line": 3
+  },
+  {
+   "w": "first",
+   "start": 15.952,
+   "end": 16.168,
+   "line": 3
+  },
+  {
+   "w": "microwave",
+   "start": 16.168,
+   "end": 16.815,
+   "line": 3
+  },
+  {
+   "w": "oven",
+   "start": 16.815,
+   "end": 17.246,
+   "line": 3
+  },
+  {
+   "w": "was",
+   "start": 17.246,
+   "end": 17.462,
+   "line": 3
+  },
+  {
+   "w": "about",
+   "start": 17.462,
+   "end": 17.893,
+   "line": 3
+  },
+  {
+   "w": "six",
+   "start": 17.893,
+   "end": 18.109,
+   "line": 3
+  },
+  {
+   "w": "feet",
+   "start": 18.109,
+   "end": 18.324,
+   "line": 3
+  },
+  {
+   "w": "tall",
+   "start": 18.324,
+   "end": 18.54,
+   "line": 3
+  },
+  {
+   "w": "and",
+   "start": 18.54,
+   "end": 18.755,
+   "line": 3
+  },
+  {
+   "w": "weighed",
+   "start": 18.755,
+   "end": 19.187,
+   "line": 3
+  },
+  {
+   "w": "around",
+   "start": 19.187,
+   "end": 19.618,
+   "line": 3
+  },
+  {
+   "w": "seven",
+   "start": 19.618,
+   "end": 20.049,
+   "line": 3
+  },
+  {
+   "w": "hundred",
+   "start": 20.049,
+   "end": 20.481,
+   "line": 3
+  },
+  {
+   "w": "fifty",
+   "start": 20.481,
+   "end": 20.912,
+   "line": 3
+  },
+  {
+   "w": "pounds.",
+   "start": 20.912,
+   "end": 21.386,
+   "line": 3
+  },
+  {
+   "w": "Today,",
+   "start": 21.566,
+   "end": 22.083,
+   "line": 4
+  },
+  {
+   "w": "most",
+   "start": 22.083,
+   "end": 22.244,
+   "line": 4
+  },
+  {
+   "w": "kitchens",
+   "start": 22.244,
+   "end": 22.567,
+   "line": 4
+  },
+  {
+   "w": "have",
+   "start": 22.567,
+   "end": 22.728,
+   "line": 4
+  },
+  {
+   "w": "one.",
+   "start": 22.728,
+   "end": 23.245,
+   "line": 4
+  }
+ ],
+ "title": "The Melted Candy Bar That Led to the Microwave \ud83c\udf6b"
+}

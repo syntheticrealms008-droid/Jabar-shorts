@@ -1,0 +1,31 @@
+{
+ "title": "The Melted Candy Bar That Led to the Microwave 🍫",
+ "voice": "am_michael",
+ "speed": 1.12,
+ "hook": [
+  "A MELTED CANDY BAR",
+  "INVENTED THE MICROWAVE"
+ ],
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "In the 1940s, engineer Percy Spencer was working near a radar machine when a candy bar melted in his pocket."
+  },
+  {
+   "scene": "popcorn",
+   "text": "He tested popcorn next, and the kernels popped."
+  },
+  {
+   "scene": "patent",
+   "text": "Raytheon filed a patent for microwave cooking in 1945."
+  },
+  {
+   "scene": "big",
+   "text": "The first microwave oven was about six feet tall and weighed around seven hundred fifty pounds."
+  },
+  {
+   "scene": "end",
+   "text": "Today, most kitchens have one."
+  }
+ ]
+}

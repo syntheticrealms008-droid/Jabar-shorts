@@ -1,0 +1,31 @@
+{
+ "title": "Smoky: The Tiny Dog Who Crawled Through a Pipe in WWII 🐶",
+ "voice": "am_michael",
+ "speed": 1.12,
+ "hook": [
+  "A TINY DOG SAVED",
+  "DAYS OF WORK"
+ ],
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "In World War Two, a tiny Yorkshire Terrier named Smoky served in the Pacific."
+  },
+  {
+   "scene": "pipe",
+   "text": "Soldiers needed to run telegraph wire through a pipe about seventy feet long."
+  },
+  {
+   "scene": "collar",
+   "text": "So they tied the wire to Smoky's collar and sent her through."
+  },
+  {
+   "scene": "fast",
+   "text": "She crawled out in minutes. The job could have taken days."
+  },
+  {
+   "scene": "end",
+   "text": "Her grave in Ohio has a bronze statue."
+  }
+ ]
+}

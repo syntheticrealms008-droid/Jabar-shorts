@@ -1,0 +1,31 @@
+{
+ "title": "The War of the Bucket: Two Cities Fought Over a Pail 🪣",
+ "voice": "am_michael",
+ "speed": 1.12,
+ "hook": [
+  "TWO CITIES WENT TO WAR",
+  "OVER A BUCKET?"
+ ],
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "In 1325, two Italian cities fought a battle that legend says started over a bucket."
+  },
+  {
+   "scene": "rivals",
+   "text": "Bologna and Modena were already rivals. Then, the story goes, Modena's soldiers stole a wooden bucket from Bologna."
+  },
+  {
+   "scene": "battle",
+   "text": "Bologna attacked, and Modena won the Battle of Zappolino."
+  },
+  {
+   "scene": "prize",
+   "text": "Legend says Modena kept the bucket for centuries."
+  },
+  {
+   "scene": "end",
+   "text": "Historians say the real fight was bigger than a bucket, but the story stuck."
+  }
+ ]
+}

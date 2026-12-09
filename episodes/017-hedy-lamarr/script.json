@@ -1,0 +1,34 @@
+{
+ "title": "Hedy Lamarr: The Movie Star Who Patented Wireless Tech 📡",
+ "voice": "am_michael",
+ "speed": 1.12,
+ "hook": [
+  "A MOVIE STAR PATENTED",
+  "A WIRELESS IDEA"
+ ],
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Hedy Lamarr was a famous movie star. She was also an inventor."
+  },
+  {
+   "scene": "idea",
+   "text": "In World War Two, she and composer George Antheil designed a way to guide torpedoes by hopping between radio frequencies."
+  },
+  {
+   "scene": "patent",
+   "text": "Their patent was granted in 1942, but the Navy didn't use it at the time."
+  },
+  {
+   "scene": "later",
+   "text": "Years later, frequency hopping showed up in wireless technology, including Bluetooth."
+  },
+  {
+   "scene": "end",
+   "text": "In 2014, she was inducted into the National Inventors Hall of Fame."
+  }
+ ],
+ "kits": [
+  "art_paper.js"
+ ]
+}

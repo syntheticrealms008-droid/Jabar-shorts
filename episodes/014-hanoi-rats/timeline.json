@@ -1,0 +1,451 @@
+{
+ "duration": 23.465,
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "In 1902, French officials in Hanoi had a rat problem.",
+   "start": 0.25,
+   "end": 4.209
+  },
+  {
+   "i": 1,
+   "scene": "bounty",
+   "text": "So they paid a reward for every rat tail people brought in.",
+   "start": 4.389,
+   "end": 7.499
+  },
+  {
+   "i": 2,
+   "scene": "tails",
+   "text": "Then they started seeing rats with no tails. Reports say people cut off the tails and let the rats go, so they would breed more.",
+   "start": 7.679,
+   "end": 15.412
+  },
+  {
+   "i": 3,
+   "scene": "farms",
+   "text": "Some even raised rats just for the money.",
+   "start": 15.592,
+   "end": 17.888
+  },
+  {
+   "i": 4,
+   "scene": "end",
+   "text": "The plan backfired, and it became a famous example of the cobra effect.",
+   "start": 18.068,
+   "end": 22.385
+  }
+ ],
+ "words": [
+  {
+   "w": "In",
+   "start": 0.25,
+   "end": 0.454,
+   "line": 0
+  },
+  {
+   "w": "1902,",
+   "start": 0.454,
+   "end": 1.515,
+   "line": 0
+  },
+  {
+   "w": "French",
+   "start": 1.515,
+   "end": 1.719,
+   "line": 0
+  },
+  {
+   "w": "officials",
+   "start": 1.719,
+   "end": 2.331,
+   "line": 0
+  },
+  {
+   "w": "in",
+   "start": 2.331,
+   "end": 2.536,
+   "line": 0
+  },
+  {
+   "w": "Hanoi",
+   "start": 2.536,
+   "end": 2.944,
+   "line": 0
+  },
+  {
+   "w": "had",
+   "start": 2.944,
+   "end": 3.148,
+   "line": 0
+  },
+  {
+   "w": "a",
+   "start": 3.148,
+   "end": 3.352,
+   "line": 0
+  },
+  {
+   "w": "rat",
+   "start": 3.352,
+   "end": 3.556,
+   "line": 0
+  },
+  {
+   "w": "problem.",
+   "start": 3.556,
+   "end": 4.209,
+   "line": 0
+  },
+  {
+   "w": "So",
+   "start": 4.389,
+   "end": 4.581,
+   "line": 1
+  },
+  {
+   "w": "they",
+   "start": 4.581,
+   "end": 4.773,
+   "line": 1
+  },
+  {
+   "w": "paid",
+   "start": 4.773,
+   "end": 4.965,
+   "line": 1
+  },
+  {
+   "w": "a",
+   "start": 4.965,
+   "end": 5.157,
+   "line": 1
+  },
+  {
+   "w": "reward",
+   "start": 5.157,
+   "end": 5.541,
+   "line": 1
+  },
+  {
+   "w": "for",
+   "start": 5.541,
+   "end": 5.733,
+   "line": 1
+  },
+  {
+   "w": "every",
+   "start": 5.733,
+   "end": 6.309,
+   "line": 1
+  },
+  {
+   "w": "rat",
+   "start": 6.309,
+   "end": 6.501,
+   "line": 1
+  },
+  {
+   "w": "tail",
+   "start": 6.501,
+   "end": 6.693,
+   "line": 1
+  },
+  {
+   "w": "people",
+   "start": 6.693,
+   "end": 6.884,
+   "line": 1
+  },
+  {
+   "w": "brought",
+   "start": 6.884,
+   "end": 7.076,
+   "line": 1
+  },
+  {
+   "w": "in.",
+   "start": 7.076,
+   "end": 7.499,
+   "line": 1
+  },
+  {
+   "w": "Then",
+   "start": 7.679,
+   "end": 7.932,
+   "line": 2
+  },
+  {
+   "w": "they",
+   "start": 7.932,
+   "end": 8.184,
+   "line": 2
+  },
+  {
+   "w": "started",
+   "start": 8.184,
+   "end": 8.69,
+   "line": 2
+  },
+  {
+   "w": "seeing",
+   "start": 8.69,
+   "end": 8.942,
+   "line": 2
+  },
+  {
+   "w": "rats",
+   "start": 8.942,
+   "end": 9.195,
+   "line": 2
+  },
+  {
+   "w": "with",
+   "start": 9.195,
+   "end": 9.448,
+   "line": 2
+  },
+  {
+   "w": "no",
+   "start": 9.448,
+   "end": 9.701,
+   "line": 2
+  },
+  {
+   "w": "tails.",
+   "start": 9.701,
+   "end": 10.257,
+   "line": 2
+  },
+  {
+   "w": "Reports",
+   "start": 10.257,
+   "end": 10.762,
+   "line": 2
+  },
+  {
+   "w": "say",
+   "start": 10.762,
+   "end": 11.015,
+   "line": 2
+  },
+  {
+   "w": "people",
+   "start": 11.015,
+   "end": 11.267,
+   "line": 2
+  },
+  {
+   "w": "cut",
+   "start": 11.267,
+   "end": 11.52,
+   "line": 2
+  },
+  {
+   "w": "off",
+   "start": 11.52,
+   "end": 11.773,
+   "line": 2
+  },
+  {
+   "w": "the",
+   "start": 11.773,
+   "end": 12.026,
+   "line": 2
+  },
+  {
+   "w": "tails",
+   "start": 12.026,
+   "end": 12.278,
+   "line": 2
+  },
+  {
+   "w": "and",
+   "start": 12.278,
+   "end": 12.531,
+   "line": 2
+  },
+  {
+   "w": "let",
+   "start": 12.531,
+   "end": 12.784,
+   "line": 2
+  },
+  {
+   "w": "the",
+   "start": 12.784,
+   "end": 13.037,
+   "line": 2
+  },
+  {
+   "w": "rats",
+   "start": 13.037,
+   "end": 13.289,
+   "line": 2
+  },
+  {
+   "w": "go,",
+   "start": 13.289,
+   "end": 13.845,
+   "line": 2
+  },
+  {
+   "w": "so",
+   "start": 13.845,
+   "end": 14.098,
+   "line": 2
+  },
+  {
+   "w": "they",
+   "start": 14.098,
+   "end": 14.351,
+   "line": 2
+  },
+  {
+   "w": "would",
+   "start": 14.351,
+   "end": 14.603,
+   "line": 2
+  },
+  {
+   "w": "breed",
+   "start": 14.603,
+   "end": 14.856,
+   "line": 2
+  },
+  {
+   "w": "more.",
+   "start": 14.856,
+   "end": 15.412,
+   "line": 2
+  },
+  {
+   "w": "Some",
+   "start": 15.592,
+   "end": 15.78,
+   "line": 3
+  },
+  {
+   "w": "even",
+   "start": 15.78,
+   "end": 16.157,
+   "line": 3
+  },
+  {
+   "w": "raised",
+   "start": 16.157,
+   "end": 16.533,
+   "line": 3
+  },
+  {
+   "w": "rats",
+   "start": 16.533,
+   "end": 16.721,
+   "line": 3
+  },
+  {
+   "w": "just",
+   "start": 16.721,
+   "end": 16.909,
+   "line": 3
+  },
+  {
+   "w": "for",
+   "start": 16.909,
+   "end": 17.097,
+   "line": 3
+  },
+  {
+   "w": "the",
+   "start": 17.097,
+   "end": 17.286,
+   "line": 3
+  },
+  {
+   "w": "money.",
+   "start": 17.286,
+   "end": 17.888,
+   "line": 3
+  },
+  {
+   "w": "The",
+   "start": 18.068,
+   "end": 18.26,
+   "line": 4
+  },
+  {
+   "w": "plan",
+   "start": 18.26,
+   "end": 18.453,
+   "line": 4
+  },
+  {
+   "w": "backfired,",
+   "start": 18.453,
+   "end": 19.263,
+   "line": 4
+  },
+  {
+   "w": "and",
+   "start": 19.263,
+   "end": 19.456,
+   "line": 4
+  },
+  {
+   "w": "it",
+   "start": 19.456,
+   "end": 19.648,
+   "line": 4
+  },
+  {
+   "w": "became",
+   "start": 19.648,
+   "end": 20.034,
+   "line": 4
+  },
+  {
+   "w": "a",
+   "start": 20.034,
+   "end": 20.227,
+   "line": 4
+  },
+  {
+   "w": "famous",
+   "start": 20.227,
+   "end": 20.612,
+   "line": 4
+  },
+  {
+   "w": "example",
+   "start": 20.612,
+   "end": 20.997,
+   "line": 4
+  },
+  {
+   "w": "of",
+   "start": 20.997,
+   "end": 21.19,
+   "line": 4
+  },
+  {
+   "w": "the",
+   "start": 21.19,
+   "end": 21.383,
+   "line": 4
+  },
+  {
+   "w": "cobra",
+   "start": 21.383,
+   "end": 21.768,
+   "line": 4
+  },
+  {
+   "w": "effect.",
+   "start": 21.768,
+   "end": 22.385,
+   "line": 4
+  }
+ ],
+ "title": "The Hanoi Rat Hunt: Paying for Rat Tails Backfired \ud83d\udc00"
+}

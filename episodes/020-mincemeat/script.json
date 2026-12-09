@@ -1,0 +1,31 @@
+{
+ "title": "Operation Mincemeat: The Fake Officer Who Fooled the Nazis 🕵️",
+ "voice": "am_michael",
+ "speed": 1.12,
+ "hook": [
+  "THE BRITISH FOOLED NAZIS",
+  "WITH A FAKE OFFICER"
+ ],
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "In 1943, Britain planted fake secret papers on a dead man and let the sea carry him to Spain."
+  },
+  {
+   "scene": "who",
+   "text": "They dressed him as a made-up Royal Marines officer called Major William Martin."
+  },
+  {
+   "scene": "found",
+   "text": "A Spanish fisherman found the body, and the papers suggested the Allies would invade Greece, not Sicily."
+  },
+  {
+   "scene": "sicily",
+   "text": "The Allies landed in Sicily in July 1943."
+  },
+  {
+   "scene": "end",
+   "text": "Historians say the trick helped, though its exact effect is hard to measure."
+  }
+ ]
+}

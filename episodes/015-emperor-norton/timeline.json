@@ -1,0 +1,397 @@
+{
+ "duration": 24.628,
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "In 1859, a San Francisco man declared himself Emperor of the United States.",
+   "start": 0.25,
+   "end": 6.857
+  },
+  {
+   "i": 1,
+   "scene": "who",
+   "text": "His name was Joshua Norton, and he sent his announcement to a newspaper, which printed it.",
+   "start": 7.037,
+   "end": 12.254
+  },
+  {
+   "i": 2,
+   "scene": "money",
+   "text": "He issued his own money, and local businesses accepted it.",
+   "start": 12.434,
+   "end": 15.734
+  },
+  {
+   "i": 3,
+   "scene": "city",
+   "text": "The city played along for twenty years.",
+   "start": 15.914,
+   "end": 17.827
+  },
+  {
+   "i": 4,
+   "scene": "end",
+   "text": "When he died in 1880, about ten thousand people came to his funeral.",
+   "start": 18.007,
+   "end": 23.548
+  }
+ ],
+ "words": [
+  {
+   "w": "In",
+   "start": 0.25,
+   "end": 0.483,
+   "line": 0
+  },
+  {
+   "w": "1859,",
+   "start": 0.483,
+   "end": 1.692,
+   "line": 0
+  },
+  {
+   "w": "a",
+   "start": 1.692,
+   "end": 1.925,
+   "line": 0
+  },
+  {
+   "w": "San",
+   "start": 1.925,
+   "end": 2.158,
+   "line": 0
+  },
+  {
+   "w": "Francisco",
+   "start": 2.158,
+   "end": 2.855,
+   "line": 0
+  },
+  {
+   "w": "man",
+   "start": 2.855,
+   "end": 3.088,
+   "line": 0
+  },
+  {
+   "w": "declared",
+   "start": 3.088,
+   "end": 3.786,
+   "line": 0
+  },
+  {
+   "w": "himself",
+   "start": 3.786,
+   "end": 4.251,
+   "line": 0
+  },
+  {
+   "w": "Emperor",
+   "start": 4.251,
+   "end": 4.949,
+   "line": 0
+  },
+  {
+   "w": "of",
+   "start": 4.949,
+   "end": 5.182,
+   "line": 0
+  },
+  {
+   "w": "the",
+   "start": 5.182,
+   "end": 5.414,
+   "line": 0
+  },
+  {
+   "w": "United",
+   "start": 5.414,
+   "end": 6.112,
+   "line": 0
+  },
+  {
+   "w": "States.",
+   "start": 6.112,
+   "end": 6.857,
+   "line": 0
+  },
+  {
+   "w": "His",
+   "start": 7.037,
+   "end": 7.226,
+   "line": 1
+  },
+  {
+   "w": "name",
+   "start": 7.226,
+   "end": 7.415,
+   "line": 1
+  },
+  {
+   "w": "was",
+   "start": 7.415,
+   "end": 7.604,
+   "line": 1
+  },
+  {
+   "w": "Joshua",
+   "start": 7.604,
+   "end": 7.982,
+   "line": 1
+  },
+  {
+   "w": "Norton,",
+   "start": 7.982,
+   "end": 8.587,
+   "line": 1
+  },
+  {
+   "w": "and",
+   "start": 8.587,
+   "end": 8.776,
+   "line": 1
+  },
+  {
+   "w": "he",
+   "start": 8.776,
+   "end": 8.965,
+   "line": 1
+  },
+  {
+   "w": "sent",
+   "start": 8.965,
+   "end": 9.154,
+   "line": 1
+  },
+  {
+   "w": "his",
+   "start": 9.154,
+   "end": 9.343,
+   "line": 1
+  },
+  {
+   "w": "announcement",
+   "start": 9.343,
+   "end": 10.099,
+   "line": 1
+  },
+  {
+   "w": "to",
+   "start": 10.099,
+   "end": 10.288,
+   "line": 1
+  },
+  {
+   "w": "a",
+   "start": 10.288,
+   "end": 10.477,
+   "line": 1
+  },
+  {
+   "w": "newspaper,",
+   "start": 10.477,
+   "end": 11.271,
+   "line": 1
+  },
+  {
+   "w": "which",
+   "start": 11.271,
+   "end": 11.46,
+   "line": 1
+  },
+  {
+   "w": "printed",
+   "start": 11.46,
+   "end": 11.839,
+   "line": 1
+  },
+  {
+   "w": "it.",
+   "start": 11.839,
+   "end": 12.254,
+   "line": 1
+  },
+  {
+   "w": "He",
+   "start": 12.434,
+   "end": 12.596,
+   "line": 2
+  },
+  {
+   "w": "issued",
+   "start": 12.596,
+   "end": 12.92,
+   "line": 2
+  },
+  {
+   "w": "his",
+   "start": 12.92,
+   "end": 13.081,
+   "line": 2
+  },
+  {
+   "w": "own",
+   "start": 13.081,
+   "end": 13.243,
+   "line": 2
+  },
+  {
+   "w": "money,",
+   "start": 13.243,
+   "end": 13.761,
+   "line": 2
+  },
+  {
+   "w": "and",
+   "start": 13.761,
+   "end": 13.923,
+   "line": 2
+  },
+  {
+   "w": "local",
+   "start": 13.923,
+   "end": 14.246,
+   "line": 2
+  },
+  {
+   "w": "businesses",
+   "start": 14.246,
+   "end": 14.893,
+   "line": 2
+  },
+  {
+   "w": "accepted",
+   "start": 14.893,
+   "end": 15.378,
+   "line": 2
+  },
+  {
+   "w": "it.",
+   "start": 15.378,
+   "end": 15.734,
+   "line": 2
+  },
+  {
+   "w": "The",
+   "start": 15.914,
+   "end": 16.085,
+   "line": 3
+  },
+  {
+   "w": "city",
+   "start": 16.085,
+   "end": 16.426,
+   "line": 3
+  },
+  {
+   "w": "played",
+   "start": 16.426,
+   "end": 16.597,
+   "line": 3
+  },
+  {
+   "w": "along",
+   "start": 16.597,
+   "end": 16.939,
+   "line": 3
+  },
+  {
+   "w": "for",
+   "start": 16.939,
+   "end": 17.109,
+   "line": 3
+  },
+  {
+   "w": "twenty",
+   "start": 17.109,
+   "end": 17.451,
+   "line": 3
+  },
+  {
+   "w": "years.",
+   "start": 17.451,
+   "end": 17.827,
+   "line": 3
+  },
+  {
+   "w": "When",
+   "start": 18.007,
+   "end": 18.254,
+   "line": 4
+  },
+  {
+   "w": "he",
+   "start": 18.254,
+   "end": 18.501,
+   "line": 4
+  },
+  {
+   "w": "died",
+   "start": 18.501,
+   "end": 18.749,
+   "line": 4
+  },
+  {
+   "w": "in",
+   "start": 18.749,
+   "end": 18.996,
+   "line": 4
+  },
+  {
+   "w": "1880,",
+   "start": 18.996,
+   "end": 20.283,
+   "line": 4
+  },
+  {
+   "w": "about",
+   "start": 20.283,
+   "end": 20.777,
+   "line": 4
+  },
+  {
+   "w": "ten",
+   "start": 20.777,
+   "end": 21.025,
+   "line": 4
+  },
+  {
+   "w": "thousand",
+   "start": 21.025,
+   "end": 21.52,
+   "line": 4
+  },
+  {
+   "w": "people",
+   "start": 21.52,
+   "end": 21.767,
+   "line": 4
+  },
+  {
+   "w": "came",
+   "start": 21.767,
+   "end": 22.014,
+   "line": 4
+  },
+  {
+   "w": "to",
+   "start": 22.014,
+   "end": 22.262,
+   "line": 4
+  },
+  {
+   "w": "his",
+   "start": 22.262,
+   "end": 22.509,
+   "line": 4
+  },
+  {
+   "w": "funeral.",
+   "start": 22.509,
+   "end": 23.548,
+   "line": 4
+  }
+ ],
+ "title": "Emperor Norton: The Man Who Declared Himself Emperor \ud83d\udc51"
+}

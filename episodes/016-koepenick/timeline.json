@@ -1,0 +1,475 @@
+{
+ "duration": 25.95,
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "In 1906, a poor shoemaker named Wilhelm Voigt bought a used army captain's uniform.",
+   "start": 0.25,
+   "end": 6.234
+  },
+  {
+   "i": 1,
+   "scene": "soldiers",
+   "text": "Dressed as a captain, he stopped some soldiers and ordered them to follow him to the town of K\u00f6penick.",
+   "start": 6.414,
+   "end": 11.97
+  },
+  {
+   "i": 2,
+   "scene": "hall",
+   "text": "They seized the town hall and arrested the mayor, because the uniform said he was in charge.",
+   "start": 12.15,
+   "end": 17.394
+  },
+  {
+   "i": 3,
+   "scene": "money",
+   "text": "Voigt walked away with about four thousand marks.",
+   "start": 17.574,
+   "end": 20.225
+  },
+  {
+   "i": 4,
+   "scene": "end",
+   "text": "He was caught later, but the Kaiser pardoned him, and Germany loved the story.",
+   "start": 20.405,
+   "end": 24.87
+  }
+ ],
+ "words": [
+  {
+   "w": "In",
+   "start": 0.25,
+   "end": 0.461,
+   "line": 0
+  },
+  {
+   "w": "1906,",
+   "start": 0.461,
+   "end": 1.556,
+   "line": 0
+  },
+  {
+   "w": "a",
+   "start": 1.556,
+   "end": 1.767,
+   "line": 0
+  },
+  {
+   "w": "poor",
+   "start": 1.767,
+   "end": 1.978,
+   "line": 0
+  },
+  {
+   "w": "shoemaker",
+   "start": 1.978,
+   "end": 2.61,
+   "line": 0
+  },
+  {
+   "w": "named",
+   "start": 2.61,
+   "end": 3.032,
+   "line": 0
+  },
+  {
+   "w": "Wilhelm",
+   "start": 3.032,
+   "end": 3.453,
+   "line": 0
+  },
+  {
+   "w": "Voigt",
+   "start": 3.453,
+   "end": 3.664,
+   "line": 0
+  },
+  {
+   "w": "bought",
+   "start": 3.664,
+   "end": 3.874,
+   "line": 0
+  },
+  {
+   "w": "a",
+   "start": 3.874,
+   "end": 4.085,
+   "line": 0
+  },
+  {
+   "w": "used",
+   "start": 4.085,
+   "end": 4.507,
+   "line": 0
+  },
+  {
+   "w": "army",
+   "start": 4.507,
+   "end": 4.928,
+   "line": 0
+  },
+  {
+   "w": "captain's",
+   "start": 4.928,
+   "end": 5.349,
+   "line": 0
+  },
+  {
+   "w": "uniform.",
+   "start": 5.349,
+   "end": 6.234,
+   "line": 0
+  },
+  {
+   "w": "Dressed",
+   "start": 6.414,
+   "end": 6.792,
+   "line": 1
+  },
+  {
+   "w": "as",
+   "start": 6.792,
+   "end": 6.981,
+   "line": 1
+  },
+  {
+   "w": "a",
+   "start": 6.981,
+   "end": 7.17,
+   "line": 1
+  },
+  {
+   "w": "captain,",
+   "start": 7.17,
+   "end": 7.775,
+   "line": 1
+  },
+  {
+   "w": "he",
+   "start": 7.775,
+   "end": 7.964,
+   "line": 1
+  },
+  {
+   "w": "stopped",
+   "start": 7.964,
+   "end": 8.342,
+   "line": 1
+  },
+  {
+   "w": "some",
+   "start": 8.342,
+   "end": 8.531,
+   "line": 1
+  },
+  {
+   "w": "soldiers",
+   "start": 8.531,
+   "end": 8.909,
+   "line": 1
+  },
+  {
+   "w": "and",
+   "start": 8.909,
+   "end": 9.098,
+   "line": 1
+  },
+  {
+   "w": "ordered",
+   "start": 9.098,
+   "end": 9.665,
+   "line": 1
+  },
+  {
+   "w": "them",
+   "start": 9.665,
+   "end": 9.854,
+   "line": 1
+  },
+  {
+   "w": "to",
+   "start": 9.854,
+   "end": 10.043,
+   "line": 1
+  },
+  {
+   "w": "follow",
+   "start": 10.043,
+   "end": 10.421,
+   "line": 1
+  },
+  {
+   "w": "him",
+   "start": 10.421,
+   "end": 10.61,
+   "line": 1
+  },
+  {
+   "w": "to",
+   "start": 10.61,
+   "end": 10.799,
+   "line": 1
+  },
+  {
+   "w": "the",
+   "start": 10.799,
+   "end": 10.988,
+   "line": 1
+  },
+  {
+   "w": "town",
+   "start": 10.988,
+   "end": 11.177,
+   "line": 1
+  },
+  {
+   "w": "of",
+   "start": 11.177,
+   "end": 11.366,
+   "line": 1
+  },
+  {
+   "w": "K\u00f6penick.",
+   "start": 11.366,
+   "end": 11.97,
+   "line": 1
+  },
+  {
+   "w": "They",
+   "start": 12.15,
+   "end": 12.357,
+   "line": 2
+  },
+  {
+   "w": "seized",
+   "start": 12.357,
+   "end": 12.77,
+   "line": 2
+  },
+  {
+   "w": "the",
+   "start": 12.77,
+   "end": 12.976,
+   "line": 2
+  },
+  {
+   "w": "town",
+   "start": 12.976,
+   "end": 13.182,
+   "line": 2
+  },
+  {
+   "w": "hall",
+   "start": 13.182,
+   "end": 13.389,
+   "line": 2
+  },
+  {
+   "w": "and",
+   "start": 13.389,
+   "end": 13.595,
+   "line": 2
+  },
+  {
+   "w": "arrested",
+   "start": 13.595,
+   "end": 14.215,
+   "line": 2
+  },
+  {
+   "w": "the",
+   "start": 14.215,
+   "end": 14.421,
+   "line": 2
+  },
+  {
+   "w": "mayor,",
+   "start": 14.421,
+   "end": 14.875,
+   "line": 2
+  },
+  {
+   "w": "because",
+   "start": 14.875,
+   "end": 15.288,
+   "line": 2
+  },
+  {
+   "w": "the",
+   "start": 15.288,
+   "end": 15.495,
+   "line": 2
+  },
+  {
+   "w": "uniform",
+   "start": 15.495,
+   "end": 16.114,
+   "line": 2
+  },
+  {
+   "w": "said",
+   "start": 16.114,
+   "end": 16.32,
+   "line": 2
+  },
+  {
+   "w": "he",
+   "start": 16.32,
+   "end": 16.527,
+   "line": 2
+  },
+  {
+   "w": "was",
+   "start": 16.527,
+   "end": 16.733,
+   "line": 2
+  },
+  {
+   "w": "in",
+   "start": 16.733,
+   "end": 16.94,
+   "line": 2
+  },
+  {
+   "w": "charge.",
+   "start": 16.94,
+   "end": 17.394,
+   "line": 2
+  },
+  {
+   "w": "Voigt",
+   "start": 17.574,
+   "end": 17.775,
+   "line": 3
+  },
+  {
+   "w": "walked",
+   "start": 17.775,
+   "end": 18.176,
+   "line": 3
+  },
+  {
+   "w": "away",
+   "start": 18.176,
+   "end": 18.578,
+   "line": 3
+  },
+  {
+   "w": "with",
+   "start": 18.578,
+   "end": 18.779,
+   "line": 3
+  },
+  {
+   "w": "about",
+   "start": 18.779,
+   "end": 19.181,
+   "line": 3
+  },
+  {
+   "w": "four",
+   "start": 19.181,
+   "end": 19.382,
+   "line": 3
+  },
+  {
+   "w": "thousand",
+   "start": 19.382,
+   "end": 19.783,
+   "line": 3
+  },
+  {
+   "w": "marks.",
+   "start": 19.783,
+   "end": 20.225,
+   "line": 3
+  },
+  {
+   "w": "He",
+   "start": 20.405,
+   "end": 20.58,
+   "line": 4
+  },
+  {
+   "w": "was",
+   "start": 20.58,
+   "end": 20.754,
+   "line": 4
+  },
+  {
+   "w": "caught",
+   "start": 20.754,
+   "end": 20.929,
+   "line": 4
+  },
+  {
+   "w": "later,",
+   "start": 20.929,
+   "end": 21.487,
+   "line": 4
+  },
+  {
+   "w": "but",
+   "start": 21.487,
+   "end": 21.661,
+   "line": 4
+  },
+  {
+   "w": "the",
+   "start": 21.661,
+   "end": 21.836,
+   "line": 4
+  },
+  {
+   "w": "Kaiser",
+   "start": 21.836,
+   "end": 22.184,
+   "line": 4
+  },
+  {
+   "w": "pardoned",
+   "start": 22.184,
+   "end": 22.708,
+   "line": 4
+  },
+  {
+   "w": "him,",
+   "start": 22.708,
+   "end": 23.091,
+   "line": 4
+  },
+  {
+   "w": "and",
+   "start": 23.091,
+   "end": 23.266,
+   "line": 4
+  },
+  {
+   "w": "Germany",
+   "start": 23.266,
+   "end": 23.789,
+   "line": 4
+  },
+  {
+   "w": "loved",
+   "start": 23.789,
+   "end": 24.138,
+   "line": 4
+  },
+  {
+   "w": "the",
+   "start": 24.138,
+   "end": 24.312,
+   "line": 4
+  },
+  {
+   "w": "story.",
+   "start": 24.312,
+   "end": 24.87,
+   "line": 4
+  }
+ ],
+ "title": "The Captain of K\u00f6penick: One Uniform Took Over a Town \ud83c\udf96\ufe0f"
+}

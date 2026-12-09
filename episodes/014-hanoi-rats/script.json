@@ -1,0 +1,34 @@
+{
+ "title": "The Hanoi Rat Hunt: Paying for Rat Tails Backfired 🐀",
+ "voice": "am_michael",
+ "speed": 1.12,
+ "hook": [
+  "PAYING FOR RAT TAILS",
+  "TOTALLY BACKFIRED"
+ ],
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "In 1902, French officials in Hanoi had a rat problem."
+  },
+  {
+   "scene": "bounty",
+   "text": "So they paid a reward for every rat tail people brought in."
+  },
+  {
+   "scene": "tails",
+   "text": "Then they started seeing rats with no tails. Reports say people cut off the tails and let the rats go, so they would breed more."
+  },
+  {
+   "scene": "farms",
+   "text": "Some even raised rats just for the money."
+  },
+  {
+   "scene": "end",
+   "text": "The plan backfired, and it became a famous example of the cobra effect."
+  }
+ ],
+ "kits": [
+  "art_paper.js"
+ ]
+}

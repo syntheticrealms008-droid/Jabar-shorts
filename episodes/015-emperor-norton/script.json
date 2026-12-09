@@ -1,0 +1,31 @@
+{
+ "title": "Emperor Norton: The Man Who Declared Himself Emperor 👑",
+ "voice": "am_michael",
+ "speed": 1.12,
+ "hook": [
+  "A MAN DECLARED HIMSELF",
+  "EMPEROR OF AMERICA"
+ ],
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "In 1859, a San Francisco man declared himself Emperor of the United States."
+  },
+  {
+   "scene": "who",
+   "text": "His name was Joshua Norton, and he sent his announcement to a newspaper, which printed it."
+  },
+  {
+   "scene": "money",
+   "text": "He issued his own money, and local businesses accepted it."
+  },
+  {
+   "scene": "city",
+   "text": "The city played along for twenty years."
+  },
+  {
+   "scene": "end",
+   "text": "When he died in 1880, about ten thousand people came to his funeral."
+  }
+ ]
+}
