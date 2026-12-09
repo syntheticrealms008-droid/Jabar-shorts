@@ -20,7 +20,7 @@ SCENES.pipe = (g, lt, c, svg) => { jungle(g, svg, '#cfe3c0', '#f0f8e4'); pipe(g,
 SCENES.collar = (g, lt, c, svg) => { jungle(g, svg, '#cfe3c0', '#f0f8e4'); pipe(g, 520, 1100, 1120, 90);
   dog(g, 330, 1500, 1.5, { t: lt, collar: true }); const w = el('path', { d: `M380 1370 Q500 ${1380 + Math.sin(lt * 4) * 12} 660 1130`, stroke: '#e4b43a', 'stroke-width': 10, fill: 'none', 'stroke-linecap': 'round' }, g);
   const s = soldier(g); personPose(s, { x: 820, y: 1560, s: 1.0, flip: true, t: lt, look: [-0.8, 0], armL: 60 });
-  const k = popIn(lt, c.word(0, 6)); if (k > 0) { const b = el('g', {}, g); tf(b, 540, 560, k, -4); burst(b, 0, 0, 250, PAL.sun, 14); txt(b, 'WIRE + COLLAR', 0, 30, 84, INK); } };
+  const k = popIn(lt, c.word(0, 6)); if (k > 0) { const b = el('g', {}, g); tf(b, 540, 560, k, -4); burst(b, 0, 0, 250, PAL.red, 14); txt(b, 'WIRE + COLLAR', 0, 30, 84, '#fff'); } };
 SCENES.fast = (g, lt, c, svg) => { jungle(g, svg, '#cfe3c0', '#f0f8e4'); pipe(g, 80, 1000, 1170, 110);
   const sx = clamp(lt / 2.0); dog(g, lerp(960, 160, easeInOut(sx)), 1230, 0.55, { t: lt, flip: true, crawl: true, collar: true });
   el('rect', { x: 80, y: 1070, width: 920, height: 200, rx: 20, fill: '#8e98a4', opacity: 0.45 }, g);
@@ -29,4 +29,4 @@ SCENES.fast = (g, lt, c, svg) => { jungle(g, svg, '#cfe3c0', '#f0f8e4'); pipe(g,
 SCENES.end = (g, lt, c, svg) => { skyBg(g, svg, '#c0d8f0', '#f0f6ff'); ground(g, 1320, '#8ac06a', '#6aa04c');
   const st = el('g', {}, g); tf(st, 540, 1330, 1.35); blob(st, { d: 'M-200 0 L-200 -90 L200 -90 L200 0Z', fill: '#9a9aa4' }); txt(st, 'SMOKY', 0, -30, 60, '#fff', { sw: 0 });
   const dg = dog(st, 0, -90, 1.2, { t: 0 }); dg.querySelectorAll('path,ellipse,circle').forEach(n => { if (n.getAttribute('fill') !== INK) n.setAttribute('fill', '#a56a2e'); });
-  const k = popIn(lt, c.word(0, 6)); if (k > 0) { const b = el('g', {}, g); tf(b, 540, 560, k, -4); burst(b, 0, 0, 250, PAL.sun, 16); txt(b, 'BRONZE STATUE', 0, 30, 84, INK); } };
+  const k = popIn(lt, c.word(0, 6)); if (k > 0) { const b = el('g', {}, g); tf(b, 540, 560, k, -4); burst(b, 0, 0, 250, PAL.teal, 16); txt(b, 'BRONZE STATUE', 0, 30, 84, '#fff'); } };
