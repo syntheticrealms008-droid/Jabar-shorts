@@ -10,3 +10,4 @@ episodes/*/_fxtmp/
 episodes/*/*.log
 episodes/*/chk_*.jpg
 book/book.txt
+private/
