@@ -1,0 +1,1164 @@
+{
+ "duration": 56.533,
+ "lines": [
+  {
+   "i": 0,
+   "scene": "room",
+   "text": "The unicorn was in his room when he returned, standing where the sunlight pooled, as if listening to something just beyond hearing.",
+   "start": 0.25,
+   "end": 7.437
+  },
+  {
+   "i": 1,
+   "scene": "origin",
+   "text": "Her name was Sparkle. She had appeared at the garden gate when he was four, and looked at him with eyes that were silver and deep and absolutely certain.",
+   "start": 7.617,
+   "end": 15.632
+  },
+  {
+   "i": 2,
+   "scene": "origin",
+   "text": "No one ever explained her. His mother finally stopped trying to file her under any known category.",
+   "start": 15.812,
+   "end": 21.202
+  },
+  {
+   "i": 3,
+   "scene": "horn",
+   "text": "Her coat was the color of new snow, her mane flowed in silver waves, and her horn glowed: silver for attention, gold for joy, a deep warning red when something was wrong.",
+   "start": 21.382,
+   "end": 30.962
+  },
+  {
+   "i": 4,
+   "scene": "horn",
+   "text": "This morning it was the soft silver of gentle questions.",
+   "start": 31.142,
+   "end": 34.239
+  },
+  {
+   "i": 5,
+   "scene": "talk",
+   "text": "\"Don't look at me like that,\" Robbie said. \"I'm fine. I was watching them again.\"",
+   "start": 34.419,
+   "end": 38.546
+  },
+  {
+   "i": 6,
+   "scene": "talk",
+   "text": "Sparkle pressed her nose to his cheek, and the warmth travelled further than it should have.",
+   "start": 38.726,
+   "end": 43.206
+  },
+  {
+   "i": 7,
+   "scene": "talk",
+   "text": "\"I know there's something else,\" he said quietly. \"I just haven't found it yet.\"",
+   "start": 43.386,
+   "end": 47.711
+  },
+  {
+   "i": 8,
+   "scene": "shelf",
+   "text": "Sparkle lifted her head and looked at the tall shelf of old books above his desk.",
+   "start": 47.891,
+   "end": 51.977
+  },
+  {
+   "i": 9,
+   "scene": "shelf",
+   "text": "\"I've read everything up there.\" She looked again. \"...Haven't I?\"",
+   "start": 52.157,
+   "end": 55.453
+  }
+ ],
+ "words": [
+  {
+   "w": "The",
+   "start": 0.25,
+   "end": 0.441,
+   "line": 0
+  },
+  {
+   "w": "unicorn",
+   "start": 0.441,
+   "end": 1.015,
+   "line": 0
+  },
+  {
+   "w": "was",
+   "start": 1.015,
+   "end": 1.206,
+   "line": 0
+  },
+  {
+   "w": "in",
+   "start": 1.206,
+   "end": 1.397,
+   "line": 0
+  },
+  {
+   "w": "his",
+   "start": 1.397,
+   "end": 1.588,
+   "line": 0
+  },
+  {
+   "w": "room",
+   "start": 1.588,
+   "end": 1.779,
+   "line": 0
+  },
+  {
+   "w": "when",
+   "start": 1.779,
+   "end": 1.97,
+   "line": 0
+  },
+  {
+   "w": "he",
+   "start": 1.97,
+   "end": 2.161,
+   "line": 0
+  },
+  {
+   "w": "returned,",
+   "start": 2.161,
+   "end": 2.964,
+   "line": 0
+  },
+  {
+   "w": "standing",
+   "start": 2.964,
+   "end": 3.347,
+   "line": 0
+  },
+  {
+   "w": "where",
+   "start": 3.347,
+   "end": 3.538,
+   "line": 0
+  },
+  {
+   "w": "the",
+   "start": 3.538,
+   "end": 3.729,
+   "line": 0
+  },
+  {
+   "w": "sunlight",
+   "start": 3.729,
+   "end": 4.111,
+   "line": 0
+  },
+  {
+   "w": "pooled,",
+   "start": 4.111,
+   "end": 4.723,
+   "line": 0
+  },
+  {
+   "w": "as",
+   "start": 4.723,
+   "end": 4.914,
+   "line": 0
+  },
+  {
+   "w": "if",
+   "start": 4.914,
+   "end": 5.105,
+   "line": 0
+  },
+  {
+   "w": "listening",
+   "start": 5.105,
+   "end": 5.678,
+   "line": 0
+  },
+  {
+   "w": "to",
+   "start": 5.678,
+   "end": 5.87,
+   "line": 0
+  },
+  {
+   "w": "something",
+   "start": 5.87,
+   "end": 6.443,
+   "line": 0
+  },
+  {
+   "w": "just",
+   "start": 6.443,
+   "end": 6.634,
+   "line": 0
+  },
+  {
+   "w": "beyond",
+   "start": 6.634,
+   "end": 6.825,
+   "line": 0
+  },
+  {
+   "w": "hearing.",
+   "start": 6.825,
+   "end": 7.437,
+   "line": 0
+  },
+  {
+   "w": "Her",
+   "start": 7.617,
+   "end": 7.805,
+   "line": 1
+  },
+  {
+   "w": "name",
+   "start": 7.805,
+   "end": 7.993,
+   "line": 1
+  },
+  {
+   "w": "was",
+   "start": 7.993,
+   "end": 8.181,
+   "line": 1
+  },
+  {
+   "w": "Sparkle.",
+   "start": 8.181,
+   "end": 8.595,
+   "line": 1
+  },
+  {
+   "w": "She",
+   "start": 8.595,
+   "end": 8.784,
+   "line": 1
+  },
+  {
+   "w": "had",
+   "start": 8.784,
+   "end": 8.972,
+   "line": 1
+  },
+  {
+   "w": "appeared",
+   "start": 8.972,
+   "end": 9.536,
+   "line": 1
+  },
+  {
+   "w": "at",
+   "start": 9.536,
+   "end": 9.724,
+   "line": 1
+  },
+  {
+   "w": "the",
+   "start": 9.724,
+   "end": 9.912,
+   "line": 1
+  },
+  {
+   "w": "garden",
+   "start": 9.912,
+   "end": 10.289,
+   "line": 1
+  },
+  {
+   "w": "gate",
+   "start": 10.289,
+   "end": 10.477,
+   "line": 1
+  },
+  {
+   "w": "when",
+   "start": 10.477,
+   "end": 10.665,
+   "line": 1
+  },
+  {
+   "w": "he",
+   "start": 10.665,
+   "end": 10.853,
+   "line": 1
+  },
+  {
+   "w": "was",
+   "start": 10.853,
+   "end": 11.041,
+   "line": 1
+  },
+  {
+   "w": "four,",
+   "start": 11.041,
+   "end": 11.455,
+   "line": 1
+  },
+  {
+   "w": "and",
+   "start": 11.455,
+   "end": 11.644,
+   "line": 1
+  },
+  {
+   "w": "looked",
+   "start": 11.644,
+   "end": 12.02,
+   "line": 1
+  },
+  {
+   "w": "at",
+   "start": 12.02,
+   "end": 12.208,
+   "line": 1
+  },
+  {
+   "w": "him",
+   "start": 12.208,
+   "end": 12.396,
+   "line": 1
+  },
+  {
+   "w": "with",
+   "start": 12.396,
+   "end": 12.584,
+   "line": 1
+  },
+  {
+   "w": "eyes",
+   "start": 12.584,
+   "end": 12.772,
+   "line": 1
+  },
+  {
+   "w": "that",
+   "start": 12.772,
+   "end": 12.961,
+   "line": 1
+  },
+  {
+   "w": "were",
+   "start": 12.961,
+   "end": 13.149,
+   "line": 1
+  },
+  {
+   "w": "silver",
+   "start": 13.149,
+   "end": 13.525,
+   "line": 1
+  },
+  {
+   "w": "and",
+   "start": 13.525,
+   "end": 13.713,
+   "line": 1
+  },
+  {
+   "w": "deep",
+   "start": 13.713,
+   "end": 13.901,
+   "line": 1
+  },
+  {
+   "w": "and",
+   "start": 13.901,
+   "end": 14.09,
+   "line": 1
+  },
+  {
+   "w": "absolutely",
+   "start": 14.09,
+   "end": 15.03,
+   "line": 1
+  },
+  {
+   "w": "certain.",
+   "start": 15.03,
+   "end": 15.632,
+   "line": 1
+  },
+  {
+   "w": "No",
+   "start": 15.812,
+   "end": 15.979,
+   "line": 2
+  },
+  {
+   "w": "one",
+   "start": 15.979,
+   "end": 16.311,
+   "line": 2
+  },
+  {
+   "w": "ever",
+   "start": 16.311,
+   "end": 16.644,
+   "line": 2
+  },
+  {
+   "w": "explained",
+   "start": 16.644,
+   "end": 17.143,
+   "line": 2
+  },
+  {
+   "w": "her.",
+   "start": 17.143,
+   "end": 17.509,
+   "line": 2
+  },
+  {
+   "w": "His",
+   "start": 17.509,
+   "end": 17.676,
+   "line": 2
+  },
+  {
+   "w": "mother",
+   "start": 17.676,
+   "end": 18.008,
+   "line": 2
+  },
+  {
+   "w": "finally",
+   "start": 18.008,
+   "end": 18.507,
+   "line": 2
+  },
+  {
+   "w": "stopped",
+   "start": 18.507,
+   "end": 18.84,
+   "line": 2
+  },
+  {
+   "w": "trying",
+   "start": 18.84,
+   "end": 19.006,
+   "line": 2
+  },
+  {
+   "w": "to",
+   "start": 19.006,
+   "end": 19.173,
+   "line": 2
+  },
+  {
+   "w": "file",
+   "start": 19.173,
+   "end": 19.339,
+   "line": 2
+  },
+  {
+   "w": "her",
+   "start": 19.339,
+   "end": 19.505,
+   "line": 2
+  },
+  {
+   "w": "under",
+   "start": 19.505,
+   "end": 19.838,
+   "line": 2
+  },
+  {
+   "w": "any",
+   "start": 19.838,
+   "end": 20.171,
+   "line": 2
+  },
+  {
+   "w": "known",
+   "start": 20.171,
+   "end": 20.337,
+   "line": 2
+  },
+  {
+   "w": "category.",
+   "start": 20.337,
+   "end": 21.202,
+   "line": 2
+  },
+  {
+   "w": "Her",
+   "start": 21.382,
+   "end": 21.578,
+   "line": 3
+  },
+  {
+   "w": "coat",
+   "start": 21.578,
+   "end": 21.773,
+   "line": 3
+  },
+  {
+   "w": "was",
+   "start": 21.773,
+   "end": 21.969,
+   "line": 3
+  },
+  {
+   "w": "the",
+   "start": 21.969,
+   "end": 22.164,
+   "line": 3
+  },
+  {
+   "w": "color",
+   "start": 22.164,
+   "end": 22.555,
+   "line": 3
+  },
+  {
+   "w": "of",
+   "start": 22.555,
+   "end": 22.751,
+   "line": 3
+  },
+  {
+   "w": "new",
+   "start": 22.751,
+   "end": 22.946,
+   "line": 3
+  },
+  {
+   "w": "snow,",
+   "start": 22.946,
+   "end": 23.376,
+   "line": 3
+  },
+  {
+   "w": "her",
+   "start": 23.376,
+   "end": 23.572,
+   "line": 3
+  },
+  {
+   "w": "mane",
+   "start": 23.572,
+   "end": 23.767,
+   "line": 3
+  },
+  {
+   "w": "flowed",
+   "start": 23.767,
+   "end": 24.158,
+   "line": 3
+  },
+  {
+   "w": "in",
+   "start": 24.158,
+   "end": 24.354,
+   "line": 3
+  },
+  {
+   "w": "silver",
+   "start": 24.354,
+   "end": 24.745,
+   "line": 3
+  },
+  {
+   "w": "waves,",
+   "start": 24.745,
+   "end": 25.371,
+   "line": 3
+  },
+  {
+   "w": "and",
+   "start": 25.371,
+   "end": 25.566,
+   "line": 3
+  },
+  {
+   "w": "her",
+   "start": 25.566,
+   "end": 25.762,
+   "line": 3
+  },
+  {
+   "w": "horn",
+   "start": 25.762,
+   "end": 25.957,
+   "line": 3
+  },
+  {
+   "w": "glowed:",
+   "start": 25.957,
+   "end": 26.348,
+   "line": 3
+  },
+  {
+   "w": "silver",
+   "start": 26.348,
+   "end": 26.739,
+   "line": 3
+  },
+  {
+   "w": "for",
+   "start": 26.739,
+   "end": 26.935,
+   "line": 3
+  },
+  {
+   "w": "attention,",
+   "start": 26.935,
+   "end": 27.756,
+   "line": 3
+  },
+  {
+   "w": "gold",
+   "start": 27.756,
+   "end": 27.951,
+   "line": 3
+  },
+  {
+   "w": "for",
+   "start": 27.951,
+   "end": 28.147,
+   "line": 3
+  },
+  {
+   "w": "joy,",
+   "start": 28.147,
+   "end": 28.577,
+   "line": 3
+  },
+  {
+   "w": "a",
+   "start": 28.577,
+   "end": 28.773,
+   "line": 3
+  },
+  {
+   "w": "deep",
+   "start": 28.773,
+   "end": 28.968,
+   "line": 3
+  },
+  {
+   "w": "warning",
+   "start": 28.968,
+   "end": 29.359,
+   "line": 3
+  },
+  {
+   "w": "red",
+   "start": 29.359,
+   "end": 29.555,
+   "line": 3
+  },
+  {
+   "w": "when",
+   "start": 29.555,
+   "end": 29.75,
+   "line": 3
+  },
+  {
+   "w": "something",
+   "start": 29.75,
+   "end": 30.337,
+   "line": 3
+  },
+  {
+   "w": "was",
+   "start": 30.337,
+   "end": 30.532,
+   "line": 3
+  },
+  {
+   "w": "wrong.",
+   "start": 30.532,
+   "end": 30.962,
+   "line": 3
+  },
+  {
+   "w": "This",
+   "start": 31.142,
+   "end": 31.36,
+   "line": 4
+  },
+  {
+   "w": "morning",
+   "start": 31.36,
+   "end": 31.797,
+   "line": 4
+  },
+  {
+   "w": "it",
+   "start": 31.797,
+   "end": 32.015,
+   "line": 4
+  },
+  {
+   "w": "was",
+   "start": 32.015,
+   "end": 32.233,
+   "line": 4
+  },
+  {
+   "w": "the",
+   "start": 32.233,
+   "end": 32.451,
+   "line": 4
+  },
+  {
+   "w": "soft",
+   "start": 32.451,
+   "end": 32.669,
+   "line": 4
+  },
+  {
+   "w": "silver",
+   "start": 32.669,
+   "end": 33.105,
+   "line": 4
+  },
+  {
+   "w": "of",
+   "start": 33.105,
+   "end": 33.323,
+   "line": 4
+  },
+  {
+   "w": "gentle",
+   "start": 33.323,
+   "end": 33.541,
+   "line": 4
+  },
+  {
+   "w": "questions.",
+   "start": 33.541,
+   "end": 34.239,
+   "line": 4
+  },
+  {
+   "w": "\"Don't",
+   "start": 34.419,
+   "end": 34.632,
+   "line": 5
+  },
+  {
+   "w": "look",
+   "start": 34.632,
+   "end": 34.844,
+   "line": 5
+  },
+  {
+   "w": "at",
+   "start": 34.844,
+   "end": 35.057,
+   "line": 5
+  },
+  {
+   "w": "me",
+   "start": 35.057,
+   "end": 35.27,
+   "line": 5
+  },
+  {
+   "w": "like",
+   "start": 35.27,
+   "end": 35.482,
+   "line": 5
+  },
+  {
+   "w": "that,\"",
+   "start": 35.482,
+   "end": 35.695,
+   "line": 5
+  },
+  {
+   "w": "Robbie",
+   "start": 35.695,
+   "end": 35.908,
+   "line": 5
+  },
+  {
+   "w": "said.",
+   "start": 35.908,
+   "end": 36.376,
+   "line": 5
+  },
+  {
+   "w": "\"I'm",
+   "start": 36.376,
+   "end": 36.589,
+   "line": 5
+  },
+  {
+   "w": "fine.",
+   "start": 36.589,
+   "end": 37.057,
+   "line": 5
+  },
+  {
+   "w": "I",
+   "start": 37.057,
+   "end": 37.269,
+   "line": 5
+  },
+  {
+   "w": "was",
+   "start": 37.269,
+   "end": 37.482,
+   "line": 5
+  },
+  {
+   "w": "watching",
+   "start": 37.482,
+   "end": 37.908,
+   "line": 5
+  },
+  {
+   "w": "them",
+   "start": 37.908,
+   "end": 38.12,
+   "line": 5
+  },
+  {
+   "w": "again.\"",
+   "start": 38.12,
+   "end": 38.546,
+   "line": 5
+  },
+  {
+   "w": "Sparkle",
+   "start": 38.726,
+   "end": 38.926,
+   "line": 6
+  },
+  {
+   "w": "pressed",
+   "start": 38.926,
+   "end": 39.326,
+   "line": 6
+  },
+  {
+   "w": "her",
+   "start": 39.326,
+   "end": 39.526,
+   "line": 6
+  },
+  {
+   "w": "nose",
+   "start": 39.526,
+   "end": 39.726,
+   "line": 6
+  },
+  {
+   "w": "to",
+   "start": 39.726,
+   "end": 39.926,
+   "line": 6
+  },
+  {
+   "w": "his",
+   "start": 39.926,
+   "end": 40.126,
+   "line": 6
+  },
+  {
+   "w": "cheek,",
+   "start": 40.126,
+   "end": 40.566,
+   "line": 6
+  },
+  {
+   "w": "and",
+   "start": 40.566,
+   "end": 40.766,
+   "line": 6
+  },
+  {
+   "w": "the",
+   "start": 40.766,
+   "end": 40.966,
+   "line": 6
+  },
+  {
+   "w": "warmth",
+   "start": 40.966,
+   "end": 41.166,
+   "line": 6
+  },
+  {
+   "w": "travelled",
+   "start": 41.166,
+   "end": 41.766,
+   "line": 6
+  },
+  {
+   "w": "further",
+   "start": 41.766,
+   "end": 42.166,
+   "line": 6
+  },
+  {
+   "w": "than",
+   "start": 42.166,
+   "end": 42.366,
+   "line": 6
+  },
+  {
+   "w": "it",
+   "start": 42.366,
+   "end": 42.566,
+   "line": 6
+  },
+  {
+   "w": "should",
+   "start": 42.566,
+   "end": 42.766,
+   "line": 6
+  },
+  {
+   "w": "have.",
+   "start": 42.766,
+   "end": 43.206,
+   "line": 6
+  },
+  {
+   "w": "\"I",
+   "start": 43.386,
+   "end": 43.6,
+   "line": 7
+  },
+  {
+   "w": "know",
+   "start": 43.6,
+   "end": 43.814,
+   "line": 7
+  },
+  {
+   "w": "there's",
+   "start": 43.814,
+   "end": 44.243,
+   "line": 7
+  },
+  {
+   "w": "something",
+   "start": 44.243,
+   "end": 44.885,
+   "line": 7
+  },
+  {
+   "w": "else,\"",
+   "start": 44.885,
+   "end": 45.099,
+   "line": 7
+  },
+  {
+   "w": "he",
+   "start": 45.099,
+   "end": 45.313,
+   "line": 7
+  },
+  {
+   "w": "said",
+   "start": 45.313,
+   "end": 45.527,
+   "line": 7
+  },
+  {
+   "w": "quietly.",
+   "start": 45.527,
+   "end": 46.212,
+   "line": 7
+  },
+  {
+   "w": "\"I",
+   "start": 46.212,
+   "end": 46.426,
+   "line": 7
+  },
+  {
+   "w": "just",
+   "start": 46.426,
+   "end": 46.641,
+   "line": 7
+  },
+  {
+   "w": "haven't",
+   "start": 46.641,
+   "end": 47.069,
+   "line": 7
+  },
+  {
+   "w": "found",
+   "start": 47.069,
+   "end": 47.283,
+   "line": 7
+  },
+  {
+   "w": "it",
+   "start": 47.283,
+   "end": 47.497,
+   "line": 7
+  },
+  {
+   "w": "yet.\"",
+   "start": 47.497,
+   "end": 47.711,
+   "line": 7
+  },
+  {
+   "w": "Sparkle",
+   "start": 47.891,
+   "end": 48.093,
+   "line": 8
+  },
+  {
+   "w": "lifted",
+   "start": 48.093,
+   "end": 48.498,
+   "line": 8
+  },
+  {
+   "w": "her",
+   "start": 48.498,
+   "end": 48.7,
+   "line": 8
+  },
+  {
+   "w": "head",
+   "start": 48.7,
+   "end": 48.902,
+   "line": 8
+  },
+  {
+   "w": "and",
+   "start": 48.902,
+   "end": 49.105,
+   "line": 8
+  },
+  {
+   "w": "looked",
+   "start": 49.105,
+   "end": 49.509,
+   "line": 8
+  },
+  {
+   "w": "at",
+   "start": 49.509,
+   "end": 49.711,
+   "line": 8
+  },
+  {
+   "w": "the",
+   "start": 49.711,
+   "end": 49.914,
+   "line": 8
+  },
+  {
+   "w": "tall",
+   "start": 49.914,
+   "end": 50.116,
+   "line": 8
+  },
+  {
+   "w": "shelf",
+   "start": 50.116,
+   "end": 50.318,
+   "line": 8
+  },
+  {
+   "w": "of",
+   "start": 50.318,
+   "end": 50.521,
+   "line": 8
+  },
+  {
+   "w": "old",
+   "start": 50.521,
+   "end": 50.723,
+   "line": 8
+  },
+  {
+   "w": "books",
+   "start": 50.723,
+   "end": 50.925,
+   "line": 8
+  },
+  {
+   "w": "above",
+   "start": 50.925,
+   "end": 51.33,
+   "line": 8
+  },
+  {
+   "w": "his",
+   "start": 51.33,
+   "end": 51.532,
+   "line": 8
+  },
+  {
+   "w": "desk.",
+   "start": 51.532,
+   "end": 51.977,
+   "line": 8
+  },
+  {
+   "w": "\"I've",
+   "start": 52.157,
+   "end": 52.519,
+   "line": 9
+  },
+  {
+   "w": "read",
+   "start": 52.519,
+   "end": 52.7,
+   "line": 9
+  },
+  {
+   "w": "everything",
+   "start": 52.7,
+   "end": 53.425,
+   "line": 9
+  },
+  {
+   "w": "up",
+   "start": 53.425,
+   "end": 53.606,
+   "line": 9
+  },
+  {
+   "w": "there.\"",
+   "start": 53.606,
+   "end": 53.787,
+   "line": 9
+  },
+  {
+   "w": "She",
+   "start": 53.787,
+   "end": 53.968,
+   "line": 9
+  },
+  {
+   "w": "looked",
+   "start": 53.968,
+   "end": 54.33,
+   "line": 9
+  },
+  {
+   "w": "again.",
+   "start": 54.33,
+   "end": 54.91,
+   "line": 9
+  },
+  {
+   "w": "\"...Haven't",
+   "start": 54.91,
+   "end": 55.272,
+   "line": 9
+  },
+  {
+   "w": "I?\"",
+   "start": 55.272,
+   "end": 55.453,
+   "line": 9
+  }
+ ],
+ "title": "Robbie and the Glowing Tree \u2014 Part 3: Sparkle"
+}

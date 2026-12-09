@@ -132,6 +132,48 @@
     ctx.fillStyle = '#6a4a2a'; ctx.beginPath(); ctx.arc(0, -104, 26, Math.PI, TAU); ctx.fill(); ell(ctx, -9, -94, 4.6, 4.6, '#1a1008'); ell(ctx, 9, -94, 4.6, 4.6, '#1a1008');
     ctx.strokeStyle = '#8a3a30'; ctx.lineWidth = 2.5; ctx.beginPath(); ctx.arc(0, -84, 8, 0.2, Math.PI - 0.2); ctx.stroke(); ctx.restore(); };
 
+  // Sparkle the unicorn (faces right). Origin = ground under the body centre. o.horn: 'silver' | 'gold' | 'red'; o.lower 0..1 lowers the head (nuzzle); o.walk swings the legs.
+  C.unicorn = (ctx, o) => {
+    const s = o.s || 1, t = o.t || 0, lw = o.lower || 0, hornC = { silver: ['#dfeaff', 'rgba(190,215,255,.85)'], gold: ['#ffe08a', 'rgba(255,205,90,.9)'], red: ['#ff7a66', 'rgba(255,60,40,.9)'] }[o.horn || 'silver'];
+    ctx.save(); ctx.translate(o.x, o.y); ctx.scale((o.flip ? -1 : 1) * s, s); ctx.rotate(o.rot || 0);
+    const coat = '#eef2fa', shade = '#a9b7d8', mane = '#bccaf0', maneHi = '#f3f7ff', sw = Math.sin(t * 1.6), sw2 = Math.sin(t * 1.3 + 1.2), wk = o.walk ? Math.sin(t * o.walk * Math.PI * 2) : 0;
+    const head = [250 + 60 * lw, -560 + 190 * lw], base = [170, -430];
+    const leg = (x, far, ph) => { const a = wk * 0.4 * ph, kx = x + Math.sin(a) * 40, fx = kx + Math.sin(a * 0.4) * 20; cap(ctx, [x, -260], [kx, -140], 36, far ? shade : coat, far ? null : '#ffffff'); cap(ctx, [kx, -140], [fx, -22], 26, far ? shade : coat, far ? null : '#ffffff'); ell(ctx, fx + 3, -12, 22, 14, far ? '#9aa6bf' : '#c8b27a'); };
+    leg(-120, true, -1); leg(130, true, 1);
+    // tail (flowing silver strands)
+    for (let i = 0; i < 3; i++) { ctx.fillStyle = i % 2 ? maneHi : mane; ctx.beginPath(); ctx.moveTo(-170, -330 + i * 8); ctx.bezierCurveTo(-270 - sw * 20, -330 + i * 20, -300 + sw * 30, -150 + i * 30, -250 + sw2 * 40, -50 - i * 10); ctx.bezierCurveTo(-220, -170, -210, -260, -165, -300 + i * 10); ctx.fill(); }
+    // body
+    const bg = ctx.createLinearGradient(0, -420, 0, -200); bg.addColorStop(0, coat); bg.addColorStop(1, shade); ctx.fillStyle = bg; ctx.beginPath(); ctx.ellipse(0, -310, 200, 100, 0, 0, TAU); ctx.fill();
+    ell(ctx, 40, -350, 120, 40, 'rgba(255,255,255,.55)');
+    leg(-95, false, 1); leg(150, false, -1);
+    // neck
+    ctx.fillStyle = coat; ctx.beginPath(); ctx.moveTo(110, -380); ctx.quadraticCurveTo(120 + 60 * lw, -520 + 120 * lw, head[0] - 40, head[1] - 20); ctx.lineTo(head[0] + 40, head[1] + 40); ctx.quadraticCurveTo(210 + 40 * lw, -440 + 60 * lw, 230, -330); ctx.closePath(); ctx.fill();
+    // mane
+    for (let i = 0; i < 4; i++) { ctx.fillStyle = i % 2 ? maneHi : mane; const off = i * 22; ctx.beginPath(); ctx.moveTo(head[0] - 50 - off * 0.3, head[1] - 30); ctx.bezierCurveTo(150 - off + sw * 14, -540 + 80 * lw, 60 - off + sw2 * 20, -450 + 30 * lw, 40 - off, -330); ctx.bezierCurveTo(100 - off, -360, 130 - off, -450, head[0] - 20 - off * 0.3, head[1] + 30); ctx.fill(); }
+    // head
+    ctx.save(); ctx.translate(head[0], head[1]); ctx.rotate(0.35 + 0.5 * lw + (o.tilt || 0));
+    ctx.fillStyle = coat; ctx.beginPath(); ctx.ellipse(0, 0, 78, 50, 0, 0, TAU); ctx.fill(); ctx.beginPath(); ctx.ellipse(70, 22, 54, 34, 0.1, 0, TAU); ctx.fill();
+    ell(ctx, 108, 30, 5, 7, '#aab3c8'); ell(ctx, 60, 34, 30, 8, 'rgba(255,170,190,.35)', 0.1);
+    ctx.fillStyle = shade; ctx.beginPath(); ctx.moveTo(-30, -36); ctx.lineTo(-52, -92); ctx.lineTo(-4, -50); ctx.closePath(); ctx.fill(); ctx.fillStyle = coat; ctx.beginPath(); ctx.moveTo(-12, -42); ctx.lineTo(-30, -96); ctx.lineTo(14, -50); ctx.closePath(); ctx.fill();
+    const lx = (o.look || [0.7, 0])[0], ly = (o.look || [0.7, 0])[1];
+    ell(ctx, 28, -6, 17, o.blink ? 2 : 17, '#fbfdff'); if (!o.blink) { const g = ctx.createRadialGradient(28 + lx * 3, -6 + ly * 3, 1, 28 + lx * 3, -6 + ly * 3, 12); g.addColorStop(0, '#2a3550'); g.addColorStop(0.55, '#9fb4d8'); g.addColorStop(1, '#6c80a8'); ctx.fillStyle = g; ctx.beginPath(); ctx.arc(28 + lx * 3, -6 + ly * 3, 12, 0, TAU); ctx.fill(); ell(ctx, 24 + lx * 3, -12 + ly * 3, 3.4, 3.4, '#ffffff'); }
+    // horn with glow
+    const hb = [42, -38]; const hg = ctx.createRadialGradient(hb[0] + 40, hb[1] - 90, 4, hb[0] + 40, hb[1] - 90, 130); hg.addColorStop(0, hornC[1]); hg.addColorStop(1, 'rgba(255,255,255,0)');
+    if (!o.noGlow) { ctx.save(); ctx.globalCompositeOperation = 'lighter'; ctx.fillStyle = hg; ctx.fillRect(hb[0] - 120, hb[1] - 240, 320, 320); ctx.restore(); }
+    const hgr = ctx.createLinearGradient(hb[0], hb[1], hb[0] + 80, hb[1] - 170); hgr.addColorStop(0, '#f1ead8'); hgr.addColorStop(0.55, '#fff6df'); hgr.addColorStop(1, hornC[0]);
+    ctx.fillStyle = hgr; ctx.beginPath(); ctx.moveTo(hb[0] - 12, hb[1] + 6); ctx.lineTo(hb[0] + 84, hb[1] - 176); ctx.lineTo(hb[0] + 22, hb[1] + 2); ctx.closePath(); ctx.fill();
+    ctx.strokeStyle = 'rgba(190,170,120,.6)'; ctx.lineWidth = 3; for (let i = 1; i < 6; i++) { const k = i / 6; ctx.beginPath(); ctx.moveTo(hb[0] - 12 + 96 * k - 8, hb[1] + 6 - 182 * k + 4); ctx.lineTo(hb[0] + 22 + 62 * k + 6, hb[1] + 2 - 178 * k - 2); ctx.stroke(); }
+    ctx.restore(); ctx.restore();
+  };
+
+  // horn glow only (drawn straight onto the layer after the lit unicorn, so it gets no outline)
+  C.unicornGlow = (ctx, o) => {
+    const s = o.s || 1, lw = o.lower || 0, hornC = { silver: 'rgba(190,215,255,.85)', gold: 'rgba(255,205,90,.9)', red: 'rgba(255,60,40,.9)' }[o.horn || 'silver'];
+    ctx.save(); ctx.translate(o.x, o.y); ctx.scale((o.flip ? -1 : 1) * s, s); ctx.rotate(o.rot || 0); ctx.translate(250 + 60 * lw, -560 + 190 * lw); ctx.rotate(0.35 + 0.5 * lw + (o.tilt || 0));
+    const hb = [42, -38], pulse = 1 + 0.06 * Math.sin((o.t || 0) * 2.4), g = ctx.createRadialGradient(hb[0] + 40, hb[1] - 90, 4, hb[0] + 40, hb[1] - 90, 140 * pulse); g.addColorStop(0, hornC); g.addColorStop(1, 'rgba(255,255,255,0)');
+    ctx.globalCompositeOperation = 'lighter'; ctx.fillStyle = g; ctx.fillRect(hb[0] - 140, hb[1] - 260, 360, 360); ctx.restore();
+  };
+
   // coloured hawk (front/below view), wings flapping
   C.hawk = (ctx, o) => {
     const s = o.s || 1, f = o.flap || 0; ctx.save(); ctx.translate(o.x, o.y); ctx.scale(s, s); ctx.rotate(o.rot || 0);

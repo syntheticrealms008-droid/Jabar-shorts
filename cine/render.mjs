@@ -18,6 +18,7 @@ await page.addScriptTag({ path: path.resolve('engine/three.iife.js') });
 await page.addScriptTag({ path: path.resolve('cine/engine.js') });
 await page.addScriptTag({ path: path.resolve('cine/kit.js') });
 await page.addScriptTag({ path: path.resolve('cine/chars.js') });
+await page.addScriptTag({ path: path.resolve('cine/lib.js') });
 await page.addScriptTag({ path: path.join(dir, 'scenes.js') });
 await page.evaluate(async () => { for (const f of ['500 66px Gar', 'italic 500 66px Gar', '600 78px Gar', 'italic 600 66px Gar']) await document.fonts.load(f); });
 const info = await page.evaluate(([s, t]) => window.CINE.init(s, t), [spec, tl]);

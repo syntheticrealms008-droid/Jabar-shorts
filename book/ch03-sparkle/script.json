@@ -1,0 +1,58 @@
+{
+ "title": "Robbie and the Glowing Tree — Part 3: Sparkle",
+ "voice": "bf_emma",
+ "speed": 0.95,
+ "hook": {
+  "kicker": "PART THREE",
+  "lines": [
+   "A UNICORN NO ONE",
+   "CAN EXPLAIN"
+  ]
+ },
+ "end": {
+  "title": "Robbie and the Glowing Tree",
+  "sub": "Next: Part 4 · The Map in the Margins"
+ },
+ "lines": [
+  {
+   "scene": "room",
+   "text": "The unicorn was in his room when he returned, standing where the sunlight pooled, as if listening to something just beyond hearing."
+  },
+  {
+   "scene": "origin",
+   "text": "Her name was Sparkle. She had appeared at the garden gate when he was four, and looked at him with eyes that were silver and deep and absolutely certain."
+  },
+  {
+   "scene": "origin",
+   "text": "No one ever explained her. His mother finally stopped trying to file her under any known category."
+  },
+  {
+   "scene": "horn",
+   "text": "Her coat was the color of new snow, her mane flowed in silver waves, and her horn glowed: silver for attention, gold for joy, a deep warning red when something was wrong."
+  },
+  {
+   "scene": "horn",
+   "text": "This morning it was the soft silver of gentle questions."
+  },
+  {
+   "scene": "talk",
+   "text": "\"Don't look at me like that,\" Robbie said. \"I'm fine. I was watching them again.\""
+  },
+  {
+   "scene": "talk",
+   "text": "Sparkle pressed her nose to his cheek, and the warmth travelled further than it should have."
+  },
+  {
+   "scene": "talk",
+   "text": "\"I know there's something else,\" he said quietly. \"I just haven't found it yet.\""
+  },
+  {
+   "scene": "shelf",
+   "text": "Sparkle lifted her head and looked at the tall shelf of old books above his desk."
+  },
+  {
+   "scene": "shelf",
+   "text": "\"I've read everything up there.\" She looked again. \"...Haven't I?\""
+  }
+ ]
+}
