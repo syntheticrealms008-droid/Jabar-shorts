@@ -1,0 +1,39 @@
+{
+ "title": "Pepsi Got Paid in Soviet Submarines (1989) 🥤",
+ "voice": "am_michael",
+ "speed": 1.12,
+ "kits": [
+  "art_paper.js"
+ ],
+ "hook": [
+  "PEPSI GOT PAID",
+  "IN SUBMARINES"
+ ],
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "In 1989, Pepsi got paid in submarines."
+  },
+  {
+   "scene": "money",
+   "text": "Soviet money couldn't be spent abroad, so Pepsi took goods instead. First, vodka."
+  },
+  {
+   "scene": "deal",
+   "text": "Then came a bigger deal: seventeen old submarines, a cruiser, a frigate, and a destroyer.",
+   "say": "Then came a bigger deal: seventeen old submarines, a cruiser, a frigate, and a destroyer."
+  },
+  {
+   "scene": "scrap",
+   "text": "The plan? Sell the ships for scrap."
+  },
+  {
+   "scene": "joke",
+   "text": "Pepsi's boss joked to the U.S. national security adviser: we're disarming the Soviet Union faster than you are."
+  },
+  {
+   "scene": "end",
+   "text": "So yes. A soda company really did end up with a fleet."
+  }
+ ]
+}

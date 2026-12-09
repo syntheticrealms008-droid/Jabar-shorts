@@ -1,0 +1,31 @@
+{
+ "title": "The Ghost Army Fooled the Germans With Inflatable Tanks 🎈",
+ "voice": "am_michael",
+ "speed": 1.12,
+ "hook": [
+  "AN ARMY MADE OF",
+  "INFLATABLE TANKS"
+ ],
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "In World War Two, America had an army made of inflatable tanks."
+  },
+  {
+   "scene": "team",
+   "text": "They were the Ghost Army. About eleven hundred men, and many of them were artists."
+  },
+  {
+   "scene": "tricks",
+   "text": "They used rubber tanks and trucks, giant speakers playing battle sounds, and fake radio chatter."
+  },
+  {
+   "scene": "ops",
+   "text": "They ran more than twenty deception operations, and it stayed secret for decades."
+  },
+  {
+   "scene": "end",
+   "text": "In 2022, they finally got the Congressional Gold Medal."
+  }
+ ]
+}

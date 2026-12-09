@@ -1,0 +1,34 @@
+{
+ "title": "Dagen H: The Day Sweden Switched Sides of the Road 🚗",
+ "voice": "am_michael",
+ "speed": 1.12,
+ "kits": [
+  "art_paper.js"
+ ],
+ "hook": [
+  "A WHOLE COUNTRY",
+  "SWITCHED SIDES OVERNIGHT"
+ ],
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "On September third, 1967, all of Sweden switched sides of the road."
+  },
+  {
+   "scene": "why",
+   "text": "Sweden's neighbors drove on the right, and most Swedish cars already had the steering wheel on the left."
+  },
+  {
+   "scene": "night",
+   "text": "Cars were banned from the roads overnight, and the switch happened at five a.m."
+  },
+  {
+   "scene": "signs",
+   "text": "About three hundred fifty thousand road signs had to be changed."
+  },
+  {
+   "scene": "end",
+   "text": "And the wild part? Accidents actually dropped afterward."
+  }
+ ]
+}

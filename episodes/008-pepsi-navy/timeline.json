@@ -1,0 +1,482 @@
+{
+ "duration": 28.77,
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "In 1989, Pepsi got paid in submarines.",
+   "start": 0.25,
+   "end": 3.853
+  },
+  {
+   "i": 1,
+   "scene": "money",
+   "text": "Soviet money couldn't be spent abroad, so Pepsi took goods instead. First, vodka.",
+   "start": 4.033,
+   "end": 8.949
+  },
+  {
+   "i": 2,
+   "scene": "deal",
+   "text": "Then came a bigger deal: seventeen old submarines, a cruiser, a frigate, and a destroyer.",
+   "start": 9.129,
+   "end": 14.275
+  },
+  {
+   "i": 3,
+   "scene": "scrap",
+   "text": "The plan? Sell the ships for scrap.",
+   "start": 14.455,
+   "end": 16.47
+  },
+  {
+   "i": 4,
+   "scene": "joke",
+   "text": "Pepsi's boss joked to the U.S. national security adviser: we're disarming the Soviet Union faster than you are.",
+   "start": 16.65,
+   "end": 23.966
+  },
+  {
+   "i": 5,
+   "scene": "end",
+   "text": "So yes. A soda company really did end up with a fleet.",
+   "start": 24.146,
+   "end": 27.689
+  }
+ ],
+ "words": [
+  {
+   "w": "In",
+   "start": 0.25,
+   "end": 0.47,
+   "line": 0
+  },
+  {
+   "w": "1989,",
+   "start": 0.47,
+   "end": 1.612,
+   "line": 0
+  },
+  {
+   "w": "Pepsi",
+   "start": 1.612,
+   "end": 2.052,
+   "line": 0
+  },
+  {
+   "w": "got",
+   "start": 2.052,
+   "end": 2.271,
+   "line": 0
+  },
+  {
+   "w": "paid",
+   "start": 2.271,
+   "end": 2.491,
+   "line": 0
+  },
+  {
+   "w": "in",
+   "start": 2.491,
+   "end": 2.711,
+   "line": 0
+  },
+  {
+   "w": "submarines.",
+   "start": 2.711,
+   "end": 3.853,
+   "line": 0
+  },
+  {
+   "w": "Soviet",
+   "start": 4.033,
+   "end": 4.446,
+   "line": 1
+  },
+  {
+   "w": "money",
+   "start": 4.446,
+   "end": 4.859,
+   "line": 1
+  },
+  {
+   "w": "couldn't",
+   "start": 4.859,
+   "end": 5.066,
+   "line": 1
+  },
+  {
+   "w": "be",
+   "start": 5.066,
+   "end": 5.272,
+   "line": 1
+  },
+  {
+   "w": "spent",
+   "start": 5.272,
+   "end": 5.479,
+   "line": 1
+  },
+  {
+   "w": "abroad,",
+   "start": 5.479,
+   "end": 6.14,
+   "line": 1
+  },
+  {
+   "w": "so",
+   "start": 6.14,
+   "end": 6.346,
+   "line": 1
+  },
+  {
+   "w": "Pepsi",
+   "start": 6.346,
+   "end": 6.759,
+   "line": 1
+  },
+  {
+   "w": "took",
+   "start": 6.759,
+   "end": 6.966,
+   "line": 1
+  },
+  {
+   "w": "goods",
+   "start": 6.966,
+   "end": 7.173,
+   "line": 1
+  },
+  {
+   "w": "instead.",
+   "start": 7.173,
+   "end": 7.833,
+   "line": 1
+  },
+  {
+   "w": "First,",
+   "start": 7.833,
+   "end": 8.288,
+   "line": 1
+  },
+  {
+   "w": "vodka.",
+   "start": 8.288,
+   "end": 8.949,
+   "line": 1
+  },
+  {
+   "w": "Then",
+   "start": 9.129,
+   "end": 9.307,
+   "line": 2
+  },
+  {
+   "w": "came",
+   "start": 9.307,
+   "end": 9.486,
+   "line": 2
+  },
+  {
+   "w": "a",
+   "start": 9.486,
+   "end": 9.665,
+   "line": 2
+  },
+  {
+   "w": "bigger",
+   "start": 9.665,
+   "end": 10.022,
+   "line": 2
+  },
+  {
+   "w": "deal:",
+   "start": 10.022,
+   "end": 10.201,
+   "line": 2
+  },
+  {
+   "w": "seventeen",
+   "start": 10.201,
+   "end": 10.737,
+   "line": 2
+  },
+  {
+   "w": "old",
+   "start": 10.737,
+   "end": 10.916,
+   "line": 2
+  },
+  {
+   "w": "submarines,",
+   "start": 10.916,
+   "end": 11.845,
+   "line": 2
+  },
+  {
+   "w": "a",
+   "start": 11.845,
+   "end": 12.024,
+   "line": 2
+  },
+  {
+   "w": "cruiser,",
+   "start": 12.024,
+   "end": 12.595,
+   "line": 2
+  },
+  {
+   "w": "a",
+   "start": 12.595,
+   "end": 12.774,
+   "line": 2
+  },
+  {
+   "w": "frigate,",
+   "start": 12.774,
+   "end": 13.346,
+   "line": 2
+  },
+  {
+   "w": "and",
+   "start": 13.346,
+   "end": 13.525,
+   "line": 2
+  },
+  {
+   "w": "a",
+   "start": 13.525,
+   "end": 13.703,
+   "line": 2
+  },
+  {
+   "w": "destroyer.",
+   "start": 13.703,
+   "end": 14.275,
+   "line": 2
+  },
+  {
+   "w": "The",
+   "start": 14.455,
+   "end": 14.67,
+   "line": 3
+  },
+  {
+   "w": "plan?",
+   "start": 14.67,
+   "end": 15.141,
+   "line": 3
+  },
+  {
+   "w": "Sell",
+   "start": 15.141,
+   "end": 15.356,
+   "line": 3
+  },
+  {
+   "w": "the",
+   "start": 15.356,
+   "end": 15.57,
+   "line": 3
+  },
+  {
+   "w": "ships",
+   "start": 15.57,
+   "end": 15.784,
+   "line": 3
+  },
+  {
+   "w": "for",
+   "start": 15.784,
+   "end": 15.999,
+   "line": 3
+  },
+  {
+   "w": "scrap.",
+   "start": 15.999,
+   "end": 16.47,
+   "line": 3
+  },
+  {
+   "w": "Pepsi's",
+   "start": 16.65,
+   "end": 17.064,
+   "line": 4
+  },
+  {
+   "w": "boss",
+   "start": 17.064,
+   "end": 17.27,
+   "line": 4
+  },
+  {
+   "w": "joked",
+   "start": 17.27,
+   "end": 17.684,
+   "line": 4
+  },
+  {
+   "w": "to",
+   "start": 17.684,
+   "end": 17.89,
+   "line": 4
+  },
+  {
+   "w": "the",
+   "start": 17.89,
+   "end": 18.097,
+   "line": 4
+  },
+  {
+   "w": "U.S.",
+   "start": 18.097,
+   "end": 18.551,
+   "line": 4
+  },
+  {
+   "w": "national",
+   "start": 18.551,
+   "end": 19.171,
+   "line": 4
+  },
+  {
+   "w": "security",
+   "start": 19.171,
+   "end": 19.998,
+   "line": 4
+  },
+  {
+   "w": "adviser:",
+   "start": 19.998,
+   "end": 20.618,
+   "line": 4
+  },
+  {
+   "w": "we're",
+   "start": 20.618,
+   "end": 20.825,
+   "line": 4
+  },
+  {
+   "w": "disarming",
+   "start": 20.825,
+   "end": 21.445,
+   "line": 4
+  },
+  {
+   "w": "the",
+   "start": 21.445,
+   "end": 21.651,
+   "line": 4
+  },
+  {
+   "w": "Soviet",
+   "start": 21.651,
+   "end": 22.064,
+   "line": 4
+  },
+  {
+   "w": "Union",
+   "start": 22.064,
+   "end": 22.478,
+   "line": 4
+  },
+  {
+   "w": "faster",
+   "start": 22.478,
+   "end": 22.891,
+   "line": 4
+  },
+  {
+   "w": "than",
+   "start": 22.891,
+   "end": 23.098,
+   "line": 4
+  },
+  {
+   "w": "you",
+   "start": 23.098,
+   "end": 23.304,
+   "line": 4
+  },
+  {
+   "w": "are.",
+   "start": 23.304,
+   "end": 23.966,
+   "line": 4
+  },
+  {
+   "w": "So",
+   "start": 24.146,
+   "end": 24.338,
+   "line": 5
+  },
+  {
+   "w": "yes.",
+   "start": 24.338,
+   "end": 24.762,
+   "line": 5
+  },
+  {
+   "w": "A",
+   "start": 24.762,
+   "end": 24.955,
+   "line": 5
+  },
+  {
+   "w": "soda",
+   "start": 24.955,
+   "end": 25.34,
+   "line": 5
+  },
+  {
+   "w": "company",
+   "start": 25.34,
+   "end": 25.918,
+   "line": 5
+  },
+  {
+   "w": "really",
+   "start": 25.918,
+   "end": 26.303,
+   "line": 5
+  },
+  {
+   "w": "did",
+   "start": 26.303,
+   "end": 26.495,
+   "line": 5
+  },
+  {
+   "w": "end",
+   "start": 26.495,
+   "end": 26.688,
+   "line": 5
+  },
+  {
+   "w": "up",
+   "start": 26.688,
+   "end": 26.881,
+   "line": 5
+  },
+  {
+   "w": "with",
+   "start": 26.881,
+   "end": 27.073,
+   "line": 5
+  },
+  {
+   "w": "a",
+   "start": 27.073,
+   "end": 27.266,
+   "line": 5
+  },
+  {
+   "w": "fleet.",
+   "start": 27.266,
+   "end": 27.689,
+   "line": 5
+  }
+ ],
+ "title": "Pepsi Got Paid in Soviet Submarines (1989) \ud83e\udd64"
+}

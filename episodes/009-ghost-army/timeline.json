@@ -1,0 +1,427 @@
+{
+ "duration": 25.7,
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "In World War Two, America had an army made of inflatable tanks.",
+   "start": 0.25,
+   "end": 4.475
+  },
+  {
+   "i": 1,
+   "scene": "team",
+   "text": "They were the Ghost Army. About eleven hundred men, and many of them were artists.",
+   "start": 4.655,
+   "end": 9.275
+  },
+  {
+   "i": 2,
+   "scene": "tricks",
+   "text": "They used rubber tanks and trucks, giant speakers playing battle sounds, and fake radio chatter.",
+   "start": 9.455,
+   "end": 15.236
+  },
+  {
+   "i": 3,
+   "scene": "ops",
+   "text": "They ran more than twenty deception operations, and it stayed secret for decades.",
+   "start": 15.416,
+   "end": 20.222
+  },
+  {
+   "i": 4,
+   "scene": "end",
+   "text": "In 2022, they finally got the Congressional Gold Medal.",
+   "start": 20.402,
+   "end": 24.62
+  }
+ ],
+ "words": [
+  {
+   "w": "In",
+   "start": 0.25,
+   "end": 0.457,
+   "line": 0
+  },
+  {
+   "w": "World",
+   "start": 0.457,
+   "end": 0.664,
+   "line": 0
+  },
+  {
+   "w": "War",
+   "start": 0.664,
+   "end": 0.871,
+   "line": 0
+  },
+  {
+   "w": "Two,",
+   "start": 0.871,
+   "end": 1.327,
+   "line": 0
+  },
+  {
+   "w": "America",
+   "start": 1.327,
+   "end": 2.155,
+   "line": 0
+  },
+  {
+   "w": "had",
+   "start": 2.155,
+   "end": 2.362,
+   "line": 0
+  },
+  {
+   "w": "an",
+   "start": 2.362,
+   "end": 2.569,
+   "line": 0
+  },
+  {
+   "w": "army",
+   "start": 2.569,
+   "end": 2.984,
+   "line": 0
+  },
+  {
+   "w": "made",
+   "start": 2.984,
+   "end": 3.191,
+   "line": 0
+  },
+  {
+   "w": "of",
+   "start": 3.191,
+   "end": 3.398,
+   "line": 0
+  },
+  {
+   "w": "inflatable",
+   "start": 3.398,
+   "end": 4.019,
+   "line": 0
+  },
+  {
+   "w": "tanks.",
+   "start": 4.019,
+   "end": 4.475,
+   "line": 0
+  },
+  {
+   "w": "They",
+   "start": 4.655,
+   "end": 4.835,
+   "line": 1
+  },
+  {
+   "w": "were",
+   "start": 4.835,
+   "end": 5.016,
+   "line": 1
+  },
+  {
+   "w": "the",
+   "start": 5.016,
+   "end": 5.196,
+   "line": 1
+  },
+  {
+   "w": "Ghost",
+   "start": 5.196,
+   "end": 5.376,
+   "line": 1
+  },
+  {
+   "w": "Army.",
+   "start": 5.376,
+   "end": 5.954,
+   "line": 1
+  },
+  {
+   "w": "About",
+   "start": 5.954,
+   "end": 6.315,
+   "line": 1
+  },
+  {
+   "w": "eleven",
+   "start": 6.315,
+   "end": 6.856,
+   "line": 1
+  },
+  {
+   "w": "hundred",
+   "start": 6.856,
+   "end": 7.217,
+   "line": 1
+  },
+  {
+   "w": "men,",
+   "start": 7.217,
+   "end": 7.614,
+   "line": 1
+  },
+  {
+   "w": "and",
+   "start": 7.614,
+   "end": 7.795,
+   "line": 1
+  },
+  {
+   "w": "many",
+   "start": 7.795,
+   "end": 8.156,
+   "line": 1
+  },
+  {
+   "w": "of",
+   "start": 8.156,
+   "end": 8.336,
+   "line": 1
+  },
+  {
+   "w": "them",
+   "start": 8.336,
+   "end": 8.517,
+   "line": 1
+  },
+  {
+   "w": "were",
+   "start": 8.517,
+   "end": 8.697,
+   "line": 1
+  },
+  {
+   "w": "artists.",
+   "start": 8.697,
+   "end": 9.275,
+   "line": 1
+  },
+  {
+   "w": "They",
+   "start": 9.455,
+   "end": 9.7,
+   "line": 2
+  },
+  {
+   "w": "used",
+   "start": 9.7,
+   "end": 10.189,
+   "line": 2
+  },
+  {
+   "w": "rubber",
+   "start": 10.189,
+   "end": 10.679,
+   "line": 2
+  },
+  {
+   "w": "tanks",
+   "start": 10.679,
+   "end": 10.924,
+   "line": 2
+  },
+  {
+   "w": "and",
+   "start": 10.924,
+   "end": 11.169,
+   "line": 2
+  },
+  {
+   "w": "trucks,",
+   "start": 11.169,
+   "end": 11.708,
+   "line": 2
+  },
+  {
+   "w": "giant",
+   "start": 11.708,
+   "end": 11.953,
+   "line": 2
+  },
+  {
+   "w": "speakers",
+   "start": 11.953,
+   "end": 12.443,
+   "line": 2
+  },
+  {
+   "w": "playing",
+   "start": 12.443,
+   "end": 12.688,
+   "line": 2
+  },
+  {
+   "w": "battle",
+   "start": 12.688,
+   "end": 12.933,
+   "line": 2
+  },
+  {
+   "w": "sounds,",
+   "start": 12.933,
+   "end": 13.472,
+   "line": 2
+  },
+  {
+   "w": "and",
+   "start": 13.472,
+   "end": 13.717,
+   "line": 2
+  },
+  {
+   "w": "fake",
+   "start": 13.717,
+   "end": 13.962,
+   "line": 2
+  },
+  {
+   "w": "radio",
+   "start": 13.962,
+   "end": 14.452,
+   "line": 2
+  },
+  {
+   "w": "chatter.",
+   "start": 14.452,
+   "end": 15.236,
+   "line": 2
+  },
+  {
+   "w": "They",
+   "start": 15.416,
+   "end": 15.613,
+   "line": 3
+  },
+  {
+   "w": "ran",
+   "start": 15.613,
+   "end": 15.81,
+   "line": 3
+  },
+  {
+   "w": "more",
+   "start": 15.81,
+   "end": 16.007,
+   "line": 3
+  },
+  {
+   "w": "than",
+   "start": 16.007,
+   "end": 16.204,
+   "line": 3
+  },
+  {
+   "w": "twenty",
+   "start": 16.204,
+   "end": 16.598,
+   "line": 3
+  },
+  {
+   "w": "deception",
+   "start": 16.598,
+   "end": 17.189,
+   "line": 3
+  },
+  {
+   "w": "operations,",
+   "start": 17.189,
+   "end": 18.213,
+   "line": 3
+  },
+  {
+   "w": "and",
+   "start": 18.213,
+   "end": 18.41,
+   "line": 3
+  },
+  {
+   "w": "it",
+   "start": 18.41,
+   "end": 18.607,
+   "line": 3
+  },
+  {
+   "w": "stayed",
+   "start": 18.607,
+   "end": 18.804,
+   "line": 3
+  },
+  {
+   "w": "secret",
+   "start": 18.804,
+   "end": 19.198,
+   "line": 3
+  },
+  {
+   "w": "for",
+   "start": 19.198,
+   "end": 19.395,
+   "line": 3
+  },
+  {
+   "w": "decades.",
+   "start": 19.395,
+   "end": 20.222,
+   "line": 3
+  },
+  {
+   "w": "In",
+   "start": 20.402,
+   "end": 20.609,
+   "line": 4
+  },
+  {
+   "w": "2022,",
+   "start": 20.609,
+   "end": 21.684,
+   "line": 4
+  },
+  {
+   "w": "they",
+   "start": 21.684,
+   "end": 21.891,
+   "line": 4
+  },
+  {
+   "w": "finally",
+   "start": 21.891,
+   "end": 22.511,
+   "line": 4
+  },
+  {
+   "w": "got",
+   "start": 22.511,
+   "end": 22.718,
+   "line": 4
+  },
+  {
+   "w": "the",
+   "start": 22.718,
+   "end": 22.925,
+   "line": 4
+  },
+  {
+   "w": "Congressional",
+   "start": 22.925,
+   "end": 23.752,
+   "line": 4
+  },
+  {
+   "w": "Gold",
+   "start": 23.752,
+   "end": 23.958,
+   "line": 4
+  },
+  {
+   "w": "Medal.",
+   "start": 23.958,
+   "end": 24.62,
+   "line": 4
+  }
+ ],
+ "title": "The Ghost Army Fooled the Germans With Inflatable Tanks \ud83c\udf88"
+}

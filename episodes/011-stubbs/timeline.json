@@ -1,0 +1,349 @@
+{
+ "duration": 19.733,
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "A cat was the mayor of a whole town for twenty years.",
+   "start": 0.25,
+   "end": 3.225
+  },
+  {
+   "i": 1,
+   "scene": "town",
+   "text": "Talkeetna, Alaska has no official mayor, so the title was honorary.",
+   "start": 3.405,
+   "end": 7.601
+  },
+  {
+   "i": 2,
+   "scene": "stubbs",
+   "text": "Stubbs the cat held it from 1997 until he died in 2017.",
+   "start": 7.781,
+   "end": 12.779
+  },
+  {
+   "i": 3,
+   "scene": "store",
+   "text": "Tourists came from all over to meet him at Nagley's General Store.",
+   "start": 12.959,
+   "end": 16.81
+  },
+  {
+   "i": 4,
+   "scene": "end",
+   "text": "Honestly? Best mayor ever.",
+   "start": 16.99,
+   "end": 18.653
+  }
+ ],
+ "words": [
+  {
+   "w": "A",
+   "start": 0.25,
+   "end": 0.459,
+   "line": 0
+  },
+  {
+   "w": "cat",
+   "start": 0.459,
+   "end": 0.669,
+   "line": 0
+  },
+  {
+   "w": "was",
+   "start": 0.669,
+   "end": 0.878,
+   "line": 0
+  },
+  {
+   "w": "the",
+   "start": 0.878,
+   "end": 1.088,
+   "line": 0
+  },
+  {
+   "w": "mayor",
+   "start": 1.088,
+   "end": 1.297,
+   "line": 0
+  },
+  {
+   "w": "of",
+   "start": 1.297,
+   "end": 1.507,
+   "line": 0
+  },
+  {
+   "w": "a",
+   "start": 1.507,
+   "end": 1.716,
+   "line": 0
+  },
+  {
+   "w": "whole",
+   "start": 1.716,
+   "end": 1.926,
+   "line": 0
+  },
+  {
+   "w": "town",
+   "start": 1.926,
+   "end": 2.135,
+   "line": 0
+  },
+  {
+   "w": "for",
+   "start": 2.135,
+   "end": 2.345,
+   "line": 0
+  },
+  {
+   "w": "twenty",
+   "start": 2.345,
+   "end": 2.764,
+   "line": 0
+  },
+  {
+   "w": "years.",
+   "start": 2.764,
+   "end": 3.225,
+   "line": 0
+  },
+  {
+   "w": "Talkeetna,",
+   "start": 3.405,
+   "end": 4.151,
+   "line": 1
+  },
+  {
+   "w": "Alaska",
+   "start": 4.151,
+   "end": 4.685,
+   "line": 1
+  },
+  {
+   "w": "has",
+   "start": 4.685,
+   "end": 4.863,
+   "line": 1
+  },
+  {
+   "w": "no",
+   "start": 4.863,
+   "end": 5.04,
+   "line": 1
+  },
+  {
+   "w": "official",
+   "start": 5.04,
+   "end": 5.574,
+   "line": 1
+  },
+  {
+   "w": "mayor,",
+   "start": 5.574,
+   "end": 5.965,
+   "line": 1
+  },
+  {
+   "w": "so",
+   "start": 5.965,
+   "end": 6.143,
+   "line": 1
+  },
+  {
+   "w": "the",
+   "start": 6.143,
+   "end": 6.32,
+   "line": 1
+  },
+  {
+   "w": "title",
+   "start": 6.32,
+   "end": 6.498,
+   "line": 1
+  },
+  {
+   "w": "was",
+   "start": 6.498,
+   "end": 6.676,
+   "line": 1
+  },
+  {
+   "w": "honorary.",
+   "start": 6.676,
+   "end": 7.601,
+   "line": 1
+  },
+  {
+   "w": "Stubbs",
+   "start": 7.781,
+   "end": 8.028,
+   "line": 2
+  },
+  {
+   "w": "the",
+   "start": 8.028,
+   "end": 8.276,
+   "line": 2
+  },
+  {
+   "w": "cat",
+   "start": 8.276,
+   "end": 8.523,
+   "line": 2
+  },
+  {
+   "w": "held",
+   "start": 8.523,
+   "end": 8.77,
+   "line": 2
+  },
+  {
+   "w": "it",
+   "start": 8.77,
+   "end": 9.018,
+   "line": 2
+  },
+  {
+   "w": "from",
+   "start": 9.018,
+   "end": 9.265,
+   "line": 2
+  },
+  {
+   "w": "1997",
+   "start": 9.265,
+   "end": 10.255,
+   "line": 2
+  },
+  {
+   "w": "until",
+   "start": 10.255,
+   "end": 10.75,
+   "line": 2
+  },
+  {
+   "w": "he",
+   "start": 10.75,
+   "end": 10.998,
+   "line": 2
+  },
+  {
+   "w": "died",
+   "start": 10.998,
+   "end": 11.245,
+   "line": 2
+  },
+  {
+   "w": "in",
+   "start": 11.245,
+   "end": 11.493,
+   "line": 2
+  },
+  {
+   "w": "2017.",
+   "start": 11.493,
+   "end": 12.779,
+   "line": 2
+  },
+  {
+   "w": "Tourists",
+   "start": 12.959,
+   "end": 13.383,
+   "line": 3
+  },
+  {
+   "w": "came",
+   "start": 13.383,
+   "end": 13.594,
+   "line": 3
+  },
+  {
+   "w": "from",
+   "start": 13.594,
+   "end": 13.806,
+   "line": 3
+  },
+  {
+   "w": "all",
+   "start": 13.806,
+   "end": 14.017,
+   "line": 3
+  },
+  {
+   "w": "over",
+   "start": 14.017,
+   "end": 14.44,
+   "line": 3
+  },
+  {
+   "w": "to",
+   "start": 14.44,
+   "end": 14.652,
+   "line": 3
+  },
+  {
+   "w": "meet",
+   "start": 14.652,
+   "end": 14.863,
+   "line": 3
+  },
+  {
+   "w": "him",
+   "start": 14.863,
+   "end": 15.075,
+   "line": 3
+  },
+  {
+   "w": "at",
+   "start": 15.075,
+   "end": 15.287,
+   "line": 3
+  },
+  {
+   "w": "Nagley's",
+   "start": 15.287,
+   "end": 15.71,
+   "line": 3
+  },
+  {
+   "w": "General",
+   "start": 15.71,
+   "end": 16.344,
+   "line": 3
+  },
+  {
+   "w": "Store.",
+   "start": 16.344,
+   "end": 16.81,
+   "line": 3
+  },
+  {
+   "w": "Honestly?",
+   "start": 16.99,
+   "end": 17.733,
+   "line": 4
+  },
+  {
+   "w": "Best",
+   "start": 17.733,
+   "end": 17.91,
+   "line": 4
+  },
+  {
+   "w": "mayor",
+   "start": 17.91,
+   "end": 18.087,
+   "line": 4
+  },
+  {
+   "w": "ever.",
+   "start": 18.087,
+   "end": 18.653,
+   "line": 4
+  }
+ ],
+ "title": "Stubbs: The Cat Who Was Mayor of a Town for 20 Years \ud83d\udc31"
+}

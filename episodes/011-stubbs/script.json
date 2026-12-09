@@ -1,0 +1,33 @@
+{
+ "title": "Stubbs: The Cat Who Was Mayor of a Town for 20 Years 🐱",
+ "voice": "am_michael",
+ "speed": 1.12,
+ "hook": [
+  "THIS CAT WAS MAYOR",
+  "FOR 20 YEARS"
+ ],
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "A cat was the mayor of a whole town for twenty years."
+  },
+  {
+   "scene": "town",
+   "text": "Talkeetna, Alaska has no official mayor, so the title was honorary."
+  },
+  {
+   "scene": "stubbs",
+   "text": "Stubbs the cat held it from 1997 until he died in 2017.",
+   "say": "Stubbs the cat held it from nineteen ninety-seven until he died in twenty seventeen."
+  },
+  {
+   "scene": "store",
+   "text": "Tourists came from all over to meet him at Nagley's General Store.",
+   "say": "Tourists came from all over to meet him at Nagley's General Store."
+  },
+  {
+   "scene": "end",
+   "text": "Honestly? Best mayor ever."
+  }
+ ]
+}

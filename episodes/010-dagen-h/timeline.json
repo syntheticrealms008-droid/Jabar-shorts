@@ -1,0 +1,421 @@
+{
+ "duration": 24.493,
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "On September third, 1967, all of Sweden switched sides of the road.",
+   "start": 0.25,
+   "end": 5.628
+  },
+  {
+   "i": 1,
+   "scene": "why",
+   "text": "Sweden's neighbors drove on the right, and most Swedish cars already had the steering wheel on the left.",
+   "start": 5.808,
+   "end": 11.438
+  },
+  {
+   "i": 2,
+   "scene": "night",
+   "text": "Cars were banned from the roads overnight, and the switch happened at five a.m.",
+   "start": 11.618,
+   "end": 16.07
+  },
+  {
+   "i": 3,
+   "scene": "signs",
+   "text": "About three hundred fifty thousand road signs had to be changed.",
+   "start": 16.25,
+   "end": 19.835
+  },
+  {
+   "i": 4,
+   "scene": "end",
+   "text": "And the wild part? Accidents actually dropped afterward.",
+   "start": 20.015,
+   "end": 23.413
+  }
+ ],
+ "words": [
+  {
+   "w": "On",
+   "start": 0.25,
+   "end": 0.478,
+   "line": 0
+  },
+  {
+   "w": "September",
+   "start": 0.478,
+   "end": 1.162,
+   "line": 0
+  },
+  {
+   "w": "third,",
+   "start": 1.162,
+   "end": 1.663,
+   "line": 0
+  },
+  {
+   "w": "1967,",
+   "start": 1.663,
+   "end": 2.848,
+   "line": 0
+  },
+  {
+   "w": "all",
+   "start": 2.848,
+   "end": 3.076,
+   "line": 0
+  },
+  {
+   "w": "of",
+   "start": 3.076,
+   "end": 3.304,
+   "line": 0
+  },
+  {
+   "w": "Sweden",
+   "start": 3.304,
+   "end": 3.76,
+   "line": 0
+  },
+  {
+   "w": "switched",
+   "start": 3.76,
+   "end": 4.215,
+   "line": 0
+  },
+  {
+   "w": "sides",
+   "start": 4.215,
+   "end": 4.671,
+   "line": 0
+  },
+  {
+   "w": "of",
+   "start": 4.671,
+   "end": 4.899,
+   "line": 0
+  },
+  {
+   "w": "the",
+   "start": 4.899,
+   "end": 5.127,
+   "line": 0
+  },
+  {
+   "w": "road.",
+   "start": 5.127,
+   "end": 5.628,
+   "line": 0
+  },
+  {
+   "w": "Sweden's",
+   "start": 5.808,
+   "end": 6.235,
+   "line": 1
+  },
+  {
+   "w": "neighbors",
+   "start": 6.235,
+   "end": 6.661,
+   "line": 1
+  },
+  {
+   "w": "drove",
+   "start": 6.661,
+   "end": 6.875,
+   "line": 1
+  },
+  {
+   "w": "on",
+   "start": 6.875,
+   "end": 7.088,
+   "line": 1
+  },
+  {
+   "w": "the",
+   "start": 7.088,
+   "end": 7.301,
+   "line": 1
+  },
+  {
+   "w": "right,",
+   "start": 7.301,
+   "end": 7.77,
+   "line": 1
+  },
+  {
+   "w": "and",
+   "start": 7.77,
+   "end": 7.984,
+   "line": 1
+  },
+  {
+   "w": "most",
+   "start": 7.984,
+   "end": 8.197,
+   "line": 1
+  },
+  {
+   "w": "Swedish",
+   "start": 8.197,
+   "end": 8.623,
+   "line": 1
+  },
+  {
+   "w": "cars",
+   "start": 8.623,
+   "end": 8.837,
+   "line": 1
+  },
+  {
+   "w": "already",
+   "start": 8.837,
+   "end": 9.476,
+   "line": 1
+  },
+  {
+   "w": "had",
+   "start": 9.476,
+   "end": 9.69,
+   "line": 1
+  },
+  {
+   "w": "the",
+   "start": 9.69,
+   "end": 9.903,
+   "line": 1
+  },
+  {
+   "w": "steering",
+   "start": 9.903,
+   "end": 10.329,
+   "line": 1
+  },
+  {
+   "w": "wheel",
+   "start": 10.329,
+   "end": 10.543,
+   "line": 1
+  },
+  {
+   "w": "on",
+   "start": 10.543,
+   "end": 10.756,
+   "line": 1
+  },
+  {
+   "w": "the",
+   "start": 10.756,
+   "end": 10.969,
+   "line": 1
+  },
+  {
+   "w": "left.",
+   "start": 10.969,
+   "end": 11.438,
+   "line": 1
+  },
+  {
+   "w": "Cars",
+   "start": 11.618,
+   "end": 11.826,
+   "line": 2
+  },
+  {
+   "w": "were",
+   "start": 11.826,
+   "end": 12.034,
+   "line": 2
+  },
+  {
+   "w": "banned",
+   "start": 12.034,
+   "end": 12.45,
+   "line": 2
+  },
+  {
+   "w": "from",
+   "start": 12.45,
+   "end": 12.658,
+   "line": 2
+  },
+  {
+   "w": "the",
+   "start": 12.658,
+   "end": 12.866,
+   "line": 2
+  },
+  {
+   "w": "roads",
+   "start": 12.866,
+   "end": 13.074,
+   "line": 2
+  },
+  {
+   "w": "overnight,",
+   "start": 13.074,
+   "end": 13.948,
+   "line": 2
+  },
+  {
+   "w": "and",
+   "start": 13.948,
+   "end": 14.156,
+   "line": 2
+  },
+  {
+   "w": "the",
+   "start": 14.156,
+   "end": 14.364,
+   "line": 2
+  },
+  {
+   "w": "switch",
+   "start": 14.364,
+   "end": 14.572,
+   "line": 2
+  },
+  {
+   "w": "happened",
+   "start": 14.572,
+   "end": 15.196,
+   "line": 2
+  },
+  {
+   "w": "at",
+   "start": 15.196,
+   "end": 15.404,
+   "line": 2
+  },
+  {
+   "w": "five",
+   "start": 15.404,
+   "end": 15.612,
+   "line": 2
+  },
+  {
+   "w": "a.m.",
+   "start": 15.612,
+   "end": 16.07,
+   "line": 2
+  },
+  {
+   "w": "About",
+   "start": 16.25,
+   "end": 16.667,
+   "line": 3
+  },
+  {
+   "w": "three",
+   "start": 16.667,
+   "end": 16.875,
+   "line": 3
+  },
+  {
+   "w": "hundred",
+   "start": 16.875,
+   "end": 17.292,
+   "line": 3
+  },
+  {
+   "w": "fifty",
+   "start": 17.292,
+   "end": 17.709,
+   "line": 3
+  },
+  {
+   "w": "thousand",
+   "start": 17.709,
+   "end": 18.126,
+   "line": 3
+  },
+  {
+   "w": "road",
+   "start": 18.126,
+   "end": 18.334,
+   "line": 3
+  },
+  {
+   "w": "signs",
+   "start": 18.334,
+   "end": 18.542,
+   "line": 3
+  },
+  {
+   "w": "had",
+   "start": 18.542,
+   "end": 18.751,
+   "line": 3
+  },
+  {
+   "w": "to",
+   "start": 18.751,
+   "end": 18.959,
+   "line": 3
+  },
+  {
+   "w": "be",
+   "start": 18.959,
+   "end": 19.168,
+   "line": 3
+  },
+  {
+   "w": "changed.",
+   "start": 19.168,
+   "end": 19.835,
+   "line": 3
+  },
+  {
+   "w": "And",
+   "start": 20.015,
+   "end": 20.21,
+   "line": 4
+  },
+  {
+   "w": "the",
+   "start": 20.21,
+   "end": 20.405,
+   "line": 4
+  },
+  {
+   "w": "wild",
+   "start": 20.405,
+   "end": 20.601,
+   "line": 4
+  },
+  {
+   "w": "part?",
+   "start": 20.601,
+   "end": 21.03,
+   "line": 4
+  },
+  {
+   "w": "Accidents",
+   "start": 21.03,
+   "end": 21.616,
+   "line": 4
+  },
+  {
+   "w": "actually",
+   "start": 21.616,
+   "end": 22.202,
+   "line": 4
+  },
+  {
+   "w": "dropped",
+   "start": 22.202,
+   "end": 22.593,
+   "line": 4
+  },
+  {
+   "w": "afterward.",
+   "start": 22.593,
+   "end": 23.413,
+   "line": 4
+  }
+ ],
+ "title": "Dagen H: The Day Sweden Switched Sides of the Road \ud83d\ude97"
+}
