@@ -1,0 +1,1080 @@
+{
+ "duration": 52.374,
+ "lines": [
+  {
+   "i": 0,
+   "scene": "dawn",
+   "text": "The town of Maple Hollow woke slowly, the way all good things do.",
+   "start": 0.25,
+   "end": 3.98
+  },
+  {
+   "i": 1,
+   "scene": "dawn",
+   "text": "Then the sun came up over the eastern ridge, and the mist burned away in long gold ribbons.",
+   "start": 4.16,
+   "end": 9.177
+  },
+  {
+   "i": 2,
+   "scene": "kids",
+   "text": "Children appeared next, the way children always do, suddenly, as if conjured.",
+   "start": 9.357,
+   "end": 13.714
+  },
+  {
+   "i": 3,
+   "scene": "kids",
+   "text": "Tomas Brewer, the fastest boy in Maple Hollow, raced down the hill, arms spread wide, pretending to be a hawk.",
+   "start": 13.894,
+   "end": 20.065
+  },
+  {
+   "i": 4,
+   "scene": "window",
+   "text": "From a second-floor window, a boy named Robbie watched it all.",
+   "start": 20.245,
+   "end": 23.523
+  },
+  {
+   "i": 5,
+   "scene": "window",
+   "text": "He was ten years old, with deep brown eyes that held more questions than most grown people asked in a lifetime.",
+   "start": 23.703,
+   "end": 29.874
+  },
+  {
+   "i": 6,
+   "scene": "window",
+   "text": "He sat in his wheelchair, chin in his palm, and he watched.",
+   "start": 30.054,
+   "end": 33.046
+  },
+  {
+   "i": 7,
+   "scene": "dream",
+   "text": "In his imagination he ran so fast he left the ground entirely, and looked down on Maple Hollow from so high up it was only colour and light.",
+   "start": 33.226,
+   "end": 41.735
+  },
+  {
+   "i": 8,
+   "scene": "call",
+   "text": "\"Breakfast is ready, my love. Come down before the eggs get philosophical.\"",
+   "start": 41.915,
+   "end": 46.065
+  },
+  {
+   "i": 9,
+   "scene": "call",
+   "text": "He gave the meadow one last look, the kind that said: I'll be back. Not to watch. To something more.",
+   "start": 46.245,
+   "end": 51.294
+  }
+ ],
+ "words": [
+  {
+   "w": "The",
+   "start": 0.25,
+   "end": 0.464,
+   "line": 0
+  },
+  {
+   "w": "town",
+   "start": 0.464,
+   "end": 0.679,
+   "line": 0
+  },
+  {
+   "w": "of",
+   "start": 0.679,
+   "end": 0.893,
+   "line": 0
+  },
+  {
+   "w": "Maple",
+   "start": 0.893,
+   "end": 1.107,
+   "line": 0
+  },
+  {
+   "w": "Hollow",
+   "start": 1.107,
+   "end": 1.536,
+   "line": 0
+  },
+  {
+   "w": "woke",
+   "start": 1.536,
+   "end": 1.751,
+   "line": 0
+  },
+  {
+   "w": "slowly,",
+   "start": 1.751,
+   "end": 2.436,
+   "line": 0
+  },
+  {
+   "w": "the",
+   "start": 2.436,
+   "end": 2.651,
+   "line": 0
+  },
+  {
+   "w": "way",
+   "start": 2.651,
+   "end": 2.865,
+   "line": 0
+  },
+  {
+   "w": "all",
+   "start": 2.865,
+   "end": 3.08,
+   "line": 0
+  },
+  {
+   "w": "good",
+   "start": 3.08,
+   "end": 3.294,
+   "line": 0
+  },
+  {
+   "w": "things",
+   "start": 3.294,
+   "end": 3.508,
+   "line": 0
+  },
+  {
+   "w": "do.",
+   "start": 3.508,
+   "end": 3.98,
+   "line": 0
+  },
+  {
+   "w": "Then",
+   "start": 4.16,
+   "end": 4.357,
+   "line": 1
+  },
+  {
+   "w": "the",
+   "start": 4.357,
+   "end": 4.555,
+   "line": 1
+  },
+  {
+   "w": "sun",
+   "start": 4.555,
+   "end": 4.752,
+   "line": 1
+  },
+  {
+   "w": "came",
+   "start": 4.752,
+   "end": 4.95,
+   "line": 1
+  },
+  {
+   "w": "up",
+   "start": 4.95,
+   "end": 5.147,
+   "line": 1
+  },
+  {
+   "w": "over",
+   "start": 5.147,
+   "end": 5.543,
+   "line": 1
+  },
+  {
+   "w": "the",
+   "start": 5.543,
+   "end": 5.74,
+   "line": 1
+  },
+  {
+   "w": "eastern",
+   "start": 5.74,
+   "end": 6.135,
+   "line": 1
+  },
+  {
+   "w": "ridge,",
+   "start": 6.135,
+   "end": 6.57,
+   "line": 1
+  },
+  {
+   "w": "and",
+   "start": 6.57,
+   "end": 6.767,
+   "line": 1
+  },
+  {
+   "w": "the",
+   "start": 6.767,
+   "end": 6.965,
+   "line": 1
+  },
+  {
+   "w": "mist",
+   "start": 6.965,
+   "end": 7.162,
+   "line": 1
+  },
+  {
+   "w": "burned",
+   "start": 7.162,
+   "end": 7.557,
+   "line": 1
+  },
+  {
+   "w": "away",
+   "start": 7.557,
+   "end": 7.952,
+   "line": 1
+  },
+  {
+   "w": "in",
+   "start": 7.952,
+   "end": 8.15,
+   "line": 1
+  },
+  {
+   "w": "long",
+   "start": 8.15,
+   "end": 8.347,
+   "line": 1
+  },
+  {
+   "w": "gold",
+   "start": 8.347,
+   "end": 8.545,
+   "line": 1
+  },
+  {
+   "w": "ribbons.",
+   "start": 8.545,
+   "end": 9.177,
+   "line": 1
+  },
+  {
+   "w": "Children",
+   "start": 9.357,
+   "end": 9.695,
+   "line": 2
+  },
+  {
+   "w": "appeared",
+   "start": 9.695,
+   "end": 10.201,
+   "line": 2
+  },
+  {
+   "w": "next,",
+   "start": 10.201,
+   "end": 10.573,
+   "line": 2
+  },
+  {
+   "w": "the",
+   "start": 10.573,
+   "end": 10.742,
+   "line": 2
+  },
+  {
+   "w": "way",
+   "start": 10.742,
+   "end": 10.911,
+   "line": 2
+  },
+  {
+   "w": "children",
+   "start": 10.911,
+   "end": 11.248,
+   "line": 2
+  },
+  {
+   "w": "always",
+   "start": 11.248,
+   "end": 11.586,
+   "line": 2
+  },
+  {
+   "w": "do,",
+   "start": 11.586,
+   "end": 11.958,
+   "line": 2
+  },
+  {
+   "w": "suddenly,",
+   "start": 11.958,
+   "end": 12.667,
+   "line": 2
+  },
+  {
+   "w": "as",
+   "start": 12.667,
+   "end": 12.836,
+   "line": 2
+  },
+  {
+   "w": "if",
+   "start": 12.836,
+   "end": 13.005,
+   "line": 2
+  },
+  {
+   "w": "conjured.",
+   "start": 13.005,
+   "end": 13.714,
+   "line": 2
+  },
+  {
+   "w": "Tomas",
+   "start": 13.894,
+   "end": 14.268,
+   "line": 3
+  },
+  {
+   "w": "Brewer,",
+   "start": 14.268,
+   "end": 14.866,
+   "line": 3
+  },
+  {
+   "w": "the",
+   "start": 14.866,
+   "end": 15.053,
+   "line": 3
+  },
+  {
+   "w": "fastest",
+   "start": 15.053,
+   "end": 15.427,
+   "line": 3
+  },
+  {
+   "w": "boy",
+   "start": 15.427,
+   "end": 15.614,
+   "line": 3
+  },
+  {
+   "w": "in",
+   "start": 15.614,
+   "end": 15.801,
+   "line": 3
+  },
+  {
+   "w": "Maple",
+   "start": 15.801,
+   "end": 15.988,
+   "line": 3
+  },
+  {
+   "w": "Hollow,",
+   "start": 15.988,
+   "end": 16.587,
+   "line": 3
+  },
+  {
+   "w": "raced",
+   "start": 16.587,
+   "end": 16.961,
+   "line": 3
+  },
+  {
+   "w": "down",
+   "start": 16.961,
+   "end": 17.148,
+   "line": 3
+  },
+  {
+   "w": "the",
+   "start": 17.148,
+   "end": 17.335,
+   "line": 3
+  },
+  {
+   "w": "hill,",
+   "start": 17.335,
+   "end": 17.746,
+   "line": 3
+  },
+  {
+   "w": "arms",
+   "start": 17.746,
+   "end": 17.933,
+   "line": 3
+  },
+  {
+   "w": "spread",
+   "start": 17.933,
+   "end": 18.12,
+   "line": 3
+  },
+  {
+   "w": "wide,",
+   "start": 18.12,
+   "end": 18.532,
+   "line": 3
+  },
+  {
+   "w": "pretending",
+   "start": 18.532,
+   "end": 19.093,
+   "line": 3
+  },
+  {
+   "w": "to",
+   "start": 19.093,
+   "end": 19.28,
+   "line": 3
+  },
+  {
+   "w": "be",
+   "start": 19.28,
+   "end": 19.467,
+   "line": 3
+  },
+  {
+   "w": "a",
+   "start": 19.467,
+   "end": 19.654,
+   "line": 3
+  },
+  {
+   "w": "hawk.",
+   "start": 19.654,
+   "end": 20.065,
+   "line": 3
+  },
+  {
+   "w": "From",
+   "start": 20.245,
+   "end": 20.423,
+   "line": 4
+  },
+  {
+   "w": "a",
+   "start": 20.423,
+   "end": 20.601,
+   "line": 4
+  },
+  {
+   "w": "second-floor",
+   "start": 20.601,
+   "end": 21.136,
+   "line": 4
+  },
+  {
+   "w": "window,",
+   "start": 21.136,
+   "end": 21.706,
+   "line": 4
+  },
+  {
+   "w": "a",
+   "start": 21.706,
+   "end": 21.884,
+   "line": 4
+  },
+  {
+   "w": "boy",
+   "start": 21.884,
+   "end": 22.062,
+   "line": 4
+  },
+  {
+   "w": "named",
+   "start": 22.062,
+   "end": 22.418,
+   "line": 4
+  },
+  {
+   "w": "Robbie",
+   "start": 22.418,
+   "end": 22.596,
+   "line": 4
+  },
+  {
+   "w": "watched",
+   "start": 22.596,
+   "end": 22.953,
+   "line": 4
+  },
+  {
+   "w": "it",
+   "start": 22.953,
+   "end": 23.131,
+   "line": 4
+  },
+  {
+   "w": "all.",
+   "start": 23.131,
+   "end": 23.523,
+   "line": 4
+  },
+  {
+   "w": "He",
+   "start": 23.703,
+   "end": 23.928,
+   "line": 5
+  },
+  {
+   "w": "was",
+   "start": 23.928,
+   "end": 24.153,
+   "line": 5
+  },
+  {
+   "w": "ten",
+   "start": 24.153,
+   "end": 24.378,
+   "line": 5
+  },
+  {
+   "w": "years",
+   "start": 24.378,
+   "end": 24.604,
+   "line": 5
+  },
+  {
+   "w": "old,",
+   "start": 24.604,
+   "end": 25.099,
+   "line": 5
+  },
+  {
+   "w": "with",
+   "start": 25.099,
+   "end": 25.324,
+   "line": 5
+  },
+  {
+   "w": "deep",
+   "start": 25.324,
+   "end": 25.55,
+   "line": 5
+  },
+  {
+   "w": "brown",
+   "start": 25.55,
+   "end": 25.775,
+   "line": 5
+  },
+  {
+   "w": "eyes",
+   "start": 25.775,
+   "end": 26.0,
+   "line": 5
+  },
+  {
+   "w": "that",
+   "start": 26.0,
+   "end": 26.225,
+   "line": 5
+  },
+  {
+   "w": "held",
+   "start": 26.225,
+   "end": 26.45,
+   "line": 5
+  },
+  {
+   "w": "more",
+   "start": 26.45,
+   "end": 26.676,
+   "line": 5
+  },
+  {
+   "w": "questions",
+   "start": 26.676,
+   "end": 27.126,
+   "line": 5
+  },
+  {
+   "w": "than",
+   "start": 27.126,
+   "end": 27.351,
+   "line": 5
+  },
+  {
+   "w": "most",
+   "start": 27.351,
+   "end": 27.577,
+   "line": 5
+  },
+  {
+   "w": "grown",
+   "start": 27.577,
+   "end": 27.802,
+   "line": 5
+  },
+  {
+   "w": "people",
+   "start": 27.802,
+   "end": 28.027,
+   "line": 5
+  },
+  {
+   "w": "asked",
+   "start": 28.027,
+   "end": 28.477,
+   "line": 5
+  },
+  {
+   "w": "in",
+   "start": 28.477,
+   "end": 28.703,
+   "line": 5
+  },
+  {
+   "w": "a",
+   "start": 28.703,
+   "end": 28.928,
+   "line": 5
+  },
+  {
+   "w": "lifetime.",
+   "start": 28.928,
+   "end": 29.874,
+   "line": 5
+  },
+  {
+   "w": "He",
+   "start": 30.054,
+   "end": 30.224,
+   "line": 6
+  },
+  {
+   "w": "sat",
+   "start": 30.224,
+   "end": 30.394,
+   "line": 6
+  },
+  {
+   "w": "in",
+   "start": 30.394,
+   "end": 30.564,
+   "line": 6
+  },
+  {
+   "w": "his",
+   "start": 30.564,
+   "end": 30.734,
+   "line": 6
+  },
+  {
+   "w": "wheelchair,",
+   "start": 30.734,
+   "end": 31.278,
+   "line": 6
+  },
+  {
+   "w": "chin",
+   "start": 31.278,
+   "end": 31.448,
+   "line": 6
+  },
+  {
+   "w": "in",
+   "start": 31.448,
+   "end": 31.618,
+   "line": 6
+  },
+  {
+   "w": "his",
+   "start": 31.618,
+   "end": 31.788,
+   "line": 6
+  },
+  {
+   "w": "palm,",
+   "start": 31.788,
+   "end": 32.162,
+   "line": 6
+  },
+  {
+   "w": "and",
+   "start": 32.162,
+   "end": 32.332,
+   "line": 6
+  },
+  {
+   "w": "he",
+   "start": 32.332,
+   "end": 32.502,
+   "line": 6
+  },
+  {
+   "w": "watched.",
+   "start": 32.502,
+   "end": 33.046,
+   "line": 6
+  },
+  {
+   "w": "In",
+   "start": 33.226,
+   "end": 33.432,
+   "line": 7
+  },
+  {
+   "w": "his",
+   "start": 33.432,
+   "end": 33.637,
+   "line": 7
+  },
+  {
+   "w": "imagination",
+   "start": 33.637,
+   "end": 34.665,
+   "line": 7
+  },
+  {
+   "w": "he",
+   "start": 34.665,
+   "end": 34.87,
+   "line": 7
+  },
+  {
+   "w": "ran",
+   "start": 34.87,
+   "end": 35.076,
+   "line": 7
+  },
+  {
+   "w": "so",
+   "start": 35.076,
+   "end": 35.281,
+   "line": 7
+  },
+  {
+   "w": "fast",
+   "start": 35.281,
+   "end": 35.487,
+   "line": 7
+  },
+  {
+   "w": "he",
+   "start": 35.487,
+   "end": 35.692,
+   "line": 7
+  },
+  {
+   "w": "left",
+   "start": 35.692,
+   "end": 35.898,
+   "line": 7
+  },
+  {
+   "w": "the",
+   "start": 35.898,
+   "end": 36.104,
+   "line": 7
+  },
+  {
+   "w": "ground",
+   "start": 36.104,
+   "end": 36.309,
+   "line": 7
+  },
+  {
+   "w": "entirely,",
+   "start": 36.309,
+   "end": 37.378,
+   "line": 7
+  },
+  {
+   "w": "and",
+   "start": 37.378,
+   "end": 37.583,
+   "line": 7
+  },
+  {
+   "w": "looked",
+   "start": 37.583,
+   "end": 37.994,
+   "line": 7
+  },
+  {
+   "w": "down",
+   "start": 37.994,
+   "end": 38.2,
+   "line": 7
+  },
+  {
+   "w": "on",
+   "start": 38.2,
+   "end": 38.405,
+   "line": 7
+  },
+  {
+   "w": "Maple",
+   "start": 38.405,
+   "end": 38.611,
+   "line": 7
+  },
+  {
+   "w": "Hollow",
+   "start": 38.611,
+   "end": 39.022,
+   "line": 7
+  },
+  {
+   "w": "from",
+   "start": 39.022,
+   "end": 39.228,
+   "line": 7
+  },
+  {
+   "w": "so",
+   "start": 39.228,
+   "end": 39.433,
+   "line": 7
+  },
+  {
+   "w": "high",
+   "start": 39.433,
+   "end": 39.639,
+   "line": 7
+  },
+  {
+   "w": "up",
+   "start": 39.639,
+   "end": 39.844,
+   "line": 7
+  },
+  {
+   "w": "it",
+   "start": 39.844,
+   "end": 40.05,
+   "line": 7
+  },
+  {
+   "w": "was",
+   "start": 40.05,
+   "end": 40.255,
+   "line": 7
+  },
+  {
+   "w": "only",
+   "start": 40.255,
+   "end": 40.666,
+   "line": 7
+  },
+  {
+   "w": "colour",
+   "start": 40.666,
+   "end": 41.077,
+   "line": 7
+  },
+  {
+   "w": "and",
+   "start": 41.077,
+   "end": 41.283,
+   "line": 7
+  },
+  {
+   "w": "light.",
+   "start": 41.283,
+   "end": 41.735,
+   "line": 7
+  },
+  {
+   "w": "\"Breakfast",
+   "start": 41.915,
+   "end": 42.303,
+   "line": 8
+  },
+  {
+   "w": "is",
+   "start": 42.303,
+   "end": 42.497,
+   "line": 8
+  },
+  {
+   "w": "ready,",
+   "start": 42.497,
+   "end": 43.117,
+   "line": 8
+  },
+  {
+   "w": "my",
+   "start": 43.117,
+   "end": 43.311,
+   "line": 8
+  },
+  {
+   "w": "love.",
+   "start": 43.311,
+   "end": 43.738,
+   "line": 8
+  },
+  {
+   "w": "Come",
+   "start": 43.738,
+   "end": 43.932,
+   "line": 8
+  },
+  {
+   "w": "down",
+   "start": 43.932,
+   "end": 44.126,
+   "line": 8
+  },
+  {
+   "w": "before",
+   "start": 44.126,
+   "end": 44.513,
+   "line": 8
+  },
+  {
+   "w": "the",
+   "start": 44.513,
+   "end": 44.707,
+   "line": 8
+  },
+  {
+   "w": "eggs",
+   "start": 44.707,
+   "end": 44.901,
+   "line": 8
+  },
+  {
+   "w": "get",
+   "start": 44.901,
+   "end": 45.095,
+   "line": 8
+  },
+  {
+   "w": "philosophical.\"",
+   "start": 45.095,
+   "end": 46.065,
+   "line": 8
+  },
+  {
+   "w": "He",
+   "start": 46.245,
+   "end": 46.42,
+   "line": 9
+  },
+  {
+   "w": "gave",
+   "start": 46.42,
+   "end": 46.595,
+   "line": 9
+  },
+  {
+   "w": "the",
+   "start": 46.595,
+   "end": 46.771,
+   "line": 9
+  },
+  {
+   "w": "meadow",
+   "start": 46.771,
+   "end": 47.121,
+   "line": 9
+  },
+  {
+   "w": "one",
+   "start": 47.121,
+   "end": 47.472,
+   "line": 9
+  },
+  {
+   "w": "last",
+   "start": 47.472,
+   "end": 47.647,
+   "line": 9
+  },
+  {
+   "w": "look,",
+   "start": 47.647,
+   "end": 48.033,
+   "line": 9
+  },
+  {
+   "w": "the",
+   "start": 48.033,
+   "end": 48.208,
+   "line": 9
+  },
+  {
+   "w": "kind",
+   "start": 48.208,
+   "end": 48.384,
+   "line": 9
+  },
+  {
+   "w": "that",
+   "start": 48.384,
+   "end": 48.559,
+   "line": 9
+  },
+  {
+   "w": "said:",
+   "start": 48.559,
+   "end": 48.734,
+   "line": 9
+  },
+  {
+   "w": "I'll",
+   "start": 48.734,
+   "end": 48.91,
+   "line": 9
+  },
+  {
+   "w": "be",
+   "start": 48.91,
+   "end": 49.085,
+   "line": 9
+  },
+  {
+   "w": "back.",
+   "start": 49.085,
+   "end": 49.471,
+   "line": 9
+  },
+  {
+   "w": "Not",
+   "start": 49.471,
+   "end": 49.646,
+   "line": 9
+  },
+  {
+   "w": "to",
+   "start": 49.646,
+   "end": 49.822,
+   "line": 9
+  },
+  {
+   "w": "watch.",
+   "start": 49.822,
+   "end": 50.207,
+   "line": 9
+  },
+  {
+   "w": "To",
+   "start": 50.207,
+   "end": 50.383,
+   "line": 9
+  },
+  {
+   "w": "something",
+   "start": 50.383,
+   "end": 50.909,
+   "line": 9
+  },
+  {
+   "w": "more.",
+   "start": 50.909,
+   "end": 51.294,
+   "line": 9
+  }
+ ],
+ "title": "Robbie and the Glowing Tree \u2014 Chapter 1: Maple Hollow at Dawn"
+}

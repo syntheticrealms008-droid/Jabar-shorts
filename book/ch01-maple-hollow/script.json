@@ -1,0 +1,58 @@
+{
+ "title": "Robbie and the Glowing Tree — Chapter 1: Maple Hollow at Dawn",
+ "voice": "bf_emma",
+ "speed": 0.95,
+ "hook": {
+  "kicker": "CHAPTER ONE",
+  "lines": [
+   "WHAT DOES ROBBIE SEE",
+   "FROM HIS WINDOW?"
+  ]
+ },
+ "end": {
+  "title": "Robbie and the Glowing Tree",
+  "sub": "Next: Chapter Two · The Weight of Watching"
+ },
+ "lines": [
+  {
+   "scene": "dawn",
+   "text": "The town of Maple Hollow woke slowly, the way all good things do."
+  },
+  {
+   "scene": "dawn",
+   "text": "Then the sun came up over the eastern ridge, and the mist burned away in long gold ribbons."
+  },
+  {
+   "scene": "kids",
+   "text": "Children appeared next, the way children always do, suddenly, as if conjured."
+  },
+  {
+   "scene": "kids",
+   "text": "Tomas Brewer, the fastest boy in Maple Hollow, raced down the hill, arms spread wide, pretending to be a hawk."
+  },
+  {
+   "scene": "window",
+   "text": "From a second-floor window, a boy named Robbie watched it all."
+  },
+  {
+   "scene": "window",
+   "text": "He was ten years old, with deep brown eyes that held more questions than most grown people asked in a lifetime."
+  },
+  {
+   "scene": "window",
+   "text": "He sat in his wheelchair, chin in his palm, and he watched."
+  },
+  {
+   "scene": "dream",
+   "text": "In his imagination he ran so fast he left the ground entirely, and looked down on Maple Hollow from so high up it was only colour and light."
+  },
+  {
+   "scene": "call",
+   "text": "\"Breakfast is ready, my love. Come down before the eggs get philosophical.\""
+  },
+  {
+   "scene": "call",
+   "text": "He gave the meadow one last look, the kind that said: I'll be back. Not to watch. To something more."
+  }
+ ]
+}
