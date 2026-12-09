@@ -30,8 +30,9 @@ if (pv > 0) {
   console.log('preview done', errors.length ? 'ERRORS: ' + [...new Set(errors)].join(' | ') : 'no errors');
   await browser.close(); process.exit(0);
 }
-const total = Math.ceil(tl.duration * FPS);
-const ff = spawn('ffmpeg', ['-y', '-loglevel', 'error', '-f', 'image2pipe', '-framerate', String(FPS), '-c:v', 'mjpeg', '-i', '-', '-c:v', 'libx264', '-preset', 'medium', '-crf', '19', '-pix_fmt', 'yuv420p', path.join(dir, 'video_silent.mp4')], { stdio: ['pipe', 'inherit', 'inherit'] });
+const fi = process.argv.indexOf('--frames'); const total = fi > 0 ? Math.min(Math.ceil(tl.duration * FPS), +process.argv[fi + 1]) : Math.ceil(tl.duration * FPS);
+const outName = process.argv.indexOf('--out') > 0 ? process.argv[process.argv.indexOf('--out') + 1] : 'video_silent.mp4';
+const ff = spawn('ffmpeg', ['-y', '-loglevel', 'error', '-f', 'image2pipe', '-framerate', String(FPS), '-c:v', 'mjpeg', '-i', '-', '-c:v', 'libx264', '-preset', 'medium', '-crf', '19', '-pix_fmt', 'yuv420p', path.join(dir, outName)], { stdio: ['pipe', 'inherit', 'inherit'] });
 const t0 = Date.now();
 for (let f = 0; f < total; f++) {
   const buf = await frame(f / FPS);

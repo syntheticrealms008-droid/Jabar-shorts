@@ -1,0 +1,1206 @@
+{
+ "duration": 57.455,
+ "lines": [
+  {
+   "i": 0,
+   "scene": "kitchen",
+   "text": "The kitchen smelled of butter and cinnamon, as if warmth were an ingredient his mother could measure out by the pinch.",
+   "start": 0.25,
+   "end": 6.172
+  },
+  {
+   "i": 1,
+   "scene": "kitchen",
+   "text": "Flour dusted her cheek in a pale crescent, so she looked like she was wearing a small moon.",
+   "start": 6.352,
+   "end": 10.968
+  },
+  {
+   "i": 2,
+   "scene": "family",
+   "text": "His sister Anna, who was seven and had opinions about everything, announced: \"He was doing the window thing again.\"",
+   "start": 11.148,
+   "end": 16.918
+  },
+  {
+   "i": 3,
+   "scene": "family",
+   "text": "\"Everyone has a face, Robbie. Even the eggs have a\u2014\" \"Anna.\" Their father's voice was quiet and level. \"Let your brother sit down.\"",
+   "start": 17.098,
+   "end": 24.303
+  },
+  {
+   "i": 4,
+   "scene": "ache",
+   "text": "Robbie ate and listened, but part of him stayed upstairs, at the window.",
+   "start": 24.483,
+   "end": 28.328
+  },
+  {
+   "i": 5,
+   "scene": "ache",
+   "text": "The ache followed him. It sat at the table beside him, as real as the salt cellar.",
+   "start": 28.508,
+   "end": 33.065
+  },
+  {
+   "i": 6,
+   "scene": "father",
+   "text": "After breakfast, his father crouched beside the chair, so they were eye to eye. He had always refused to talk down.",
+   "start": 33.245,
+   "end": 39.489
+  },
+  {
+   "i": 7,
+   "scene": "father",
+   "text": "\"You have other gifts,\" he said. \"The world makes you think that running is the measure. It isn't. Not even close.\"",
+   "start": 39.669,
+   "end": 45.718
+  },
+  {
+   "i": 8,
+   "scene": "father",
+   "text": "\"I know,\" Robbie said. And he did. But knowing and feeling were two different countries, and sometimes it was a long walk between them.",
+   "start": 45.898,
+   "end": 52.693
+  },
+  {
+   "i": 9,
+   "scene": "father",
+   "text": "His father squeezed his shoulder once, firmly, and that was enough.",
+   "start": 52.873,
+   "end": 56.375
+  }
+ ],
+ "words": [
+  {
+   "w": "The",
+   "start": 0.25,
+   "end": 0.433,
+   "line": 0
+  },
+  {
+   "w": "kitchen",
+   "start": 0.433,
+   "end": 0.798,
+   "line": 0
+  },
+  {
+   "w": "smelled",
+   "start": 0.798,
+   "end": 1.164,
+   "line": 0
+  },
+  {
+   "w": "of",
+   "start": 1.164,
+   "end": 1.347,
+   "line": 0
+  },
+  {
+   "w": "butter",
+   "start": 1.347,
+   "end": 1.712,
+   "line": 0
+  },
+  {
+   "w": "and",
+   "start": 1.712,
+   "end": 1.895,
+   "line": 0
+  },
+  {
+   "w": "cinnamon,",
+   "start": 1.895,
+   "end": 2.663,
+   "line": 0
+  },
+  {
+   "w": "as",
+   "start": 2.663,
+   "end": 2.845,
+   "line": 0
+  },
+  {
+   "w": "if",
+   "start": 2.845,
+   "end": 3.028,
+   "line": 0
+  },
+  {
+   "w": "warmth",
+   "start": 3.028,
+   "end": 3.211,
+   "line": 0
+  },
+  {
+   "w": "were",
+   "start": 3.211,
+   "end": 3.394,
+   "line": 0
+  },
+  {
+   "w": "an",
+   "start": 3.394,
+   "end": 3.577,
+   "line": 0
+  },
+  {
+   "w": "ingredient",
+   "start": 3.577,
+   "end": 4.125,
+   "line": 0
+  },
+  {
+   "w": "his",
+   "start": 4.125,
+   "end": 4.308,
+   "line": 0
+  },
+  {
+   "w": "mother",
+   "start": 4.308,
+   "end": 4.673,
+   "line": 0
+  },
+  {
+   "w": "could",
+   "start": 4.673,
+   "end": 4.856,
+   "line": 0
+  },
+  {
+   "w": "measure",
+   "start": 4.856,
+   "end": 5.222,
+   "line": 0
+  },
+  {
+   "w": "out",
+   "start": 5.222,
+   "end": 5.404,
+   "line": 0
+  },
+  {
+   "w": "by",
+   "start": 5.404,
+   "end": 5.587,
+   "line": 0
+  },
+  {
+   "w": "the",
+   "start": 5.587,
+   "end": 5.77,
+   "line": 0
+  },
+  {
+   "w": "pinch.",
+   "start": 5.77,
+   "end": 6.172,
+   "line": 0
+  },
+  {
+   "w": "Flour",
+   "start": 6.352,
+   "end": 6.541,
+   "line": 1
+  },
+  {
+   "w": "dusted",
+   "start": 6.541,
+   "end": 6.92,
+   "line": 1
+  },
+  {
+   "w": "her",
+   "start": 6.92,
+   "end": 7.109,
+   "line": 1
+  },
+  {
+   "w": "cheek",
+   "start": 7.109,
+   "end": 7.298,
+   "line": 1
+  },
+  {
+   "w": "in",
+   "start": 7.298,
+   "end": 7.487,
+   "line": 1
+  },
+  {
+   "w": "a",
+   "start": 7.487,
+   "end": 7.676,
+   "line": 1
+  },
+  {
+   "w": "pale",
+   "start": 7.676,
+   "end": 7.865,
+   "line": 1
+  },
+  {
+   "w": "crescent,",
+   "start": 7.865,
+   "end": 8.471,
+   "line": 1
+  },
+  {
+   "w": "so",
+   "start": 8.471,
+   "end": 8.66,
+   "line": 1
+  },
+  {
+   "w": "she",
+   "start": 8.66,
+   "end": 8.849,
+   "line": 1
+  },
+  {
+   "w": "looked",
+   "start": 8.849,
+   "end": 9.228,
+   "line": 1
+  },
+  {
+   "w": "like",
+   "start": 9.228,
+   "end": 9.417,
+   "line": 1
+  },
+  {
+   "w": "she",
+   "start": 9.417,
+   "end": 9.606,
+   "line": 1
+  },
+  {
+   "w": "was",
+   "start": 9.606,
+   "end": 9.795,
+   "line": 1
+  },
+  {
+   "w": "wearing",
+   "start": 9.795,
+   "end": 10.173,
+   "line": 1
+  },
+  {
+   "w": "a",
+   "start": 10.173,
+   "end": 10.363,
+   "line": 1
+  },
+  {
+   "w": "small",
+   "start": 10.363,
+   "end": 10.552,
+   "line": 1
+  },
+  {
+   "w": "moon.",
+   "start": 10.552,
+   "end": 10.968,
+   "line": 1
+  },
+  {
+   "w": "His",
+   "start": 11.148,
+   "end": 11.316,
+   "line": 2
+  },
+  {
+   "w": "sister",
+   "start": 11.316,
+   "end": 11.651,
+   "line": 2
+  },
+  {
+   "w": "Anna,",
+   "start": 11.651,
+   "end": 12.188,
+   "line": 2
+  },
+  {
+   "w": "who",
+   "start": 12.188,
+   "end": 12.356,
+   "line": 2
+  },
+  {
+   "w": "was",
+   "start": 12.356,
+   "end": 12.523,
+   "line": 2
+  },
+  {
+   "w": "seven",
+   "start": 12.523,
+   "end": 12.859,
+   "line": 2
+  },
+  {
+   "w": "and",
+   "start": 12.859,
+   "end": 13.027,
+   "line": 2
+  },
+  {
+   "w": "had",
+   "start": 13.027,
+   "end": 13.194,
+   "line": 2
+  },
+  {
+   "w": "opinions",
+   "start": 13.194,
+   "end": 13.698,
+   "line": 2
+  },
+  {
+   "w": "about",
+   "start": 13.698,
+   "end": 14.033,
+   "line": 2
+  },
+  {
+   "w": "everything,",
+   "start": 14.033,
+   "end": 14.905,
+   "line": 2
+  },
+  {
+   "w": "announced:",
+   "start": 14.905,
+   "end": 15.409,
+   "line": 2
+  },
+  {
+   "w": "\"He",
+   "start": 15.409,
+   "end": 15.576,
+   "line": 2
+  },
+  {
+   "w": "was",
+   "start": 15.576,
+   "end": 15.744,
+   "line": 2
+  },
+  {
+   "w": "doing",
+   "start": 15.744,
+   "end": 15.912,
+   "line": 2
+  },
+  {
+   "w": "the",
+   "start": 15.912,
+   "end": 16.08,
+   "line": 2
+  },
+  {
+   "w": "window",
+   "start": 16.08,
+   "end": 16.415,
+   "line": 2
+  },
+  {
+   "w": "thing",
+   "start": 16.415,
+   "end": 16.583,
+   "line": 2
+  },
+  {
+   "w": "again.\"",
+   "start": 16.583,
+   "end": 16.918,
+   "line": 2
+  },
+  {
+   "w": "\"Everyone",
+   "start": 17.098,
+   "end": 17.742,
+   "line": 3
+  },
+  {
+   "w": "has",
+   "start": 17.742,
+   "end": 17.956,
+   "line": 3
+  },
+  {
+   "w": "a",
+   "start": 17.956,
+   "end": 18.17,
+   "line": 3
+  },
+  {
+   "w": "face,",
+   "start": 18.17,
+   "end": 18.642,
+   "line": 3
+  },
+  {
+   "w": "Robbie.",
+   "start": 18.642,
+   "end": 19.114,
+   "line": 3
+  },
+  {
+   "w": "Even",
+   "start": 19.114,
+   "end": 19.543,
+   "line": 3
+  },
+  {
+   "w": "the",
+   "start": 19.543,
+   "end": 19.757,
+   "line": 3
+  },
+  {
+   "w": "eggs",
+   "start": 19.757,
+   "end": 19.971,
+   "line": 3
+  },
+  {
+   "w": "have",
+   "start": 19.971,
+   "end": 20.186,
+   "line": 3
+  },
+  {
+   "w": "a\u2014\"",
+   "start": 20.186,
+   "end": 20.4,
+   "line": 3
+  },
+  {
+   "w": "\"Anna.\"",
+   "start": 20.4,
+   "end": 20.829,
+   "line": 3
+  },
+  {
+   "w": "Their",
+   "start": 20.829,
+   "end": 21.044,
+   "line": 3
+  },
+  {
+   "w": "father's",
+   "start": 21.044,
+   "end": 21.472,
+   "line": 3
+  },
+  {
+   "w": "voice",
+   "start": 21.472,
+   "end": 21.687,
+   "line": 3
+  },
+  {
+   "w": "was",
+   "start": 21.687,
+   "end": 21.901,
+   "line": 3
+  },
+  {
+   "w": "quiet",
+   "start": 21.901,
+   "end": 22.116,
+   "line": 3
+  },
+  {
+   "w": "and",
+   "start": 22.116,
+   "end": 22.33,
+   "line": 3
+  },
+  {
+   "w": "level.",
+   "start": 22.33,
+   "end": 23.016,
+   "line": 3
+  },
+  {
+   "w": "\"Let",
+   "start": 23.016,
+   "end": 23.231,
+   "line": 3
+  },
+  {
+   "w": "your",
+   "start": 23.231,
+   "end": 23.445,
+   "line": 3
+  },
+  {
+   "w": "brother",
+   "start": 23.445,
+   "end": 23.874,
+   "line": 3
+  },
+  {
+   "w": "sit",
+   "start": 23.874,
+   "end": 24.088,
+   "line": 3
+  },
+  {
+   "w": "down.\"",
+   "start": 24.088,
+   "end": 24.303,
+   "line": 3
+  },
+  {
+   "w": "Robbie",
+   "start": 24.483,
+   "end": 24.661,
+   "line": 4
+  },
+  {
+   "w": "ate",
+   "start": 24.661,
+   "end": 25.017,
+   "line": 4
+  },
+  {
+   "w": "and",
+   "start": 25.017,
+   "end": 25.195,
+   "line": 4
+  },
+  {
+   "w": "listened,",
+   "start": 25.195,
+   "end": 25.943,
+   "line": 4
+  },
+  {
+   "w": "but",
+   "start": 25.943,
+   "end": 26.121,
+   "line": 4
+  },
+  {
+   "w": "part",
+   "start": 26.121,
+   "end": 26.299,
+   "line": 4
+  },
+  {
+   "w": "of",
+   "start": 26.299,
+   "end": 26.477,
+   "line": 4
+  },
+  {
+   "w": "him",
+   "start": 26.477,
+   "end": 26.655,
+   "line": 4
+  },
+  {
+   "w": "stayed",
+   "start": 26.655,
+   "end": 26.833,
+   "line": 4
+  },
+  {
+   "w": "upstairs,",
+   "start": 26.833,
+   "end": 27.402,
+   "line": 4
+  },
+  {
+   "w": "at",
+   "start": 27.402,
+   "end": 27.58,
+   "line": 4
+  },
+  {
+   "w": "the",
+   "start": 27.58,
+   "end": 27.758,
+   "line": 4
+  },
+  {
+   "w": "window.",
+   "start": 27.758,
+   "end": 28.328,
+   "line": 4
+  },
+  {
+   "w": "The",
+   "start": 28.508,
+   "end": 28.693,
+   "line": 5
+  },
+  {
+   "w": "ache",
+   "start": 28.693,
+   "end": 28.878,
+   "line": 5
+  },
+  {
+   "w": "followed",
+   "start": 28.878,
+   "end": 29.434,
+   "line": 5
+  },
+  {
+   "w": "him.",
+   "start": 29.434,
+   "end": 29.842,
+   "line": 5
+  },
+  {
+   "w": "It",
+   "start": 29.842,
+   "end": 30.027,
+   "line": 5
+  },
+  {
+   "w": "sat",
+   "start": 30.027,
+   "end": 30.212,
+   "line": 5
+  },
+  {
+   "w": "at",
+   "start": 30.212,
+   "end": 30.397,
+   "line": 5
+  },
+  {
+   "w": "the",
+   "start": 30.397,
+   "end": 30.583,
+   "line": 5
+  },
+  {
+   "w": "table",
+   "start": 30.583,
+   "end": 30.768,
+   "line": 5
+  },
+  {
+   "w": "beside",
+   "start": 30.768,
+   "end": 31.138,
+   "line": 5
+  },
+  {
+   "w": "him,",
+   "start": 31.138,
+   "end": 31.546,
+   "line": 5
+  },
+  {
+   "w": "as",
+   "start": 31.546,
+   "end": 31.731,
+   "line": 5
+  },
+  {
+   "w": "real",
+   "start": 31.731,
+   "end": 31.916,
+   "line": 5
+  },
+  {
+   "w": "as",
+   "start": 31.916,
+   "end": 32.102,
+   "line": 5
+  },
+  {
+   "w": "the",
+   "start": 32.102,
+   "end": 32.287,
+   "line": 5
+  },
+  {
+   "w": "salt",
+   "start": 32.287,
+   "end": 32.472,
+   "line": 5
+  },
+  {
+   "w": "cellar.",
+   "start": 32.472,
+   "end": 33.065,
+   "line": 5
+  },
+  {
+   "w": "After",
+   "start": 33.245,
+   "end": 33.614,
+   "line": 6
+  },
+  {
+   "w": "breakfast,",
+   "start": 33.614,
+   "end": 34.205,
+   "line": 6
+  },
+  {
+   "w": "his",
+   "start": 34.205,
+   "end": 34.39,
+   "line": 6
+  },
+  {
+   "w": "father",
+   "start": 34.39,
+   "end": 34.76,
+   "line": 6
+  },
+  {
+   "w": "crouched",
+   "start": 34.76,
+   "end": 35.129,
+   "line": 6
+  },
+  {
+   "w": "beside",
+   "start": 35.129,
+   "end": 35.498,
+   "line": 6
+  },
+  {
+   "w": "the",
+   "start": 35.498,
+   "end": 35.683,
+   "line": 6
+  },
+  {
+   "w": "chair,",
+   "start": 35.683,
+   "end": 36.09,
+   "line": 6
+  },
+  {
+   "w": "so",
+   "start": 36.09,
+   "end": 36.274,
+   "line": 6
+  },
+  {
+   "w": "they",
+   "start": 36.274,
+   "end": 36.459,
+   "line": 6
+  },
+  {
+   "w": "were",
+   "start": 36.459,
+   "end": 36.644,
+   "line": 6
+  },
+  {
+   "w": "eye",
+   "start": 36.644,
+   "end": 36.829,
+   "line": 6
+  },
+  {
+   "w": "to",
+   "start": 36.829,
+   "end": 37.013,
+   "line": 6
+  },
+  {
+   "w": "eye.",
+   "start": 37.013,
+   "end": 37.42,
+   "line": 6
+  },
+  {
+   "w": "He",
+   "start": 37.42,
+   "end": 37.604,
+   "line": 6
+  },
+  {
+   "w": "had",
+   "start": 37.604,
+   "end": 37.789,
+   "line": 6
+  },
+  {
+   "w": "always",
+   "start": 37.789,
+   "end": 38.159,
+   "line": 6
+  },
+  {
+   "w": "refused",
+   "start": 38.159,
+   "end": 38.713,
+   "line": 6
+  },
+  {
+   "w": "to",
+   "start": 38.713,
+   "end": 38.898,
+   "line": 6
+  },
+  {
+   "w": "talk",
+   "start": 38.898,
+   "end": 39.082,
+   "line": 6
+  },
+  {
+   "w": "down.",
+   "start": 39.082,
+   "end": 39.489,
+   "line": 6
+  },
+  {
+   "w": "\"You",
+   "start": 39.669,
+   "end": 39.873,
+   "line": 7
+  },
+  {
+   "w": "have",
+   "start": 39.873,
+   "end": 40.077,
+   "line": 7
+  },
+  {
+   "w": "other",
+   "start": 40.077,
+   "end": 40.486,
+   "line": 7
+  },
+  {
+   "w": "gifts,\"",
+   "start": 40.486,
+   "end": 40.691,
+   "line": 7
+  },
+  {
+   "w": "he",
+   "start": 40.691,
+   "end": 40.895,
+   "line": 7
+  },
+  {
+   "w": "said.",
+   "start": 40.895,
+   "end": 41.345,
+   "line": 7
+  },
+  {
+   "w": "\"The",
+   "start": 41.345,
+   "end": 41.549,
+   "line": 7
+  },
+  {
+   "w": "world",
+   "start": 41.549,
+   "end": 41.753,
+   "line": 7
+  },
+  {
+   "w": "makes",
+   "start": 41.753,
+   "end": 42.162,
+   "line": 7
+  },
+  {
+   "w": "you",
+   "start": 42.162,
+   "end": 42.366,
+   "line": 7
+  },
+  {
+   "w": "think",
+   "start": 42.366,
+   "end": 42.571,
+   "line": 7
+  },
+  {
+   "w": "that",
+   "start": 42.571,
+   "end": 42.775,
+   "line": 7
+  },
+  {
+   "w": "running",
+   "start": 42.775,
+   "end": 43.184,
+   "line": 7
+  },
+  {
+   "w": "is",
+   "start": 43.184,
+   "end": 43.388,
+   "line": 7
+  },
+  {
+   "w": "the",
+   "start": 43.388,
+   "end": 43.593,
+   "line": 7
+  },
+  {
+   "w": "measure.",
+   "start": 43.593,
+   "end": 44.247,
+   "line": 7
+  },
+  {
+   "w": "It",
+   "start": 44.247,
+   "end": 44.451,
+   "line": 7
+  },
+  {
+   "w": "isn't.",
+   "start": 44.451,
+   "end": 44.901,
+   "line": 7
+  },
+  {
+   "w": "Not",
+   "start": 44.901,
+   "end": 45.105,
+   "line": 7
+  },
+  {
+   "w": "even",
+   "start": 45.105,
+   "end": 45.514,
+   "line": 7
+  },
+  {
+   "w": "close.\"",
+   "start": 45.514,
+   "end": 45.718,
+   "line": 7
+  },
+  {
+   "w": "\"I",
+   "start": 45.898,
+   "end": 46.078,
+   "line": 8
+  },
+  {
+   "w": "know,\"",
+   "start": 46.078,
+   "end": 46.258,
+   "line": 8
+  },
+  {
+   "w": "Robbie",
+   "start": 46.258,
+   "end": 46.437,
+   "line": 8
+  },
+  {
+   "w": "said.",
+   "start": 46.437,
+   "end": 46.833,
+   "line": 8
+  },
+  {
+   "w": "And",
+   "start": 46.833,
+   "end": 47.013,
+   "line": 8
+  },
+  {
+   "w": "he",
+   "start": 47.013,
+   "end": 47.192,
+   "line": 8
+  },
+  {
+   "w": "did.",
+   "start": 47.192,
+   "end": 47.588,
+   "line": 8
+  },
+  {
+   "w": "But",
+   "start": 47.588,
+   "end": 47.768,
+   "line": 8
+  },
+  {
+   "w": "knowing",
+   "start": 47.768,
+   "end": 48.127,
+   "line": 8
+  },
+  {
+   "w": "and",
+   "start": 48.127,
+   "end": 48.307,
+   "line": 8
+  },
+  {
+   "w": "feeling",
+   "start": 48.307,
+   "end": 48.666,
+   "line": 8
+  },
+  {
+   "w": "were",
+   "start": 48.666,
+   "end": 48.846,
+   "line": 8
+  },
+  {
+   "w": "two",
+   "start": 48.846,
+   "end": 49.026,
+   "line": 8
+  },
+  {
+   "w": "different",
+   "start": 49.026,
+   "end": 49.565,
+   "line": 8
+  },
+  {
+   "w": "countries,",
+   "start": 49.565,
+   "end": 50.14,
+   "line": 8
+  },
+  {
+   "w": "and",
+   "start": 50.14,
+   "end": 50.32,
+   "line": 8
+  },
+  {
+   "w": "sometimes",
+   "start": 50.32,
+   "end": 51.039,
+   "line": 8
+  },
+  {
+   "w": "it",
+   "start": 51.039,
+   "end": 51.219,
+   "line": 8
+  },
+  {
+   "w": "was",
+   "start": 51.219,
+   "end": 51.399,
+   "line": 8
+  },
+  {
+   "w": "a",
+   "start": 51.399,
+   "end": 51.579,
+   "line": 8
+  },
+  {
+   "w": "long",
+   "start": 51.579,
+   "end": 51.758,
+   "line": 8
+  },
+  {
+   "w": "walk",
+   "start": 51.758,
+   "end": 51.938,
+   "line": 8
+  },
+  {
+   "w": "between",
+   "start": 51.938,
+   "end": 52.298,
+   "line": 8
+  },
+  {
+   "w": "them.",
+   "start": 52.298,
+   "end": 52.693,
+   "line": 8
+  },
+  {
+   "w": "His",
+   "start": 52.873,
+   "end": 53.052,
+   "line": 9
+  },
+  {
+   "w": "father",
+   "start": 53.052,
+   "end": 53.409,
+   "line": 9
+  },
+  {
+   "w": "squeezed",
+   "start": 53.409,
+   "end": 53.766,
+   "line": 9
+  },
+  {
+   "w": "his",
+   "start": 53.766,
+   "end": 53.945,
+   "line": 9
+  },
+  {
+   "w": "shoulder",
+   "start": 53.945,
+   "end": 54.302,
+   "line": 9
+  },
+  {
+   "w": "once,",
+   "start": 54.302,
+   "end": 54.696,
+   "line": 9
+  },
+  {
+   "w": "firmly,",
+   "start": 54.696,
+   "end": 55.267,
+   "line": 9
+  },
+  {
+   "w": "and",
+   "start": 55.267,
+   "end": 55.446,
+   "line": 9
+  },
+  {
+   "w": "that",
+   "start": 55.446,
+   "end": 55.625,
+   "line": 9
+  },
+  {
+   "w": "was",
+   "start": 55.625,
+   "end": 55.803,
+   "line": 9
+  },
+  {
+   "w": "enough.",
+   "start": 55.803,
+   "end": 56.375,
+   "line": 9
+  }
+ ],
+ "title": "Robbie and the Glowing Tree \u2014 Part 2: The Weight of Watching"
+}

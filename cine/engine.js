@@ -144,10 +144,11 @@
     if (key === lastKey) return; lastKey = key;
     const ctx = capCtx; ctx.clearRect(0, 0, W, H); ctx.textAlign = 'center'; ctx.textBaseline = 'alphabetic';
     if (hA > 0.01 && hook) {
+      ctx.save(); ctx.globalAlpha = hA * 0.62; ctx.shadowColor = 'rgba(14,8,28,1)'; ctx.shadowBlur = 70; ctx.fillStyle = 'rgba(14,8,28,.9)'; ctx.fillRect(110, 400, 860, 270); ctx.restore();
       ctx.save(); ctx.globalAlpha = hA; ctx.shadowColor = 'rgba(10,8,30,.85)'; ctx.shadowBlur = 26;
       ctx.letterSpacing = '12px'; ctx.font = '600 38px Gar'; ctx.fillStyle = '#f0c25e'; ctx.fillText(hook.kicker, W / 2 + 6, 430);
       ctx.letterSpacing = '3px'; ctx.font = '600 78px Gar'; ctx.fillStyle = '#fff6e2';
-      hook.lines.forEach((l, i) => ctx.fillText(l, W / 2, 560 + i * 100)); ctx.restore();
+      hook.lines.forEach((l, i) => { let sz = 78; ctx.font = `600 ${sz}px Gar`; while (ctx.measureText(l).width > 940 && sz > 40) { sz -= 3; ctx.font = `600 ${sz}px Gar`; } ctx.fillText(l, W / 2, 560 + i * 100); }); ctx.restore();
     }
     if (ci >= 0 && cA > 0.01) {
       const c = chunks[ci]; ctx.save(); ctx.globalAlpha = cA; ctx.font = 'italic 500 66px Gar'; ctx.letterSpacing = '0px';

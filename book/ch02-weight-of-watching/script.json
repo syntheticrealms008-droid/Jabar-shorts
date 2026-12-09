@@ -1,0 +1,58 @@
+{
+ "title": "Robbie and the Glowing Tree — Part 2: The Weight of Watching",
+ "voice": "bf_emma",
+ "speed": 0.95,
+ "hook": {
+  "kicker": "PART TWO",
+  "lines": [
+   "WHAT DOES A FATHER SAY",
+   "TO A BOY WHO WANTS TO RUN?"
+  ]
+ },
+ "end": {
+  "title": "Robbie and the Glowing Tree",
+  "sub": "Next: Part 3 · Sparkle"
+ },
+ "lines": [
+  {
+   "scene": "kitchen",
+   "text": "The kitchen smelled of butter and cinnamon, as if warmth were an ingredient his mother could measure out by the pinch."
+  },
+  {
+   "scene": "kitchen",
+   "text": "Flour dusted her cheek in a pale crescent, so she looked like she was wearing a small moon."
+  },
+  {
+   "scene": "family",
+   "text": "His sister Anna, who was seven and had opinions about everything, announced: \"He was doing the window thing again.\""
+  },
+  {
+   "scene": "family",
+   "text": "\"Everyone has a face, Robbie. Even the eggs have a—\" \"Anna.\" Their father's voice was quiet and level. \"Let your brother sit down.\""
+  },
+  {
+   "scene": "ache",
+   "text": "Robbie ate and listened, but part of him stayed upstairs, at the window."
+  },
+  {
+   "scene": "ache",
+   "text": "The ache followed him. It sat at the table beside him, as real as the salt cellar."
+  },
+  {
+   "scene": "father",
+   "text": "After breakfast, his father crouched beside the chair, so they were eye to eye. He had always refused to talk down."
+  },
+  {
+   "scene": "father",
+   "text": "\"You have other gifts,\" he said. \"The world makes you think that running is the measure. It isn't. Not even close.\""
+  },
+  {
+   "scene": "father",
+   "text": "\"I know,\" Robbie said. And he did. But knowing and feeling were two different countries, and sometimes it was a long walk between them."
+  },
+  {
+   "scene": "father",
+   "text": "His father squeezed his shoulder once, firmly, and that was enough."
+  }
+ ]
+}
