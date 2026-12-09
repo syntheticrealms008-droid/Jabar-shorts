@@ -1,0 +1,818 @@
+{
+ "duration": 49.101,
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "In 1859, America and Britain almost went to war... over a pig.",
+   "start": 0.25,
+   "end": 6.068
+  },
+  {
+   "i": 1,
+   "scene": "island",
+   "text": "Both countries claimed the same tiny island.",
+   "start": 6.248,
+   "end": 8.65
+  },
+  {
+   "i": 2,
+   "scene": "potato",
+   "text": "Then an American farmer caught a British farm's pig eating his potatoes.",
+   "start": 8.83,
+   "end": 13.114
+  },
+  {
+   "i": 3,
+   "scene": "bang",
+   "text": "So he shot it.",
+   "start": 13.294,
+   "end": 14.136
+  },
+  {
+   "i": 4,
+   "scene": "offer",
+   "text": "He offered ten dollars. The owner wanted a hundred.",
+   "start": 14.316,
+   "end": 17.237
+  },
+  {
+   "i": 5,
+   "scene": "wanted",
+   "text": "Britain threatened to arrest him.",
+   "start": 17.417,
+   "end": 18.927
+  },
+  {
+   "i": 6,
+   "scene": "army",
+   "text": "So America sent soldiers. Britain sent warships.",
+   "start": 19.107,
+   "end": 22.207
+  },
+  {
+   "i": 7,
+   "scene": "standoff",
+   "text": "Soon, four hundred soldiers and fourteen cannons faced five British warships.",
+   "start": 22.387,
+   "end": 27.105
+  },
+  {
+   "i": 8,
+   "scene": "admiral",
+   "text": "But the British admiral refused to fire. He wouldn't start a war over a squabble about a pig.",
+   "start": 27.285,
+   "end": 32.523
+  },
+  {
+   "i": 9,
+   "scene": "camp",
+   "text": "So both armies just camped on the island... for twelve years. They even threw parties together.",
+   "start": 32.703,
+   "end": 38.304
+  },
+  {
+   "i": 10,
+   "scene": "kaiser",
+   "text": "In 1872, Germany's emperor finally settled it. America got the island.",
+   "start": 38.484,
+   "end": 44.893
+  },
+  {
+   "i": 11,
+   "scene": "end",
+   "text": "The only casualty of the entire war? The pig.",
+   "start": 45.073,
+   "end": 48.021
+  }
+ ],
+ "words": [
+  {
+   "w": "In",
+   "start": 0.25,
+   "end": 0.487,
+   "line": 0
+  },
+  {
+   "w": "1859,",
+   "start": 0.487,
+   "end": 1.716,
+   "line": 0
+  },
+  {
+   "w": "America",
+   "start": 1.716,
+   "end": 2.662,
+   "line": 0
+  },
+  {
+   "w": "and",
+   "start": 2.662,
+   "end": 2.899,
+   "line": 0
+  },
+  {
+   "w": "Britain",
+   "start": 2.899,
+   "end": 3.372,
+   "line": 0
+  },
+  {
+   "w": "almost",
+   "start": 3.372,
+   "end": 3.845,
+   "line": 0
+  },
+  {
+   "w": "went",
+   "start": 3.845,
+   "end": 4.081,
+   "line": 0
+  },
+  {
+   "w": "to",
+   "start": 4.081,
+   "end": 4.318,
+   "line": 0
+  },
+  {
+   "w": "war...",
+   "start": 4.318,
+   "end": 4.838,
+   "line": 0
+  },
+  {
+   "w": "over",
+   "start": 4.838,
+   "end": 5.311,
+   "line": 0
+  },
+  {
+   "w": "a",
+   "start": 5.311,
+   "end": 5.548,
+   "line": 0
+  },
+  {
+   "w": "pig.",
+   "start": 5.548,
+   "end": 6.068,
+   "line": 0
+  },
+  {
+   "w": "Both",
+   "start": 6.248,
+   "end": 6.445,
+   "line": 1
+  },
+  {
+   "w": "countries",
+   "start": 6.445,
+   "end": 6.839,
+   "line": 1
+  },
+  {
+   "w": "claimed",
+   "start": 6.839,
+   "end": 7.232,
+   "line": 1
+  },
+  {
+   "w": "the",
+   "start": 7.232,
+   "end": 7.429,
+   "line": 1
+  },
+  {
+   "w": "same",
+   "start": 7.429,
+   "end": 7.626,
+   "line": 1
+  },
+  {
+   "w": "tiny",
+   "start": 7.626,
+   "end": 8.02,
+   "line": 1
+  },
+  {
+   "w": "island.",
+   "start": 8.02,
+   "end": 8.65,
+   "line": 1
+  },
+  {
+   "w": "Then",
+   "start": 8.83,
+   "end": 9.032,
+   "line": 2
+  },
+  {
+   "w": "an",
+   "start": 9.032,
+   "end": 9.234,
+   "line": 2
+  },
+  {
+   "w": "American",
+   "start": 9.234,
+   "end": 10.042,
+   "line": 2
+  },
+  {
+   "w": "farmer",
+   "start": 10.042,
+   "end": 10.446,
+   "line": 2
+  },
+  {
+   "w": "caught",
+   "start": 10.446,
+   "end": 10.648,
+   "line": 2
+  },
+  {
+   "w": "a",
+   "start": 10.648,
+   "end": 10.851,
+   "line": 2
+  },
+  {
+   "w": "British",
+   "start": 10.851,
+   "end": 11.255,
+   "line": 2
+  },
+  {
+   "w": "farm's",
+   "start": 11.255,
+   "end": 11.457,
+   "line": 2
+  },
+  {
+   "w": "pig",
+   "start": 11.457,
+   "end": 11.659,
+   "line": 2
+  },
+  {
+   "w": "eating",
+   "start": 11.659,
+   "end": 12.063,
+   "line": 2
+  },
+  {
+   "w": "his",
+   "start": 12.063,
+   "end": 12.265,
+   "line": 2
+  },
+  {
+   "w": "potatoes.",
+   "start": 12.265,
+   "end": 13.114,
+   "line": 2
+  },
+  {
+   "w": "So",
+   "start": 13.294,
+   "end": 13.456,
+   "line": 3
+  },
+  {
+   "w": "he",
+   "start": 13.456,
+   "end": 13.618,
+   "line": 3
+  },
+  {
+   "w": "shot",
+   "start": 13.618,
+   "end": 13.78,
+   "line": 3
+  },
+  {
+   "w": "it.",
+   "start": 13.78,
+   "end": 14.136,
+   "line": 3
+  },
+  {
+   "w": "He",
+   "start": 14.316,
+   "end": 14.484,
+   "line": 4
+  },
+  {
+   "w": "offered",
+   "start": 14.484,
+   "end": 14.988,
+   "line": 4
+  },
+  {
+   "w": "ten",
+   "start": 14.988,
+   "end": 15.155,
+   "line": 4
+  },
+  {
+   "w": "dollars.",
+   "start": 15.155,
+   "end": 15.693,
+   "line": 4
+  },
+  {
+   "w": "The",
+   "start": 15.693,
+   "end": 15.861,
+   "line": 4
+  },
+  {
+   "w": "owner",
+   "start": 15.861,
+   "end": 16.196,
+   "line": 4
+  },
+  {
+   "w": "wanted",
+   "start": 16.196,
+   "end": 16.532,
+   "line": 4
+  },
+  {
+   "w": "a",
+   "start": 16.532,
+   "end": 16.7,
+   "line": 4
+  },
+  {
+   "w": "hundred.",
+   "start": 16.7,
+   "end": 17.237,
+   "line": 4
+  },
+  {
+   "w": "Britain",
+   "start": 17.417,
+   "end": 17.713,
+   "line": 5
+  },
+  {
+   "w": "threatened",
+   "start": 17.713,
+   "end": 18.157,
+   "line": 5
+  },
+  {
+   "w": "to",
+   "start": 18.157,
+   "end": 18.305,
+   "line": 5
+  },
+  {
+   "w": "arrest",
+   "start": 18.305,
+   "end": 18.601,
+   "line": 5
+  },
+  {
+   "w": "him.",
+   "start": 18.601,
+   "end": 18.927,
+   "line": 5
+  },
+  {
+   "w": "So",
+   "start": 19.107,
+   "end": 19.308,
+   "line": 6
+  },
+  {
+   "w": "America",
+   "start": 19.308,
+   "end": 20.114,
+   "line": 6
+  },
+  {
+   "w": "sent",
+   "start": 20.114,
+   "end": 20.315,
+   "line": 6
+  },
+  {
+   "w": "soldiers.",
+   "start": 20.315,
+   "end": 20.959,
+   "line": 6
+  },
+  {
+   "w": "Britain",
+   "start": 20.959,
+   "end": 21.362,
+   "line": 6
+  },
+  {
+   "w": "sent",
+   "start": 21.362,
+   "end": 21.563,
+   "line": 6
+  },
+  {
+   "w": "warships.",
+   "start": 21.563,
+   "end": 22.207,
+   "line": 6
+  },
+  {
+   "w": "Soon,",
+   "start": 22.387,
+   "end": 22.896,
+   "line": 7
+  },
+  {
+   "w": "four",
+   "start": 22.896,
+   "end": 23.127,
+   "line": 7
+  },
+  {
+   "w": "hundred",
+   "start": 23.127,
+   "end": 23.59,
+   "line": 7
+  },
+  {
+   "w": "soldiers",
+   "start": 23.59,
+   "end": 24.052,
+   "line": 7
+  },
+  {
+   "w": "and",
+   "start": 24.052,
+   "end": 24.283,
+   "line": 7
+  },
+  {
+   "w": "fourteen",
+   "start": 24.283,
+   "end": 24.746,
+   "line": 7
+  },
+  {
+   "w": "cannons",
+   "start": 24.746,
+   "end": 25.208,
+   "line": 7
+  },
+  {
+   "w": "faced",
+   "start": 25.208,
+   "end": 25.671,
+   "line": 7
+  },
+  {
+   "w": "five",
+   "start": 25.671,
+   "end": 25.902,
+   "line": 7
+  },
+  {
+   "w": "British",
+   "start": 25.902,
+   "end": 26.365,
+   "line": 7
+  },
+  {
+   "w": "warships.",
+   "start": 26.365,
+   "end": 27.105,
+   "line": 7
+  },
+  {
+   "w": "But",
+   "start": 27.285,
+   "end": 27.476,
+   "line": 8
+  },
+  {
+   "w": "the",
+   "start": 27.476,
+   "end": 27.667,
+   "line": 8
+  },
+  {
+   "w": "British",
+   "start": 27.667,
+   "end": 28.049,
+   "line": 8
+  },
+  {
+   "w": "admiral",
+   "start": 28.049,
+   "end": 28.623,
+   "line": 8
+  },
+  {
+   "w": "refused",
+   "start": 28.623,
+   "end": 29.196,
+   "line": 8
+  },
+  {
+   "w": "to",
+   "start": 29.196,
+   "end": 29.388,
+   "line": 8
+  },
+  {
+   "w": "fire.",
+   "start": 29.388,
+   "end": 29.808,
+   "line": 8
+  },
+  {
+   "w": "He",
+   "start": 29.808,
+   "end": 29.999,
+   "line": 8
+  },
+  {
+   "w": "wouldn't",
+   "start": 29.999,
+   "end": 30.19,
+   "line": 8
+  },
+  {
+   "w": "start",
+   "start": 30.19,
+   "end": 30.382,
+   "line": 8
+  },
+  {
+   "w": "a",
+   "start": 30.382,
+   "end": 30.573,
+   "line": 8
+  },
+  {
+   "w": "war",
+   "start": 30.573,
+   "end": 30.764,
+   "line": 8
+  },
+  {
+   "w": "over",
+   "start": 30.764,
+   "end": 31.146,
+   "line": 8
+  },
+  {
+   "w": "a",
+   "start": 31.146,
+   "end": 31.337,
+   "line": 8
+  },
+  {
+   "w": "squabble",
+   "start": 31.337,
+   "end": 31.529,
+   "line": 8
+  },
+  {
+   "w": "about",
+   "start": 31.529,
+   "end": 31.911,
+   "line": 8
+  },
+  {
+   "w": "a",
+   "start": 31.911,
+   "end": 32.102,
+   "line": 8
+  },
+  {
+   "w": "pig.",
+   "start": 32.102,
+   "end": 32.523,
+   "line": 8
+  },
+  {
+   "w": "So",
+   "start": 32.703,
+   "end": 32.913,
+   "line": 9
+  },
+  {
+   "w": "both",
+   "start": 32.913,
+   "end": 33.124,
+   "line": 9
+  },
+  {
+   "w": "armies",
+   "start": 33.124,
+   "end": 33.545,
+   "line": 9
+  },
+  {
+   "w": "just",
+   "start": 33.545,
+   "end": 33.756,
+   "line": 9
+  },
+  {
+   "w": "camped",
+   "start": 33.756,
+   "end": 34.177,
+   "line": 9
+  },
+  {
+   "w": "on",
+   "start": 34.177,
+   "end": 34.387,
+   "line": 9
+  },
+  {
+   "w": "the",
+   "start": 34.387,
+   "end": 34.598,
+   "line": 9
+  },
+  {
+   "w": "island...",
+   "start": 34.598,
+   "end": 35.272,
+   "line": 9
+  },
+  {
+   "w": "for",
+   "start": 35.272,
+   "end": 35.483,
+   "line": 9
+  },
+  {
+   "w": "twelve",
+   "start": 35.483,
+   "end": 35.693,
+   "line": 9
+  },
+  {
+   "w": "years.",
+   "start": 35.693,
+   "end": 36.156,
+   "line": 9
+  },
+  {
+   "w": "They",
+   "start": 36.156,
+   "end": 36.367,
+   "line": 9
+  },
+  {
+   "w": "even",
+   "start": 36.367,
+   "end": 36.788,
+   "line": 9
+  },
+  {
+   "w": "threw",
+   "start": 36.788,
+   "end": 36.999,
+   "line": 9
+  },
+  {
+   "w": "parties",
+   "start": 36.999,
+   "end": 37.42,
+   "line": 9
+  },
+  {
+   "w": "together.",
+   "start": 37.42,
+   "end": 38.304,
+   "line": 9
+  },
+  {
+   "w": "In",
+   "start": 38.484,
+   "end": 38.709,
+   "line": 10
+  },
+  {
+   "w": "1872,",
+   "start": 38.709,
+   "end": 39.874,
+   "line": 10
+  },
+  {
+   "w": "Germany's",
+   "start": 39.874,
+   "end": 40.546,
+   "line": 10
+  },
+  {
+   "w": "emperor",
+   "start": 40.546,
+   "end": 41.218,
+   "line": 10
+  },
+  {
+   "w": "finally",
+   "start": 41.218,
+   "end": 41.891,
+   "line": 10
+  },
+  {
+   "w": "settled",
+   "start": 41.891,
+   "end": 42.339,
+   "line": 10
+  },
+  {
+   "w": "it.",
+   "start": 42.339,
+   "end": 42.832,
+   "line": 10
+  },
+  {
+   "w": "America",
+   "start": 42.832,
+   "end": 43.728,
+   "line": 10
+  },
+  {
+   "w": "got",
+   "start": 43.728,
+   "end": 43.952,
+   "line": 10
+  },
+  {
+   "w": "the",
+   "start": 43.952,
+   "end": 44.176,
+   "line": 10
+  },
+  {
+   "w": "island.",
+   "start": 44.176,
+   "end": 44.893,
+   "line": 10
+  },
+  {
+   "w": "The",
+   "start": 45.073,
+   "end": 45.265,
+   "line": 11
+  },
+  {
+   "w": "only",
+   "start": 45.265,
+   "end": 45.647,
+   "line": 11
+  },
+  {
+   "w": "casualty",
+   "start": 45.647,
+   "end": 46.222,
+   "line": 11
+  },
+  {
+   "w": "of",
+   "start": 46.222,
+   "end": 46.413,
+   "line": 11
+  },
+  {
+   "w": "the",
+   "start": 46.413,
+   "end": 46.604,
+   "line": 11
+  },
+  {
+   "w": "entire",
+   "start": 46.604,
+   "end": 46.987,
+   "line": 11
+  },
+  {
+   "w": "war?",
+   "start": 46.987,
+   "end": 47.408,
+   "line": 11
+  },
+  {
+   "w": "The",
+   "start": 47.408,
+   "end": 47.6,
+   "line": 11
+  },
+  {
+   "w": "pig.",
+   "start": 47.6,
+   "end": 48.021,
+   "line": 11
+  }
+ ],
+ "title": "The War Over One Pig \ud83d\udc37"
+}

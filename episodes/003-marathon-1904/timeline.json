@@ -1,0 +1,695 @@
+{
+ "duration": 37.462,
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "The 1904 Olympic marathon was a complete disaster.",
+   "start": 0.25,
+   "end": 4.306
+  },
+  {
+   "i": 1,
+   "scene": "dust",
+   "text": "It was blazing hot, on dirt roads, with cars kicking up dust in the runners' faces.",
+   "start": 4.486,
+   "end": 9.62
+  },
+  {
+   "i": 2,
+   "scene": "lorz",
+   "text": "Fred Lorz quit after nine miles... and hopped in a car.",
+   "start": 9.8,
+   "end": 13.2
+  },
+  {
+   "i": 3,
+   "scene": "finish",
+   "text": "When the car broke down, he hopped out and jogged to the finish. In first place.",
+   "start": 13.38,
+   "end": 17.764
+  },
+  {
+   "i": 4,
+   "scene": "busted",
+   "text": "He almost got the gold medal... until officials found out.",
+   "start": 17.944,
+   "end": 21.194
+  },
+  {
+   "i": 5,
+   "scene": "hicks",
+   "text": "The real winner, Thomas Hicks, was given strychnine, a rat poison, plus brandy... by his own team.",
+   "start": 21.374,
+   "end": 27.08
+  },
+  {
+   "i": 6,
+   "scene": "woozy",
+   "text": "He crossed the line hallucinating, barely able to stand.",
+   "start": 27.26,
+   "end": 30.584
+  },
+  {
+   "i": 7,
+   "scene": "clock",
+   "text": "It's still the slowest winning time in Olympic marathon history.",
+   "start": 30.764,
+   "end": 34.39
+  },
+  {
+   "i": 8,
+   "scene": "end",
+   "text": "And that... was the gold medal run.",
+   "start": 34.57,
+   "end": 36.382
+  }
+ ],
+ "words": [
+  {
+   "w": "The",
+   "start": 0.25,
+   "end": 0.461,
+   "line": 0
+  },
+  {
+   "w": "1904",
+   "start": 0.461,
+   "end": 1.306,
+   "line": 0
+  },
+  {
+   "w": "Olympic",
+   "start": 1.306,
+   "end": 1.94,
+   "line": 0
+  },
+  {
+   "w": "marathon",
+   "start": 1.94,
+   "end": 2.574,
+   "line": 0
+  },
+  {
+   "w": "was",
+   "start": 2.574,
+   "end": 2.785,
+   "line": 0
+  },
+  {
+   "w": "a",
+   "start": 2.785,
+   "end": 2.996,
+   "line": 0
+  },
+  {
+   "w": "complete",
+   "start": 2.996,
+   "end": 3.419,
+   "line": 0
+  },
+  {
+   "w": "disaster.",
+   "start": 3.419,
+   "end": 4.306,
+   "line": 0
+  },
+  {
+   "w": "It",
+   "start": 4.486,
+   "end": 4.703,
+   "line": 1
+  },
+  {
+   "w": "was",
+   "start": 4.703,
+   "end": 4.921,
+   "line": 1
+  },
+  {
+   "w": "blazing",
+   "start": 4.921,
+   "end": 5.356,
+   "line": 1
+  },
+  {
+   "w": "hot,",
+   "start": 5.356,
+   "end": 5.835,
+   "line": 1
+  },
+  {
+   "w": "on",
+   "start": 5.835,
+   "end": 6.052,
+   "line": 1
+  },
+  {
+   "w": "dirt",
+   "start": 6.052,
+   "end": 6.27,
+   "line": 1
+  },
+  {
+   "w": "roads,",
+   "start": 6.27,
+   "end": 6.748,
+   "line": 1
+  },
+  {
+   "w": "with",
+   "start": 6.748,
+   "end": 6.966,
+   "line": 1
+  },
+  {
+   "w": "cars",
+   "start": 6.966,
+   "end": 7.183,
+   "line": 1
+  },
+  {
+   "w": "kicking",
+   "start": 7.183,
+   "end": 7.619,
+   "line": 1
+  },
+  {
+   "w": "up",
+   "start": 7.619,
+   "end": 7.836,
+   "line": 1
+  },
+  {
+   "w": "dust",
+   "start": 7.836,
+   "end": 8.054,
+   "line": 1
+  },
+  {
+   "w": "in",
+   "start": 8.054,
+   "end": 8.271,
+   "line": 1
+  },
+  {
+   "w": "the",
+   "start": 8.271,
+   "end": 8.489,
+   "line": 1
+  },
+  {
+   "w": "runners'",
+   "start": 8.489,
+   "end": 8.924,
+   "line": 1
+  },
+  {
+   "w": "faces.",
+   "start": 8.924,
+   "end": 9.62,
+   "line": 1
+  },
+  {
+   "w": "Fred",
+   "start": 9.8,
+   "end": 10.007,
+   "line": 2
+  },
+  {
+   "w": "Lorz",
+   "start": 10.007,
+   "end": 10.215,
+   "line": 2
+  },
+  {
+   "w": "quit",
+   "start": 10.215,
+   "end": 10.422,
+   "line": 2
+  },
+  {
+   "w": "after",
+   "start": 10.422,
+   "end": 10.837,
+   "line": 2
+  },
+  {
+   "w": "nine",
+   "start": 10.837,
+   "end": 11.044,
+   "line": 2
+  },
+  {
+   "w": "miles...",
+   "start": 11.044,
+   "end": 11.707,
+   "line": 2
+  },
+  {
+   "w": "and",
+   "start": 11.707,
+   "end": 11.915,
+   "line": 2
+  },
+  {
+   "w": "hopped",
+   "start": 11.915,
+   "end": 12.329,
+   "line": 2
+  },
+  {
+   "w": "in",
+   "start": 12.329,
+   "end": 12.537,
+   "line": 2
+  },
+  {
+   "w": "a",
+   "start": 12.537,
+   "end": 12.744,
+   "line": 2
+  },
+  {
+   "w": "car.",
+   "start": 12.744,
+   "end": 13.2,
+   "line": 2
+  },
+  {
+   "w": "When",
+   "start": 13.38,
+   "end": 13.574,
+   "line": 3
+  },
+  {
+   "w": "the",
+   "start": 13.574,
+   "end": 13.768,
+   "line": 3
+  },
+  {
+   "w": "car",
+   "start": 13.768,
+   "end": 13.962,
+   "line": 3
+  },
+  {
+   "w": "broke",
+   "start": 13.962,
+   "end": 14.156,
+   "line": 3
+  },
+  {
+   "w": "down,",
+   "start": 14.156,
+   "end": 14.583,
+   "line": 3
+  },
+  {
+   "w": "he",
+   "start": 14.583,
+   "end": 14.777,
+   "line": 3
+  },
+  {
+   "w": "hopped",
+   "start": 14.777,
+   "end": 15.165,
+   "line": 3
+  },
+  {
+   "w": "out",
+   "start": 15.165,
+   "end": 15.359,
+   "line": 3
+  },
+  {
+   "w": "and",
+   "start": 15.359,
+   "end": 15.553,
+   "line": 3
+  },
+  {
+   "w": "jogged",
+   "start": 15.553,
+   "end": 15.941,
+   "line": 3
+  },
+  {
+   "w": "to",
+   "start": 15.941,
+   "end": 16.135,
+   "line": 3
+  },
+  {
+   "w": "the",
+   "start": 16.135,
+   "end": 16.329,
+   "line": 3
+  },
+  {
+   "w": "finish.",
+   "start": 16.329,
+   "end": 16.95,
+   "line": 3
+  },
+  {
+   "w": "In",
+   "start": 16.95,
+   "end": 17.144,
+   "line": 3
+  },
+  {
+   "w": "first",
+   "start": 17.144,
+   "end": 17.338,
+   "line": 3
+  },
+  {
+   "w": "place.",
+   "start": 17.338,
+   "end": 17.764,
+   "line": 3
+  },
+  {
+   "w": "He",
+   "start": 17.944,
+   "end": 18.131,
+   "line": 4
+  },
+  {
+   "w": "almost",
+   "start": 18.131,
+   "end": 18.505,
+   "line": 4
+  },
+  {
+   "w": "got",
+   "start": 18.505,
+   "end": 18.692,
+   "line": 4
+  },
+  {
+   "w": "the",
+   "start": 18.692,
+   "end": 18.878,
+   "line": 4
+  },
+  {
+   "w": "gold",
+   "start": 18.878,
+   "end": 19.065,
+   "line": 4
+  },
+  {
+   "w": "medal...",
+   "start": 19.065,
+   "end": 19.663,
+   "line": 4
+  },
+  {
+   "w": "until",
+   "start": 19.663,
+   "end": 20.036,
+   "line": 4
+  },
+  {
+   "w": "officials",
+   "start": 20.036,
+   "end": 20.597,
+   "line": 4
+  },
+  {
+   "w": "found",
+   "start": 20.597,
+   "end": 20.783,
+   "line": 4
+  },
+  {
+   "w": "out.",
+   "start": 20.783,
+   "end": 21.194,
+   "line": 4
+  },
+  {
+   "w": "The",
+   "start": 21.374,
+   "end": 21.563,
+   "line": 5
+  },
+  {
+   "w": "real",
+   "start": 21.563,
+   "end": 21.752,
+   "line": 5
+  },
+  {
+   "w": "winner,",
+   "start": 21.752,
+   "end": 22.357,
+   "line": 5
+  },
+  {
+   "w": "Thomas",
+   "start": 22.357,
+   "end": 22.735,
+   "line": 5
+  },
+  {
+   "w": "Hicks,",
+   "start": 22.735,
+   "end": 23.15,
+   "line": 5
+  },
+  {
+   "w": "was",
+   "start": 23.15,
+   "end": 23.339,
+   "line": 5
+  },
+  {
+   "w": "given",
+   "start": 23.339,
+   "end": 23.717,
+   "line": 5
+  },
+  {
+   "w": "strychnine,",
+   "start": 23.717,
+   "end": 24.322,
+   "line": 5
+  },
+  {
+   "w": "a",
+   "start": 24.322,
+   "end": 24.511,
+   "line": 5
+  },
+  {
+   "w": "rat",
+   "start": 24.511,
+   "end": 24.7,
+   "line": 5
+  },
+  {
+   "w": "poison,",
+   "start": 24.7,
+   "end": 25.304,
+   "line": 5
+  },
+  {
+   "w": "plus",
+   "start": 25.304,
+   "end": 25.493,
+   "line": 5
+  },
+  {
+   "w": "brandy...",
+   "start": 25.493,
+   "end": 26.098,
+   "line": 5
+  },
+  {
+   "w": "by",
+   "start": 26.098,
+   "end": 26.287,
+   "line": 5
+  },
+  {
+   "w": "his",
+   "start": 26.287,
+   "end": 26.475,
+   "line": 5
+  },
+  {
+   "w": "own",
+   "start": 26.475,
+   "end": 26.664,
+   "line": 5
+  },
+  {
+   "w": "team.",
+   "start": 26.664,
+   "end": 27.08,
+   "line": 5
+  },
+  {
+   "w": "He",
+   "start": 27.26,
+   "end": 27.441,
+   "line": 6
+  },
+  {
+   "w": "crossed",
+   "start": 27.441,
+   "end": 27.802,
+   "line": 6
+  },
+  {
+   "w": "the",
+   "start": 27.802,
+   "end": 27.983,
+   "line": 6
+  },
+  {
+   "w": "line",
+   "start": 27.983,
+   "end": 28.163,
+   "line": 6
+  },
+  {
+   "w": "hallucinating,",
+   "start": 28.163,
+   "end": 29.284,
+   "line": 6
+  },
+  {
+   "w": "barely",
+   "start": 29.284,
+   "end": 29.826,
+   "line": 6
+  },
+  {
+   "w": "able",
+   "start": 29.826,
+   "end": 30.006,
+   "line": 6
+  },
+  {
+   "w": "to",
+   "start": 30.006,
+   "end": 30.187,
+   "line": 6
+  },
+  {
+   "w": "stand.",
+   "start": 30.187,
+   "end": 30.584,
+   "line": 6
+  },
+  {
+   "w": "It's",
+   "start": 30.764,
+   "end": 30.953,
+   "line": 7
+  },
+  {
+   "w": "still",
+   "start": 30.953,
+   "end": 31.142,
+   "line": 7
+  },
+  {
+   "w": "the",
+   "start": 31.142,
+   "end": 31.331,
+   "line": 7
+  },
+  {
+   "w": "slowest",
+   "start": 31.331,
+   "end": 31.709,
+   "line": 7
+  },
+  {
+   "w": "winning",
+   "start": 31.709,
+   "end": 32.086,
+   "line": 7
+  },
+  {
+   "w": "time",
+   "start": 32.086,
+   "end": 32.275,
+   "line": 7
+  },
+  {
+   "w": "in",
+   "start": 32.275,
+   "end": 32.464,
+   "line": 7
+  },
+  {
+   "w": "Olympic",
+   "start": 32.464,
+   "end": 33.031,
+   "line": 7
+  },
+  {
+   "w": "marathon",
+   "start": 33.031,
+   "end": 33.597,
+   "line": 7
+  },
+  {
+   "w": "history.",
+   "start": 33.597,
+   "end": 34.39,
+   "line": 7
+  },
+  {
+   "w": "And",
+   "start": 34.57,
+   "end": 34.745,
+   "line": 8
+  },
+  {
+   "w": "that...",
+   "start": 34.745,
+   "end": 35.128,
+   "line": 8
+  },
+  {
+   "w": "was",
+   "start": 35.128,
+   "end": 35.302,
+   "line": 8
+  },
+  {
+   "w": "the",
+   "start": 35.302,
+   "end": 35.476,
+   "line": 8
+  },
+  {
+   "w": "gold",
+   "start": 35.476,
+   "end": 35.65,
+   "line": 8
+  },
+  {
+   "w": "medal",
+   "start": 35.65,
+   "end": 35.999,
+   "line": 8
+  },
+  {
+   "w": "run.",
+   "start": 35.999,
+   "end": 36.382,
+   "line": 8
+  }
+ ],
+ "title": "The 1904 Olympic Marathon Was a Total Disaster \ud83c\udfc3"
+}

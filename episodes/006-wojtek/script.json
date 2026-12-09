@@ -1,0 +1,17 @@
+{
+  "title": "Wojtek: The Bear Who Was an Actual WWII Soldier 🐻",
+  "voice": "am_michael",
+  "speed": 1.12,
+  "kits": ["art_paper.js"],
+  "hook": ["THIS BEAR WAS AN", "ACTUAL SOLDIER"],
+  "lines": [
+    {"scene": "hook",     "text": "In World War Two, the Polish army had a soldier... who was a bear."},
+    {"scene": "cub",      "text": "Soldiers adopted a bear cub named Wojtek in 1942.", "say": "Soldiers adopted a bear cub named Voytek in 1942."},
+    {"scene": "beer",     "text": "He drank beer, wrestled the troops, and rode in their trucks."},
+    {"scene": "enlist",   "text": "Animals weren't allowed on their transport ship, so they made him an official soldier. With a rank and serial number."},
+    {"scene": "cassino",  "text": "At the Battle of Monte Cassino, his comrades said he carried crates of artillery shells."},
+    {"scene": "badge",    "text": "His unit even made its badge a bear carrying a shell."},
+    {"scene": "corporal", "text": "And Private Wojtek was promoted... to Corporal.", "say": "And Private Voytek was promoted... to Corporal."},
+    {"scene": "end",      "text": "After the war, he retired... to Edinburgh Zoo."}
+  ]
+}

@@ -1,0 +1,96 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:'Lucky';src:url('../node_modules/@fontsource/luckiest-guy/files/luckiest-guy-latin-400-normal.woff2') format('woff2');}
+@font-face{font-family:'Fred';font-weight:700;src:url('../node_modules/@fontsource/fredoka/files/fredoka-latin-700-normal.woff2') format('woff2');}
+html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#000}
+svg{display:block}
+</style></head><body>
+<svg id="svg" width="1080" height="1920" viewBox="0 0 1080 1920">
+  <defs></defs>
+  <g id="cam"><g id="scene"></g></g>
+  <rect id="flash" x="0" y="0" width="1080" height="1920" fill="#fff" opacity="0"/>
+  <g id="caps"></g>
+</svg>
+<script src="art.js"></script>
+<script>
+const svg = document.getElementById('svg');
+const sceneG = document.getElementById('scene'), cam = document.getElementById('cam');
+const capsG = document.getElementById('caps'), flash = document.getElementById('flash');
+let TL, SEGS, CHUNKS;
+window.SCENES = {};
+function setup(tl) {
+  TL = tl;
+  SEGS = [];
+  for (const ln of tl.lines) {
+    const last = SEGS[SEGS.length - 1];
+    if (last && last.scene === ln.scene) { last.lines.push(ln); continue; }
+    SEGS.push({ scene: ln.scene, start: ln.start, lines: [ln] });
+  }
+  SEGS.forEach((s, i) => { s.vstart = i === 0 ? 0 : s.start; s.vend = i < SEGS.length - 1 ? SEGS[i + 1].start : tl.duration; });
+  // caption chunks: <=3 words, break after punctuation
+  CHUNKS = []; let cur = [];
+  tl.words.forEach((w, i) => {
+    cur.push(w);
+    const next = tl.words[i + 1];
+    if (cur.length >= 3 || /[.,!?…]$/.test(w.w) || !next || next.line !== w.line) { CHUNKS.push(cur); cur = []; }
+  });
+  CHUNKS.forEach((c, i) => { c.s = c[0].start; c.e = i < CHUNKS.length - 1 ? Math.min(CHUNKS[i + 1][0].start, c[c.length - 1].end + 0.6) : c[c.length - 1].end + 0.8; });
+}
+// helpers for scenes: local time of word j in line i (relative to segment visible start)
+function segCtx(seg) {
+  return {
+    dur: seg.vend - seg.vstart,
+    line: k => seg.lines[k].start - seg.vstart,
+    word: (k, j) => { const ln = seg.lines[k]; const ws = TL.words.filter(w => w.line === ln.i); return ws[Math.min(j, ws.length - 1)].start - seg.vstart; },
+  };
+}
+function drawCaption(t) {
+  while (capsG.firstChild) capsG.removeChild(capsG.firstChild);
+  const c = CHUNKS.find(c => t >= c.s && t < c.e);
+  if (!c) return;
+  const g = el('g', {}, capsG);
+  const k = easeOutBack((t - c.s) / 0.18);
+  tf(g, 500, 1440, 0.7 + 0.3 * k);
+  const text = el('text', { x: 0, y: 0, 'font-family': 'Lucky', 'font-size': 112, 'text-anchor': 'middle',
+    stroke: INK, 'stroke-width': 24, 'paint-order': 'stroke', 'stroke-linejoin': 'round' }, g);
+  c.forEach((w, i) => {
+    const active = t >= w.start && (i === c.length - 1 || t < c[i + 1].start);
+    const sp = el('tspan', { fill: active ? '#ffd23f' : '#ffffff' }, text);
+    sp.textContent = w.w.replace(/\.\.\.|…/g, '…').toUpperCase() + (i < c.length - 1 ? ' ' : '');
+  });
+  const len = text.getComputedTextLength();
+  if (len > 860) text.setAttribute('font-size', Math.floor(112 * 860 / len));
+}
+let HOOK = null;
+window.setHook = (lines, dur) => { HOOK = lines && lines.length ? { lines, dur: dur || 2.8 } : null; };
+function drawHook(t) {
+  if (!HOOK || t > HOOK.dur) return;
+  const k = easeOutBack(t / 0.25) * (1 - easeIn((t - HOOK.dur + 0.25) / 0.25));
+  const g = el('g', {}, capsG); tf(g, 540, 250, k, -2);
+  el('rect', { x: -500, y: -95, width: 1000, height: 110 * HOOK.lines.length + 50, rx: 26, fill: INK, opacity: 0.82 }, g);
+  HOOK.lines.forEach((ln, i) => {
+    const tx = el('text', { x: 0, y: 6 + i * 110, 'font-family': 'Lucky', 'font-size': 96, 'text-anchor': 'middle',
+      fill: i === HOOK.lines.length - 1 ? '#ffd23f' : '#ffffff' }, g);
+    tx.textContent = ln;
+    const len = tx.getComputedTextLength(); if (len > 920) tx.setAttribute('font-size', Math.floor(96 * 920 / len));
+  });
+}
+function render(t) {
+  const si = SEGS.findIndex(s => t >= s.vstart && t < s.vend);
+  const seg = SEGS[si < 0 ? SEGS.length - 1 : si];
+  const lt = t - seg.vstart;
+  while (sceneG.firstChild) sceneG.removeChild(sceneG.firstChild);
+  const fn = window.SCENES[seg.scene];
+  if (fn) fn(sceneG, lt, segCtx(seg), svg);
+  // camera: punch-in on cut + slow push
+  const punch = si > 0 ? 1 + 0.07 * (1 - easeOut(lt / 0.28)) : 1;
+  const push = 1 + 0.035 * clamp(lt / Math.max(1, seg.vend - seg.vstart));
+  const s = punch * push;
+  cam.setAttribute('transform', `translate(${540 - 540 * s} ${900 - 900 * s}) scale(${s})`);
+  op(flash, si > 0 ? 0.55 * (1 - clamp(lt / 0.14)) : 0);
+  drawCaption(t);
+  drawHook(t);
+}
+window.setup = setup; window.render = render;
+window.sceneCuts = () => SEGS.slice(1).map(s => s.vstart);
+</script></body></html>

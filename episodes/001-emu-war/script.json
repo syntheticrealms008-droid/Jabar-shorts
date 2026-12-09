@@ -1,0 +1,18 @@
+{
+  "title": "Australia Lost a War… to Birds 🐦",
+  "voice": "am_michael",
+  "speed": 1.12,
+  "lines": [
+    {"scene": "hook",    "text": "In 1932, Australia went to war... against birds."},
+    {"scene": "farm",    "text": "Twenty thousand emus were eating the farmers' wheat."},
+    {"scene": "army",    "text": "So the army sent in soldiers. With machine guns."},
+    {"scene": "army",    "text": "Easy win, right?"},
+    {"scene": "scatter", "text": "Nope. The emus split into tiny groups and ran. At thirty miles an hour."},
+    {"scene": "truck",   "text": "So they mounted a machine gun on a truck."},
+    {"scene": "truck",   "text": "The truck couldn't keep up. And the ride was so bumpy, nobody could aim."},
+    {"scene": "bullets", "text": "By the end, it took about ten bullets... per emu."},
+    {"scene": "quote",   "text": "Their own commander said these birds could face machine guns like tanks."},
+    {"scene": "retreat", "text": "So the army packed up and went home."},
+    {"scene": "victory", "text": "And that's how Australia lost a war... to birds."}
+  ]
+}

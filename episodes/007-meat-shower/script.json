@@ -1,0 +1,16 @@
+{
+  "title": "The Kentucky Meat Shower: When It Rained Meat (1876) 🥩",
+  "voice": "am_michael",
+  "speed": 1.12,
+  "hook": ["IT RAINED MEAT", "IN KENTUCKY"],
+  "lines": [
+    {"scene": "hook",    "text": "In 1876, it rained meat in Kentucky."},
+    {"scene": "soap",    "text": "Mrs. Crouch was making soap outside her farmhouse, under a clear blue sky.", "say": "Missus Crouch was making soap outside her farmhouse, under a clear blue sky."},
+    {"scene": "fall",    "text": "Then chunks of meat started falling from the sky."},
+    {"scene": "taste",   "text": "Two men actually tasted it. They said it was like mutton... or venison."},
+    {"scene": "lab",     "text": "Scientists tested samples. Lung, muscle, and cartilage."},
+    {"scene": "culprit", "text": "The best explanation? Vultures."},
+    {"scene": "vomit",   "text": "When vultures get scared, they throw up to fly away lighter."},
+    {"scene": "end",     "text": "So yes... it probably rained vulture vomit."}
+  ]
+}

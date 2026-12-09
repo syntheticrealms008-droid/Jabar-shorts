@@ -1,0 +1,16 @@
+{
+  "title": "Project Pigeon: The WWII Missile Steered by Pigeons 🐦",
+  "voice": "am_michael",
+  "speed": 1.12,
+  "hook": ["A MISSILE FLOWN", "BY PIGEONS?!"],
+  "lines": [
+    {"scene": "hook",    "text": "During World War Two, America tried to build a missile... steered by pigeons."},
+    {"scene": "skinner", "text": "Psychologist B.F. Skinner trained pigeons to peck at a picture of a target."},
+    {"scene": "cone",    "text": "The pigeons rode inside the missile's nose, pecking at a screen."},
+    {"scene": "steer",   "text": "Every peck nudged the missile toward the target."},
+    {"scene": "worked",  "text": "And in tests, the pigeons were surprisingly good at it."},
+    {"scene": "nope",    "text": "But nobody could take a pigeon missile seriously. The project was cancelled."},
+    {"scene": "navy",    "text": "Then the Navy brought it back in 1948... and cancelled it again in 1953."},
+    {"scene": "end",     "text": "Electronic guidance had finally replaced the pigeons."}
+  ]
+}

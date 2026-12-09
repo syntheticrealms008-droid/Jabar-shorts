@@ -1,0 +1,20 @@
+{
+  "title": "The War Over One Pig 🐷",
+  "voice": "am_michael",
+  "speed": 1.12,
+  "kits": ["art_paper.js"],
+  "lines": [
+    {"scene": "hook",     "text": "In 1859, America and Britain almost went to war... over a pig."},
+    {"scene": "island",   "text": "Both countries claimed the same tiny island."},
+    {"scene": "potato",   "text": "Then an American farmer caught a British farm's pig eating his potatoes."},
+    {"scene": "bang",     "text": "So he shot it."},
+    {"scene": "offer",    "text": "He offered ten dollars. The owner wanted a hundred."},
+    {"scene": "wanted",   "text": "Britain threatened to arrest him."},
+    {"scene": "army",     "text": "So America sent soldiers. Britain sent warships."},
+    {"scene": "standoff", "text": "Soon, four hundred soldiers and fourteen cannons faced five British warships."},
+    {"scene": "admiral",  "text": "But the British admiral refused to fire. He wouldn't start a war over a squabble about a pig."},
+    {"scene": "camp",     "text": "So both armies just camped on the island... for twelve years. They even threw parties together."},
+    {"scene": "kaiser",   "text": "In 1872, Germany's emperor finally settled it. America got the island."},
+    {"scene": "end",      "text": "The only casualty of the entire war? The pig."}
+  ]
+}

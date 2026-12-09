@@ -1,0 +1,11 @@
+models/
+.venv/
+node_modules/
+__pycache__/
+episodes/*/*.wav
+episodes/*/video_silent.mp4
+episodes/*/video_fx.mp4
+episodes/*/preview/
+episodes/*/_fxtmp/
+episodes/*/*.log
+episodes/*/chk_*.jpg

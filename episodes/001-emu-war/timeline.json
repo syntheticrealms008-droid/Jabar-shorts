@@ -1,0 +1,709 @@
+{
+ "duration": 36.34,
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "In 1932, Australia went to war... against birds.",
+   "start": 0.25,
+   "end": 4.326
+  },
+  {
+   "i": 1,
+   "scene": "farm",
+   "text": "Twenty thousand emus were eating the farmers' wheat.",
+   "start": 4.506,
+   "end": 7.433
+  },
+  {
+   "i": 2,
+   "scene": "army",
+   "text": "So the army sent in soldiers. With machine guns.",
+   "start": 7.613,
+   "end": 10.683
+  },
+  {
+   "i": 3,
+   "scene": "army",
+   "text": "Easy win, right?",
+   "start": 10.863,
+   "end": 11.851
+  },
+  {
+   "i": 4,
+   "scene": "scatter",
+   "text": "Nope. The emus split into tiny groups and ran. At thirty miles an hour.",
+   "start": 12.031,
+   "end": 16.565
+  },
+  {
+   "i": 5,
+   "scene": "truck",
+   "text": "So they mounted a machine gun on a truck.",
+   "start": 16.745,
+   "end": 18.902
+  },
+  {
+   "i": 6,
+   "scene": "truck",
+   "text": "The truck couldn't keep up. And the ride was so bumpy, nobody could aim.",
+   "start": 19.082,
+   "end": 23.054
+  },
+  {
+   "i": 7,
+   "scene": "bullets",
+   "text": "By the end, it took about ten bullets... per emu.",
+   "start": 23.234,
+   "end": 26.03
+  },
+  {
+   "i": 8,
+   "scene": "quote",
+   "text": "Their own commander said these birds could face machine guns like tanks.",
+   "start": 26.21,
+   "end": 30.11
+  },
+  {
+   "i": 9,
+   "scene": "retreat",
+   "text": "So the army packed up and went home.",
+   "start": 30.29,
+   "end": 32.081
+  },
+  {
+   "i": 10,
+   "scene": "victory",
+   "text": "And that's how Australia lost a war... to birds.",
+   "start": 32.261,
+   "end": 35.26
+  }
+ ],
+ "words": [
+  {
+   "w": "In",
+   "start": 0.25,
+   "end": 0.482,
+   "line": 0
+  },
+  {
+   "w": "1932,",
+   "start": 0.482,
+   "end": 1.686,
+   "line": 0
+  },
+  {
+   "w": "Australia",
+   "start": 1.686,
+   "end": 2.38,
+   "line": 0
+  },
+  {
+   "w": "went",
+   "start": 2.38,
+   "end": 2.612,
+   "line": 0
+  },
+  {
+   "w": "to",
+   "start": 2.612,
+   "end": 2.844,
+   "line": 0
+  },
+  {
+   "w": "war...",
+   "start": 2.844,
+   "end": 3.353,
+   "line": 0
+  },
+  {
+   "w": "against",
+   "start": 3.353,
+   "end": 3.816,
+   "line": 0
+  },
+  {
+   "w": "birds.",
+   "start": 3.816,
+   "end": 4.326,
+   "line": 0
+  },
+  {
+   "w": "Twenty",
+   "start": 4.506,
+   "end": 4.918,
+   "line": 1
+  },
+  {
+   "w": "thousand",
+   "start": 4.918,
+   "end": 5.33,
+   "line": 1
+  },
+  {
+   "w": "emus",
+   "start": 5.33,
+   "end": 5.743,
+   "line": 1
+  },
+  {
+   "w": "were",
+   "start": 5.743,
+   "end": 5.949,
+   "line": 1
+  },
+  {
+   "w": "eating",
+   "start": 5.949,
+   "end": 6.361,
+   "line": 1
+  },
+  {
+   "w": "the",
+   "start": 6.361,
+   "end": 6.567,
+   "line": 1
+  },
+  {
+   "w": "farmers'",
+   "start": 6.567,
+   "end": 6.98,
+   "line": 1
+  },
+  {
+   "w": "wheat.",
+   "start": 6.98,
+   "end": 7.433,
+   "line": 1
+  },
+  {
+   "w": "So",
+   "start": 7.613,
+   "end": 7.827,
+   "line": 2
+  },
+  {
+   "w": "the",
+   "start": 7.827,
+   "end": 8.04,
+   "line": 2
+  },
+  {
+   "w": "army",
+   "start": 8.04,
+   "end": 8.466,
+   "line": 2
+  },
+  {
+   "w": "sent",
+   "start": 8.466,
+   "end": 8.679,
+   "line": 2
+  },
+  {
+   "w": "in",
+   "start": 8.679,
+   "end": 8.892,
+   "line": 2
+  },
+  {
+   "w": "soldiers.",
+   "start": 8.892,
+   "end": 9.575,
+   "line": 2
+  },
+  {
+   "w": "With",
+   "start": 9.575,
+   "end": 9.788,
+   "line": 2
+  },
+  {
+   "w": "machine",
+   "start": 9.788,
+   "end": 10.214,
+   "line": 2
+  },
+  {
+   "w": "guns.",
+   "start": 10.214,
+   "end": 10.683,
+   "line": 2
+  },
+  {
+   "w": "Easy",
+   "start": 10.863,
+   "end": 11.172,
+   "line": 3
+  },
+  {
+   "w": "win,",
+   "start": 11.172,
+   "end": 11.512,
+   "line": 3
+  },
+  {
+   "w": "right?",
+   "start": 11.512,
+   "end": 11.851,
+   "line": 3
+  },
+  {
+   "w": "Nope.",
+   "start": 12.031,
+   "end": 12.473,
+   "line": 4
+  },
+  {
+   "w": "The",
+   "start": 12.473,
+   "end": 12.673,
+   "line": 4
+  },
+  {
+   "w": "emus",
+   "start": 12.673,
+   "end": 13.074,
+   "line": 4
+  },
+  {
+   "w": "split",
+   "start": 13.074,
+   "end": 13.275,
+   "line": 4
+  },
+  {
+   "w": "into",
+   "start": 13.275,
+   "end": 13.676,
+   "line": 4
+  },
+  {
+   "w": "tiny",
+   "start": 13.676,
+   "end": 14.078,
+   "line": 4
+  },
+  {
+   "w": "groups",
+   "start": 14.078,
+   "end": 14.278,
+   "line": 4
+  },
+  {
+   "w": "and",
+   "start": 14.278,
+   "end": 14.479,
+   "line": 4
+  },
+  {
+   "w": "ran.",
+   "start": 14.479,
+   "end": 14.92,
+   "line": 4
+  },
+  {
+   "w": "At",
+   "start": 14.92,
+   "end": 15.121,
+   "line": 4
+  },
+  {
+   "w": "thirty",
+   "start": 15.121,
+   "end": 15.522,
+   "line": 4
+  },
+  {
+   "w": "miles",
+   "start": 15.522,
+   "end": 15.923,
+   "line": 4
+  },
+  {
+   "w": "an",
+   "start": 15.923,
+   "end": 16.124,
+   "line": 4
+  },
+  {
+   "w": "hour.",
+   "start": 16.124,
+   "end": 16.565,
+   "line": 4
+  },
+  {
+   "w": "So",
+   "start": 16.745,
+   "end": 16.922,
+   "line": 5
+  },
+  {
+   "w": "they",
+   "start": 16.922,
+   "end": 17.099,
+   "line": 5
+  },
+  {
+   "w": "mounted",
+   "start": 17.099,
+   "end": 17.453,
+   "line": 5
+  },
+  {
+   "w": "a",
+   "start": 17.453,
+   "end": 17.629,
+   "line": 5
+  },
+  {
+   "w": "machine",
+   "start": 17.629,
+   "end": 17.983,
+   "line": 5
+  },
+  {
+   "w": "gun",
+   "start": 17.983,
+   "end": 18.16,
+   "line": 5
+  },
+  {
+   "w": "on",
+   "start": 18.16,
+   "end": 18.337,
+   "line": 5
+  },
+  {
+   "w": "a",
+   "start": 18.337,
+   "end": 18.513,
+   "line": 5
+  },
+  {
+   "w": "truck.",
+   "start": 18.513,
+   "end": 18.902,
+   "line": 5
+  },
+  {
+   "w": "The",
+   "start": 19.082,
+   "end": 19.275,
+   "line": 6
+  },
+  {
+   "w": "truck",
+   "start": 19.275,
+   "end": 19.468,
+   "line": 6
+  },
+  {
+   "w": "couldn't",
+   "start": 19.468,
+   "end": 19.661,
+   "line": 6
+  },
+  {
+   "w": "keep",
+   "start": 19.661,
+   "end": 19.854,
+   "line": 6
+  },
+  {
+   "w": "up.",
+   "start": 19.854,
+   "end": 20.278,
+   "line": 6
+  },
+  {
+   "w": "And",
+   "start": 20.278,
+   "end": 20.47,
+   "line": 6
+  },
+  {
+   "w": "the",
+   "start": 20.47,
+   "end": 20.663,
+   "line": 6
+  },
+  {
+   "w": "ride",
+   "start": 20.663,
+   "end": 20.856,
+   "line": 6
+  },
+  {
+   "w": "was",
+   "start": 20.856,
+   "end": 21.049,
+   "line": 6
+  },
+  {
+   "w": "so",
+   "start": 21.049,
+   "end": 21.242,
+   "line": 6
+  },
+  {
+   "w": "bumpy,",
+   "start": 21.242,
+   "end": 21.858,
+   "line": 6
+  },
+  {
+   "w": "nobody",
+   "start": 21.858,
+   "end": 22.437,
+   "line": 6
+  },
+  {
+   "w": "could",
+   "start": 22.437,
+   "end": 22.63,
+   "line": 6
+  },
+  {
+   "w": "aim.",
+   "start": 22.63,
+   "end": 23.054,
+   "line": 6
+  },
+  {
+   "w": "By",
+   "start": 23.234,
+   "end": 23.402,
+   "line": 7
+  },
+  {
+   "w": "the",
+   "start": 23.402,
+   "end": 23.571,
+   "line": 7
+  },
+  {
+   "w": "end,",
+   "start": 23.571,
+   "end": 23.941,
+   "line": 7
+  },
+  {
+   "w": "it",
+   "start": 23.941,
+   "end": 24.11,
+   "line": 7
+  },
+  {
+   "w": "took",
+   "start": 24.11,
+   "end": 24.278,
+   "line": 7
+  },
+  {
+   "w": "about",
+   "start": 24.278,
+   "end": 24.615,
+   "line": 7
+  },
+  {
+   "w": "ten",
+   "start": 24.615,
+   "end": 24.784,
+   "line": 7
+  },
+  {
+   "w": "bullets...",
+   "start": 24.784,
+   "end": 25.323,
+   "line": 7
+  },
+  {
+   "w": "per",
+   "start": 25.323,
+   "end": 25.491,
+   "line": 7
+  },
+  {
+   "w": "emu.",
+   "start": 25.491,
+   "end": 26.03,
+   "line": 7
+  },
+  {
+   "w": "Their",
+   "start": 26.21,
+   "end": 26.451,
+   "line": 8
+  },
+  {
+   "w": "own",
+   "start": 26.451,
+   "end": 26.692,
+   "line": 8
+  },
+  {
+   "w": "commander",
+   "start": 26.692,
+   "end": 27.414,
+   "line": 8
+  },
+  {
+   "w": "said",
+   "start": 27.414,
+   "end": 27.654,
+   "line": 8
+  },
+  {
+   "w": "these",
+   "start": 27.654,
+   "end": 27.895,
+   "line": 8
+  },
+  {
+   "w": "birds",
+   "start": 27.895,
+   "end": 28.136,
+   "line": 8
+  },
+  {
+   "w": "could",
+   "start": 28.136,
+   "end": 28.377,
+   "line": 8
+  },
+  {
+   "w": "face",
+   "start": 28.377,
+   "end": 28.617,
+   "line": 8
+  },
+  {
+   "w": "machine",
+   "start": 28.617,
+   "end": 29.099,
+   "line": 8
+  },
+  {
+   "w": "guns",
+   "start": 29.099,
+   "end": 29.339,
+   "line": 8
+  },
+  {
+   "w": "like",
+   "start": 29.339,
+   "end": 29.58,
+   "line": 8
+  },
+  {
+   "w": "tanks.",
+   "start": 29.58,
+   "end": 30.11,
+   "line": 8
+  },
+  {
+   "w": "So",
+   "start": 30.29,
+   "end": 30.45,
+   "line": 9
+  },
+  {
+   "w": "the",
+   "start": 30.45,
+   "end": 30.61,
+   "line": 9
+  },
+  {
+   "w": "army",
+   "start": 30.61,
+   "end": 30.929,
+   "line": 9
+  },
+  {
+   "w": "packed",
+   "start": 30.929,
+   "end": 31.249,
+   "line": 9
+  },
+  {
+   "w": "up",
+   "start": 31.249,
+   "end": 31.409,
+   "line": 9
+  },
+  {
+   "w": "and",
+   "start": 31.409,
+   "end": 31.569,
+   "line": 9
+  },
+  {
+   "w": "went",
+   "start": 31.569,
+   "end": 31.729,
+   "line": 9
+  },
+  {
+   "w": "home.",
+   "start": 31.729,
+   "end": 32.081,
+   "line": 9
+  },
+  {
+   "w": "And",
+   "start": 32.261,
+   "end": 32.485,
+   "line": 10
+  },
+  {
+   "w": "that's",
+   "start": 32.485,
+   "end": 32.709,
+   "line": 10
+  },
+  {
+   "w": "how",
+   "start": 32.709,
+   "end": 32.933,
+   "line": 10
+  },
+  {
+   "w": "Australia",
+   "start": 32.933,
+   "end": 33.604,
+   "line": 10
+  },
+  {
+   "w": "lost",
+   "start": 33.604,
+   "end": 33.828,
+   "line": 10
+  },
+  {
+   "w": "a",
+   "start": 33.828,
+   "end": 34.051,
+   "line": 10
+  },
+  {
+   "w": "war...",
+   "start": 34.051,
+   "end": 34.544,
+   "line": 10
+  },
+  {
+   "w": "to",
+   "start": 34.544,
+   "end": 34.768,
+   "line": 10
+  },
+  {
+   "w": "birds.",
+   "start": 34.768,
+   "end": 35.26,
+   "line": 10
+  }
+ ],
+ "title": "Australia Lost a War\u2026 to Birds \ud83d\udc26"
+}

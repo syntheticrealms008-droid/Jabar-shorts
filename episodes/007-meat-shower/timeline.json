@@ -1,0 +1,490 @@
+{
+ "duration": 29.883,
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "In 1876, it rained meat in Kentucky.",
+   "start": 0.25,
+   "end": 4.358
+  },
+  {
+   "i": 1,
+   "scene": "soap",
+   "text": "Mrs. Crouch was making soap outside her farmhouse, under a clear blue sky.",
+   "start": 4.538,
+   "end": 9.154
+  },
+  {
+   "i": 2,
+   "scene": "fall",
+   "text": "Then chunks of meat started falling from the sky.",
+   "start": 9.334,
+   "end": 11.888
+  },
+  {
+   "i": 3,
+   "scene": "taste",
+   "text": "Two men actually tasted it. They said it was like mutton... or venison.",
+   "start": 12.068,
+   "end": 16.015
+  },
+  {
+   "i": 4,
+   "scene": "lab",
+   "text": "Scientists tested samples. Lung, muscle, and cartilage.",
+   "start": 16.195,
+   "end": 19.953
+  },
+  {
+   "i": 5,
+   "scene": "culprit",
+   "text": "The best explanation? Vultures.",
+   "start": 20.133,
+   "end": 22.18
+  },
+  {
+   "i": 6,
+   "scene": "vomit",
+   "text": "When vultures get scared, they throw up to fly away lighter.",
+   "start": 22.36,
+   "end": 25.748
+  },
+  {
+   "i": 7,
+   "scene": "end",
+   "text": "So yes... it probably rained vulture vomit.",
+   "start": 25.928,
+   "end": 28.803
+  }
+ ],
+ "words": [
+  {
+   "w": "In",
+   "start": 0.25,
+   "end": 0.517,
+   "line": 0
+  },
+  {
+   "w": "1876,",
+   "start": 0.517,
+   "end": 1.904,
+   "line": 0
+  },
+  {
+   "w": "it",
+   "start": 1.904,
+   "end": 2.171,
+   "line": 0
+  },
+  {
+   "w": "rained",
+   "start": 2.171,
+   "end": 2.704,
+   "line": 0
+  },
+  {
+   "w": "meat",
+   "start": 2.704,
+   "end": 2.971,
+   "line": 0
+  },
+  {
+   "w": "in",
+   "start": 2.971,
+   "end": 3.238,
+   "line": 0
+  },
+  {
+   "w": "Kentucky.",
+   "start": 3.238,
+   "end": 4.358,
+   "line": 0
+  },
+  {
+   "w": "Mrs.",
+   "start": 4.538,
+   "end": 5.031,
+   "line": 1
+  },
+  {
+   "w": "Crouch",
+   "start": 5.031,
+   "end": 5.255,
+   "line": 1
+  },
+  {
+   "w": "was",
+   "start": 5.255,
+   "end": 5.479,
+   "line": 1
+  },
+  {
+   "w": "making",
+   "start": 5.479,
+   "end": 5.927,
+   "line": 1
+  },
+  {
+   "w": "soap",
+   "start": 5.927,
+   "end": 6.151,
+   "line": 1
+  },
+  {
+   "w": "outside",
+   "start": 6.151,
+   "end": 6.599,
+   "line": 1
+  },
+  {
+   "w": "her",
+   "start": 6.599,
+   "end": 6.824,
+   "line": 1
+  },
+  {
+   "w": "farmhouse,",
+   "start": 6.824,
+   "end": 7.541,
+   "line": 1
+  },
+  {
+   "w": "under",
+   "start": 7.541,
+   "end": 7.989,
+   "line": 1
+  },
+  {
+   "w": "a",
+   "start": 7.989,
+   "end": 8.213,
+   "line": 1
+  },
+  {
+   "w": "clear",
+   "start": 8.213,
+   "end": 8.437,
+   "line": 1
+  },
+  {
+   "w": "blue",
+   "start": 8.437,
+   "end": 8.661,
+   "line": 1
+  },
+  {
+   "w": "sky.",
+   "start": 8.661,
+   "end": 9.154,
+   "line": 1
+  },
+  {
+   "w": "Then",
+   "start": 9.334,
+   "end": 9.543,
+   "line": 2
+  },
+  {
+   "w": "chunks",
+   "start": 9.543,
+   "end": 9.752,
+   "line": 2
+  },
+  {
+   "w": "of",
+   "start": 9.752,
+   "end": 9.962,
+   "line": 2
+  },
+  {
+   "w": "meat",
+   "start": 9.962,
+   "end": 10.171,
+   "line": 2
+  },
+  {
+   "w": "started",
+   "start": 10.171,
+   "end": 10.59,
+   "line": 2
+  },
+  {
+   "w": "falling",
+   "start": 10.59,
+   "end": 11.009,
+   "line": 2
+  },
+  {
+   "w": "from",
+   "start": 11.009,
+   "end": 11.218,
+   "line": 2
+  },
+  {
+   "w": "the",
+   "start": 11.218,
+   "end": 11.427,
+   "line": 2
+  },
+  {
+   "w": "sky.",
+   "start": 11.427,
+   "end": 11.888,
+   "line": 2
+  },
+  {
+   "w": "Two",
+   "start": 12.068,
+   "end": 12.242,
+   "line": 3
+  },
+  {
+   "w": "men",
+   "start": 12.242,
+   "end": 12.417,
+   "line": 3
+  },
+  {
+   "w": "actually",
+   "start": 12.417,
+   "end": 12.941,
+   "line": 3
+  },
+  {
+   "w": "tasted",
+   "start": 12.941,
+   "end": 13.29,
+   "line": 3
+  },
+  {
+   "w": "it.",
+   "start": 13.29,
+   "end": 13.675,
+   "line": 3
+  },
+  {
+   "w": "They",
+   "start": 13.675,
+   "end": 13.849,
+   "line": 3
+  },
+  {
+   "w": "said",
+   "start": 13.849,
+   "end": 14.024,
+   "line": 3
+  },
+  {
+   "w": "it",
+   "start": 14.024,
+   "end": 14.199,
+   "line": 3
+  },
+  {
+   "w": "was",
+   "start": 14.199,
+   "end": 14.373,
+   "line": 3
+  },
+  {
+   "w": "like",
+   "start": 14.373,
+   "end": 14.548,
+   "line": 3
+  },
+  {
+   "w": "mutton...",
+   "start": 14.548,
+   "end": 15.107,
+   "line": 3
+  },
+  {
+   "w": "or",
+   "start": 15.107,
+   "end": 15.281,
+   "line": 3
+  },
+  {
+   "w": "venison.",
+   "start": 15.281,
+   "end": 16.015,
+   "line": 3
+  },
+  {
+   "w": "Scientists",
+   "start": 16.195,
+   "end": 16.642,
+   "line": 4
+  },
+  {
+   "w": "tested",
+   "start": 16.642,
+   "end": 17.09,
+   "line": 4
+  },
+  {
+   "w": "samples.",
+   "start": 17.09,
+   "end": 17.805,
+   "line": 4
+  },
+  {
+   "w": "Lung,",
+   "start": 17.805,
+   "end": 18.298,
+   "line": 4
+  },
+  {
+   "w": "muscle,",
+   "start": 18.298,
+   "end": 18.79,
+   "line": 4
+  },
+  {
+   "w": "and",
+   "start": 18.79,
+   "end": 19.013,
+   "line": 4
+  },
+  {
+   "w": "cartilage.",
+   "start": 19.013,
+   "end": 19.953,
+   "line": 4
+  },
+  {
+   "w": "The",
+   "start": 20.133,
+   "end": 20.312,
+   "line": 5
+  },
+  {
+   "w": "best",
+   "start": 20.312,
+   "end": 20.492,
+   "line": 5
+  },
+  {
+   "w": "explanation?",
+   "start": 20.492,
+   "end": 21.426,
+   "line": 5
+  },
+  {
+   "w": "Vultures.",
+   "start": 21.426,
+   "end": 22.18,
+   "line": 5
+  },
+  {
+   "w": "When",
+   "start": 22.36,
+   "end": 22.544,
+   "line": 6
+  },
+  {
+   "w": "vultures",
+   "start": 22.544,
+   "end": 23.096,
+   "line": 6
+  },
+  {
+   "w": "get",
+   "start": 23.096,
+   "end": 23.28,
+   "line": 6
+  },
+  {
+   "w": "scared,",
+   "start": 23.28,
+   "end": 23.869,
+   "line": 6
+  },
+  {
+   "w": "they",
+   "start": 23.869,
+   "end": 24.054,
+   "line": 6
+  },
+  {
+   "w": "throw",
+   "start": 24.054,
+   "end": 24.238,
+   "line": 6
+  },
+  {
+   "w": "up",
+   "start": 24.238,
+   "end": 24.422,
+   "line": 6
+  },
+  {
+   "w": "to",
+   "start": 24.422,
+   "end": 24.606,
+   "line": 6
+  },
+  {
+   "w": "fly",
+   "start": 24.606,
+   "end": 24.79,
+   "line": 6
+  },
+  {
+   "w": "away",
+   "start": 24.79,
+   "end": 25.158,
+   "line": 6
+  },
+  {
+   "w": "lighter.",
+   "start": 25.158,
+   "end": 25.748,
+   "line": 6
+  },
+  {
+   "w": "So",
+   "start": 25.928,
+   "end": 26.127,
+   "line": 7
+  },
+  {
+   "w": "yes...",
+   "start": 26.127,
+   "end": 26.566,
+   "line": 7
+  },
+  {
+   "w": "it",
+   "start": 26.566,
+   "end": 26.766,
+   "line": 7
+  },
+  {
+   "w": "probably",
+   "start": 26.766,
+   "end": 27.365,
+   "line": 7
+  },
+  {
+   "w": "rained",
+   "start": 27.365,
+   "end": 27.764,
+   "line": 7
+  },
+  {
+   "w": "vulture",
+   "start": 27.764,
+   "end": 28.164,
+   "line": 7
+  },
+  {
+   "w": "vomit.",
+   "start": 28.164,
+   "end": 28.803,
+   "line": 7
+  }
+ ],
+ "title": "The Kentucky Meat Shower: When It Rained Meat (1876) \ud83e\udd69"
+}

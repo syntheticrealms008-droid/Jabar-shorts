@@ -1,0 +1,17 @@
+{
+  "title": "The 1904 Olympic Marathon Was a Total Disaster 🏃",
+  "voice": "am_michael",
+  "speed": 1.12,
+  "hook": ["THE WORST OLYMPIC", "RACE EVER?"],
+  "lines": [
+    {"scene": "hook",   "text": "The 1904 Olympic marathon was a complete disaster."},
+    {"scene": "dust",   "text": "It was blazing hot, on dirt roads, with cars kicking up dust in the runners' faces."},
+    {"scene": "lorz",   "text": "Fred Lorz quit after nine miles... and hopped in a car."},
+    {"scene": "finish", "text": "When the car broke down, he hopped out and jogged to the finish. In first place."},
+    {"scene": "busted", "text": "He almost got the gold medal... until officials found out."},
+    {"scene": "hicks",  "text": "The real winner, Thomas Hicks, was given strychnine, a rat poison, plus brandy... by his own team."},
+    {"scene": "woozy",  "text": "He crossed the line hallucinating, barely able to stand."},
+    {"scene": "clock",  "text": "It's still the slowest winning time in Olympic marathon history."},
+    {"scene": "end",    "text": "And that... was the gold medal run."}
+  ]
+}

@@ -1,0 +1,634 @@
+{
+ "duration": 34.044,
+ "lines": [
+  {
+   "i": 0,
+   "scene": "hook",
+   "text": "In World War Two, the Polish army had a soldier... who was a bear.",
+   "start": 0.25,
+   "end": 3.952
+  },
+  {
+   "i": 1,
+   "scene": "cub",
+   "text": "Soldiers adopted a bear cub named Wojtek in 1942.",
+   "start": 4.132,
+   "end": 8.612
+  },
+  {
+   "i": 2,
+   "scene": "beer",
+   "text": "He drank beer, wrestled the troops, and rode in their trucks.",
+   "start": 8.792,
+   "end": 11.986
+  },
+  {
+   "i": 3,
+   "scene": "enlist",
+   "text": "Animals weren't allowed on their transport ship, so they made him an official soldier. With a rank and serial number.",
+   "start": 12.166,
+   "end": 18.686
+  },
+  {
+   "i": 4,
+   "scene": "cassino",
+   "text": "At the Battle of Monte Cassino, his comrades said he carried crates of artillery shells.",
+   "start": 18.866,
+   "end": 24.071
+  },
+  {
+   "i": 5,
+   "scene": "badge",
+   "text": "His unit even made its badge a bear carrying a shell.",
+   "start": 24.251,
+   "end": 27.08
+  },
+  {
+   "i": 6,
+   "scene": "corporal",
+   "text": "And Private Wojtek was promoted... to Corporal.",
+   "start": 27.26,
+   "end": 29.98
+  },
+  {
+   "i": 7,
+   "scene": "end",
+   "text": "After the war, he retired... to Edinburgh Zoo.",
+   "start": 30.16,
+   "end": 32.964
+  }
+ ],
+ "words": [
+  {
+   "w": "In",
+   "start": 0.25,
+   "end": 0.43,
+   "line": 0
+  },
+  {
+   "w": "World",
+   "start": 0.43,
+   "end": 0.609,
+   "line": 0
+  },
+  {
+   "w": "War",
+   "start": 0.609,
+   "end": 0.789,
+   "line": 0
+  },
+  {
+   "w": "Two,",
+   "start": 0.789,
+   "end": 1.184,
+   "line": 0
+  },
+  {
+   "w": "the",
+   "start": 1.184,
+   "end": 1.364,
+   "line": 0
+  },
+  {
+   "w": "Polish",
+   "start": 1.364,
+   "end": 1.723,
+   "line": 0
+  },
+  {
+   "w": "army",
+   "start": 1.723,
+   "end": 2.083,
+   "line": 0
+  },
+  {
+   "w": "had",
+   "start": 2.083,
+   "end": 2.262,
+   "line": 0
+  },
+  {
+   "w": "a",
+   "start": 2.262,
+   "end": 2.442,
+   "line": 0
+  },
+  {
+   "w": "soldier...",
+   "start": 2.442,
+   "end": 3.017,
+   "line": 0
+  },
+  {
+   "w": "who",
+   "start": 3.017,
+   "end": 3.197,
+   "line": 0
+  },
+  {
+   "w": "was",
+   "start": 3.197,
+   "end": 3.377,
+   "line": 0
+  },
+  {
+   "w": "a",
+   "start": 3.377,
+   "end": 3.556,
+   "line": 0
+  },
+  {
+   "w": "bear.",
+   "start": 3.556,
+   "end": 3.952,
+   "line": 0
+  },
+  {
+   "w": "Soldiers",
+   "start": 4.132,
+   "end": 4.624,
+   "line": 1
+  },
+  {
+   "w": "adopted",
+   "start": 4.624,
+   "end": 5.362,
+   "line": 1
+  },
+  {
+   "w": "a",
+   "start": 5.362,
+   "end": 5.609,
+   "line": 1
+  },
+  {
+   "w": "bear",
+   "start": 5.609,
+   "end": 5.855,
+   "line": 1
+  },
+  {
+   "w": "cub",
+   "start": 5.855,
+   "end": 6.101,
+   "line": 1
+  },
+  {
+   "w": "named",
+   "start": 6.101,
+   "end": 6.593,
+   "line": 1
+  },
+  {
+   "w": "Wojtek",
+   "start": 6.593,
+   "end": 7.086,
+   "line": 1
+  },
+  {
+   "w": "in",
+   "start": 7.086,
+   "end": 7.332,
+   "line": 1
+  },
+  {
+   "w": "1942.",
+   "start": 7.332,
+   "end": 8.612,
+   "line": 1
+  },
+  {
+   "w": "He",
+   "start": 8.792,
+   "end": 8.997,
+   "line": 2
+  },
+  {
+   "w": "drank",
+   "start": 8.997,
+   "end": 9.201,
+   "line": 2
+  },
+  {
+   "w": "beer,",
+   "start": 9.201,
+   "end": 9.652,
+   "line": 2
+  },
+  {
+   "w": "wrestled",
+   "start": 9.652,
+   "end": 10.061,
+   "line": 2
+  },
+  {
+   "w": "the",
+   "start": 10.061,
+   "end": 10.266,
+   "line": 2
+  },
+  {
+   "w": "troops,",
+   "start": 10.266,
+   "end": 10.716,
+   "line": 2
+  },
+  {
+   "w": "and",
+   "start": 10.716,
+   "end": 10.921,
+   "line": 2
+  },
+  {
+   "w": "rode",
+   "start": 10.921,
+   "end": 11.126,
+   "line": 2
+  },
+  {
+   "w": "in",
+   "start": 11.126,
+   "end": 11.331,
+   "line": 2
+  },
+  {
+   "w": "their",
+   "start": 11.331,
+   "end": 11.535,
+   "line": 2
+  },
+  {
+   "w": "trucks.",
+   "start": 11.535,
+   "end": 11.986,
+   "line": 2
+  },
+  {
+   "w": "Animals",
+   "start": 12.166,
+   "end": 12.731,
+   "line": 3
+  },
+  {
+   "w": "weren't",
+   "start": 12.731,
+   "end": 13.108,
+   "line": 3
+  },
+  {
+   "w": "allowed",
+   "start": 13.108,
+   "end": 13.673,
+   "line": 3
+  },
+  {
+   "w": "on",
+   "start": 13.673,
+   "end": 13.862,
+   "line": 3
+  },
+  {
+   "w": "their",
+   "start": 13.862,
+   "end": 14.05,
+   "line": 3
+  },
+  {
+   "w": "transport",
+   "start": 14.05,
+   "end": 14.427,
+   "line": 3
+  },
+  {
+   "w": "ship,",
+   "start": 14.427,
+   "end": 14.842,
+   "line": 3
+  },
+  {
+   "w": "so",
+   "start": 14.842,
+   "end": 15.03,
+   "line": 3
+  },
+  {
+   "w": "they",
+   "start": 15.03,
+   "end": 15.219,
+   "line": 3
+  },
+  {
+   "w": "made",
+   "start": 15.219,
+   "end": 15.407,
+   "line": 3
+  },
+  {
+   "w": "him",
+   "start": 15.407,
+   "end": 15.596,
+   "line": 3
+  },
+  {
+   "w": "an",
+   "start": 15.596,
+   "end": 15.784,
+   "line": 3
+  },
+  {
+   "w": "official",
+   "start": 15.784,
+   "end": 16.349,
+   "line": 3
+  },
+  {
+   "w": "soldier.",
+   "start": 16.349,
+   "end": 16.952,
+   "line": 3
+  },
+  {
+   "w": "With",
+   "start": 16.952,
+   "end": 17.141,
+   "line": 3
+  },
+  {
+   "w": "a",
+   "start": 17.141,
+   "end": 17.329,
+   "line": 3
+  },
+  {
+   "w": "rank",
+   "start": 17.329,
+   "end": 17.518,
+   "line": 3
+  },
+  {
+   "w": "and",
+   "start": 17.518,
+   "end": 17.706,
+   "line": 3
+  },
+  {
+   "w": "serial",
+   "start": 17.706,
+   "end": 18.083,
+   "line": 3
+  },
+  {
+   "w": "number.",
+   "start": 18.083,
+   "end": 18.686,
+   "line": 3
+  },
+  {
+   "w": "At",
+   "start": 18.866,
+   "end": 19.063,
+   "line": 4
+  },
+  {
+   "w": "the",
+   "start": 19.063,
+   "end": 19.261,
+   "line": 4
+  },
+  {
+   "w": "Battle",
+   "start": 19.261,
+   "end": 19.458,
+   "line": 4
+  },
+  {
+   "w": "of",
+   "start": 19.458,
+   "end": 19.655,
+   "line": 4
+  },
+  {
+   "w": "Monte",
+   "start": 19.655,
+   "end": 19.852,
+   "line": 4
+  },
+  {
+   "w": "Cassino,",
+   "start": 19.852,
+   "end": 20.68,
+   "line": 4
+  },
+  {
+   "w": "his",
+   "start": 20.68,
+   "end": 20.877,
+   "line": 4
+  },
+  {
+   "w": "comrades",
+   "start": 20.877,
+   "end": 21.469,
+   "line": 4
+  },
+  {
+   "w": "said",
+   "start": 21.469,
+   "end": 21.666,
+   "line": 4
+  },
+  {
+   "w": "he",
+   "start": 21.666,
+   "end": 21.863,
+   "line": 4
+  },
+  {
+   "w": "carried",
+   "start": 21.863,
+   "end": 22.258,
+   "line": 4
+  },
+  {
+   "w": "crates",
+   "start": 22.258,
+   "end": 22.652,
+   "line": 4
+  },
+  {
+   "w": "of",
+   "start": 22.652,
+   "end": 22.849,
+   "line": 4
+  },
+  {
+   "w": "artillery",
+   "start": 22.849,
+   "end": 23.638,
+   "line": 4
+  },
+  {
+   "w": "shells.",
+   "start": 23.638,
+   "end": 24.071,
+   "line": 4
+  },
+  {
+   "w": "His",
+   "start": 24.251,
+   "end": 24.438,
+   "line": 5
+  },
+  {
+   "w": "unit",
+   "start": 24.438,
+   "end": 24.81,
+   "line": 5
+  },
+  {
+   "w": "even",
+   "start": 24.81,
+   "end": 25.182,
+   "line": 5
+  },
+  {
+   "w": "made",
+   "start": 25.182,
+   "end": 25.368,
+   "line": 5
+  },
+  {
+   "w": "its",
+   "start": 25.368,
+   "end": 25.554,
+   "line": 5
+  },
+  {
+   "w": "badge",
+   "start": 25.554,
+   "end": 25.74,
+   "line": 5
+  },
+  {
+   "w": "a",
+   "start": 25.74,
+   "end": 25.926,
+   "line": 5
+  },
+  {
+   "w": "bear",
+   "start": 25.926,
+   "end": 26.112,
+   "line": 5
+  },
+  {
+   "w": "carrying",
+   "start": 26.112,
+   "end": 26.485,
+   "line": 5
+  },
+  {
+   "w": "a",
+   "start": 26.485,
+   "end": 26.671,
+   "line": 5
+  },
+  {
+   "w": "shell.",
+   "start": 26.671,
+   "end": 27.08,
+   "line": 5
+  },
+  {
+   "w": "And",
+   "start": 27.26,
+   "end": 27.437,
+   "line": 6
+  },
+  {
+   "w": "Private",
+   "start": 27.437,
+   "end": 27.79,
+   "line": 6
+  },
+  {
+   "w": "Wojtek",
+   "start": 27.79,
+   "end": 28.143,
+   "line": 6
+  },
+  {
+   "w": "was",
+   "start": 28.143,
+   "end": 28.32,
+   "line": 6
+  },
+  {
+   "w": "promoted...",
+   "start": 28.32,
+   "end": 29.062,
+   "line": 6
+  },
+  {
+   "w": "to",
+   "start": 29.062,
+   "end": 29.239,
+   "line": 6
+  },
+  {
+   "w": "Corporal.",
+   "start": 29.239,
+   "end": 29.98,
+   "line": 6
+  },
+  {
+   "w": "After",
+   "start": 30.16,
+   "end": 30.498,
+   "line": 7
+  },
+  {
+   "w": "the",
+   "start": 30.498,
+   "end": 30.667,
+   "line": 7
+  },
+  {
+   "w": "war,",
+   "start": 30.667,
+   "end": 31.039,
+   "line": 7
+  },
+  {
+   "w": "he",
+   "start": 31.039,
+   "end": 31.208,
+   "line": 7
+  },
+  {
+   "w": "retired...",
+   "start": 31.208,
+   "end": 31.917,
+   "line": 7
+  },
+  {
+   "w": "to",
+   "start": 31.917,
+   "end": 32.086,
+   "line": 7
+  },
+  {
+   "w": "Edinburgh",
+   "start": 32.086,
+   "end": 32.593,
+   "line": 7
+  },
+  {
+   "w": "Zoo.",
+   "start": 32.593,
+   "end": 32.964,
+   "line": 7
+  }
+ ],
+ "title": "Wojtek: The Bear Who Was an Actual WWII Soldier \ud83d\udc3b"
+}

@@ -1,0 +1,19 @@
+{
+  "title": "The Con Man Who Sold the Eiffel Tower 🗼",
+  "voice": "am_michael",
+  "speed": 1.12,
+  "kits": ["art_paper.js"],
+  "hook": ["HE SOLD THE", "EIFFEL TOWER"],
+  "lines": [
+    {"scene": "hook",    "text": "In 1925, a con man sold the Eiffel Tower."},
+    {"scene": "paper",   "text": "Victor Lustig read that the tower cost a fortune to maintain."},
+    {"scene": "meeting", "text": "So he posed as a government official, and called a secret meeting with scrap metal dealers."},
+    {"scene": "scrap",   "text": "He told them Paris was tearing the tower down... and selling it for scrap."},
+    {"scene": "bribe",   "text": "One dealer, André Poisson, wanted it so badly, he even paid Lustig a bribe."},
+    {"scene": "flee",    "text": "Lustig took the money... and fled to Austria."},
+    {"scene": "shame",   "text": "Poisson was too embarrassed to tell the police."},
+    {"scene": "again",   "text": "So Lustig came back... and tried to sell it again."},
+    {"scene": "escape",  "text": "This time the police were tipped off. He escaped anyway."},
+    {"scene": "end",     "text": "And that's the man who sold the Eiffel Tower."}
+  ]
+}
