@@ -1,0 +1,17 @@
+{
+ "n": {"voice": "am_liam", "speed": 0.93},
+ "noah": {"voice": "am_liam", "speed": 0.93},
+ "walt": {"voice": "am_fenrir", "speed": 0.86},
+ "dina": {"voice": "af_nicole", "speed": 0.95},
+ "tess": {"voice": "af_nova", "speed": 1.02},
+ "briggs": {"voice": "am_eric", "speed": 0.9},
+ "sloane": {"voice": "bm_george", "speed": 0.9},
+ "mari": {"voice": "af_heart", "speed": 0.88},
+ "daniel": {"voice": "am_michael", "speed": 0.95},
+ "lena": {"voice": "af_sarah", "speed": 0.95},
+ "marcus": {"voice": "am_adam", "speed": 0.9},
+ "rafael": {"voice": "am_echo", "speed": 0.95},
+ "waitress": {"voice": "af_river", "speed": 1.0},
+ "kid": {"voice": "af_sky", "speed": 1.05},
+ "josie": {"voice": "af_sky", "speed": 1.0}
+}

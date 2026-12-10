@@ -6,6 +6,17 @@ from kokoro_onnx import Kokoro
 
 ep = sys.argv[1]
 spec = json.load(open(f"{ep}/script.json"))
+import os
+GV = json.load(open("rc/voices.json")) if os.path.exists("rc/voices.json") else {}
+spec["voices"] = {**GV, **spec.get("voices", {})}
+# a line that starts a new page needs a beat of silence before it for the ink wipe
+_panel = -1
+for _ln in spec["lines"]:
+    _sh = _ln.get("shot", "same")
+    if _sh != "same" or _panel < 0:
+        _panel += 1
+        if _panel > 0 and _panel % 4 == 0: _ln["pause"] = max(_ln.get("pause", 0), 0.85)
+
 k = Kokoro("models/kokoro-v1.0.onnx", "models/voices-v1.0.bin")
 LEAD, TAIL, GAP, sr = spec.get("lead", 0.6), spec.get("tail", 2.8), 0.16, 24000
 
@@ -24,7 +35,7 @@ for i, ln in enumerate(spec["lines"]):
     v = spec["voices"][ln["who"]]
     if ln.get("pause"):
         chunks.append(np.zeros(int(ln["pause"] * sr), dtype=np.float32)); t += ln["pause"]
-    a, _ = k.create(ln.get("say", ln["text"]), voice=v["voice"], speed=v.get("speed", 1.0), lang="en-gb" if v["voice"].startswith("b") else "en-us")
+    a, _ = k.create(ln.get("say", ln["text"]), voice=v["voice"], speed=ln.get("speed", v.get("speed", 1.0)), lang="en-gb" if v["voice"].startswith("b") else "en-us")
     a = trim(a.astype(np.float32), sr)
     if v.get("gain"): a = a * v["gain"]
     dur = len(a) / sr

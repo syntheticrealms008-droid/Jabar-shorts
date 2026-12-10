@@ -16,7 +16,8 @@ page.on('console', m => { if (m.type() === 'error') errors.push(m.text()); });
 await page.goto('file://' + path.resolve('rc/stage.html'));
 await page.addScriptTag({ path: path.resolve('rc/engine.js') });
 await page.addScriptTag({ path: path.resolve('rc/art.js') });
-await page.addScriptTag({ path: path.join(dir, 'scenes.js') });
+if (fs.existsSync(path.join(dir, 'scenes.js'))) await page.addScriptTag({ path: path.join(dir, 'scenes.js') });
+else { for (const f of ['people.js', 'art2.js', 'shorts.js']) await page.addScriptTag({ path: path.resolve('rc', f) }); }
 await page.evaluate(async () => { for (const f of ['40px Bang', '700 40px Comic', 'italic 700 40px Comic', '400 40px Comic']) await document.fonts.load(f); });
 const info = await page.evaluate(([s, t]) => window.RC.init(s, t, window.RC.build), [spec, tl]);
 fs.writeFileSync(path.join(dir, 'events.json'), JSON.stringify(info.events));

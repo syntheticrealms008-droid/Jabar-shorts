@@ -61,6 +61,22 @@ for e in ev:
         for i, m in enumerate([86, 90, 93, 98, 102, 105, 110, 114]): add(fxr, bell(hz(m), 0.14, 2.4, 2.6), tm + i * 0.07)
         add(fxr, bell(hz(62), 0.25, 1.4, 3.0), tm); n = int(0.9 * SR); add(fx, norm(noise_f(n, 3000, 9000)) * np.linspace(0, 1, n) ** 2 * np.exp(-np.linspace(0, 1, n) * 1.5) * 0.25, tm - 0.5)
     elif e["type"] == "clink": add(fxr, bell(hz(100), 0.3, 5.0, 1.6), tm); add(fxr, bell(hz(107.1), 0.2, 6.0, 1.4), tm + 0.01)
+    elif e["type"] == "lullaby":                    # the "wash song": a music-box tune that returns in every episode
+        tune = [74, 78, 81, 78, 76, 73, 74, None]
+        for rep in range(3):
+            for j, m in enumerate(tune):
+                if m is not None: add(fxr, bell(hz(m), 0.17 * (0.85 ** rep), 3.0, 2.6), tm + (rep * len(tune) + j) * 0.78)
+    elif e["type"] == "rewind":                     # tape-rewind: falling whine, hiss and accelerating clicks that stop on a hard tick
+        n = int(1.5 * SR); u = np.linspace(0, 1, n); f = 2200 * np.exp(-u * 2.6) + 180; ph = 2 * np.pi * np.cumsum(f) / SR
+        add(fx, np.sin(ph) * 0.22 * np.sin(np.pi * u) ** 0.6 + norm(noise_f(n, 900, 7000)) * 0.12 * (1 - u * 0.6), tm - 0.05)
+        ck = 0.0
+        for k in range(18):
+            ck += 0.12 * (1 - k / 22); nn = int(0.012 * SR); add(fx, noise_f(nn, 1500, 6000) * np.exp(-np.arange(nn) / SR * 200) * 2.2, tm + 0.05 + ck)
+    elif e["type"] == "flip":                       # paper flip
+        nn = int(0.22 * SR); add(fx, noise_f(nn, 1500, 8000) * np.sin(np.linspace(0, np.pi, nn)) * 0.9, tm); add(fx, thump(180, 0.12, 0.35), tm + 0.2)
+    elif e["type"] == "stinger":                    # the reveal: sub boom, dark bell cluster, bright shimmer
+        add(fx, thump(36, 1.8, 1.3), tm); add(fxr, bell(hz(62), 0.3, 1.0, 3.5), tm); add(fxr, bell(hz(68), 0.22, 1.0, 3.5), tm + 0.01); add(fxr, bell(hz(74), 0.12, 1.2, 3.0), tm + 0.02)
+        nn = int(1.0 * SR); add(fx, norm(noise_f(nn, 2500, 9000)) * np.linspace(0, 1, nn) ** 2.5 * 0.3, tm - 0.9)
     elif e["type"] == "logo": add(fx, thump(40, 1.6, 1.1), tm); add(fxr, bell(hz(62), 0.35, 0.9, 3.5), tm); add(fxr, bell(hz(69), 0.2, 0.9, 3.5), tm + 0.02)
 meta = [e for e in ev if e["type"] == "meta"]
 for b in (meta[0]["beats"] if meta else []):
@@ -73,10 +89,12 @@ def pad(f, length, att=2.0, rel=2.5):
     n = int((length + rel) * SR); tm = tt(n); s = np.zeros(n)
     for dt in (-0.005, 0.0, 0.005): s += np.sin(2 * np.pi * f * (1 + dt) * tm) + 0.3 * np.sin(2 * np.pi * 2 * f * (1 + dt) * tm + 0.6)
     return s * np.minimum(1, tm / att) * np.where(tm < length, 1, np.exp(-(tm - length) * 3 / rel)) / 3.5
-for tm, notes in [(0, [38, 45, 53]), (7.5, [36, 43, 51]), (15, [34, 41, 49]), (22, [38, 45, 52])]:
-    for m in notes: add(mus, pad(hz(m), 8.0), tm, 0.5)
-for tm, m in [(5.0, 62), (6.6, 65), (9.6, 57), (11.0, 62), (17.9, 65), (19.6, 60), (23.1, 62), (25.0, 58), (26.2, 57)]: add(mus, bell(hz(m), 0.28, 1.5, 3.2), tm)
-mus = reverb(mus, 3.0, 0.5) * 0.55
+chords = [[38, 45, 53], [36, 43, 51], [34, 41, 49], [38, 45, 52]]
+for k, tm in enumerate(range(0, int(dur), 8)):
+    for m in chords[k % 4]: add(mus, pad(hz(m), 8.0), tm, 0.5)
+bn = [62, 65, 57, 62, 65, 60, 58]
+for k, tm in enumerate(np.arange(1.2, dur - 2.5, 5.3)): add(mus, bell(hz(bn[k % len(bn)]), 0.28, 1.5, 3.2), tm)
+mus = reverb(mus, 3.0, 0.5) * 0.30
 fxs = reverb(fx, 1.2, 0.2); fxs += reverb(fxr, 2.4, 0.5)
 bed = np.stack([rain, rain], 1) * 1.0 + np.stack([hum, hum], 1) * 1.0
 sf.write(f"{ep}/music.wav", (mus + bed).astype(np.float32), SR); sf.write(f"{ep}/sfx.wav", fxs.astype(np.float32), SR)

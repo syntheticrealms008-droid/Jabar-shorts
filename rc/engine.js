@@ -90,7 +90,7 @@ function drawGhost(P, boil) { if (P.ghost === false || P.border === false) retur
 // ------------------------------------------------------------------ lettering
 const FONT = (size, w = 700) => `${w} ${size}px Comic`;
 function layoutWords(words, maxW, size) { X.font = FONT(size); const sp = X.measureText(' ').width, lines = [[]]; let cx = 0; words.forEach((w, i) => { const ww = X.measureText(w.w).width; if (cx + ww > maxW && lines[lines.length - 1].length) { lines.push([]); cx = 0; } lines[lines.length - 1].push({ i, x: cx, w: ww }); cx += ww + sp; }); return lines; }
-function prepLetters() { for (const l of S.letters) { if (l.type === 'cap' || l.type === 'bub') { const ln = S.tl.lines[l.line]; l.words = S.tl.words.filter(w => w.line === l.line); l.t0 = l.t0 != null ? l.t0 : ln.start - 0.12; l.t1 = l.t1 != null ? l.t1 : ln.end + 0.55; l.size = l.size || 40; l.lay = layoutWords(l.words, (l.w || 520) - 44, l.size); l.lh = l.size * 1.3; l.h = l.lay.length * l.lh + 30; if (l.type === 'bub') { let mx = 0; l.lay.forEach(r => { const e = r[r.length - 1]; mx = Math.max(mx, e.x + e.w); }); l.tw = mx; } } } }
+function prepLetters() { for (const l of S.letters) { if (l.type === 'cap' || l.type === 'bub') { const ln = S.tl.lines[l.line]; l.words = S.tl.words.filter(w => w.line === l.line); l.t0 = l.t0 != null ? l.t0 : ln.start - 0.12; l.t1 = l.t1 != null ? l.t1 : ln.end + 0.55; l.size = l.size || 40; l.lay = layoutWords(l.words, (l.w || 520) - 44, l.size); l.lh = l.size * 1.3; l.h = l.lay.length * l.lh + 30; if (l.yb != null) l.y = l.yb - l.h; if (l.type === 'bub') { let mx = 0; l.lay.forEach(r => { const e = r[r.length - 1]; mx = Math.max(mx, e.x + e.w); }); l.tw = mx; } } } }
 function drawLetter(l, t, boil) {
   if (t < l.t0 || t > l.t1 + 0.3) return;
   const inU = easeBack((t - l.t0) / 0.28, 2.0), outU = clamp((t - l.t1) / 0.25), k = inU * (1 - outU); if (k <= 0.01) return;
@@ -101,13 +101,13 @@ function drawLetter(l, t, boil) {
     l.lay.forEach((row, ri) => row.forEach(it => { const w = l.words[it.i]; if (t < w.start - 0.02) return; const act = t < w.end + 0.1; const up = clamp((t - w.start) / 0.12); X.fillStyle = act ? '#c4151c' : INK; X.fillText(w.w, 22 + it.x, 24 + l.size * 0.95 + ri * l.lh - (1 - up) * 8); }));
     X.restore();
   } else if (l.type === 'bub') {
-    const bw = l.tw + 70, bh = l.lay.length * l.lh + 44, bx = l.x, by = l.y; X.save(); X.translate(bx, by); X.rotate((l.rot || 0) + Math.sin(t * 7) * 0.006); X.scale(k, k);
+    const bw = l.tw * 1.3 + 100, bh = l.lay.length * l.lh + 70, bx = l.x, by = l.y; X.save(); X.translate(bx, by); X.rotate((l.rot || 0) + Math.sin(t * 7) * 0.006); X.scale(k, k);
     const tail = l.tail || [0, bh * 0.9 + 60]; const dark = l.dark;
     const draw = (fill, lw, st) => { X.beginPath(); X.ellipse(0, 0, bw / 2, bh / 2, 0, 0, TAU); X.moveTo(-bw * 0.12, bh * 0.36); X.lineTo(tail[0], tail[1]); X.lineTo(bw * 0.08, bh * 0.42); X.closePath(); X.fillStyle = fill; X.fill(); X.lineWidth = lw; X.strokeStyle = st; X.lineJoin = 'round'; X.stroke(); };
     X.translate(7, 8); draw('rgba(0,0,0,.5)', 0, 'rgba(0,0,0,0)'); X.translate(-7, -8); draw(dark ? '#181a22' : '#fbf7ee', 7, INK);
     X.beginPath(); X.ellipse(0, 0, bw / 2 - 3.5, bh / 2 - 3.5, 0, 0, TAU); X.fillStyle = dark ? '#181a22' : '#fbf7ee'; X.fill();
     X.font = FONT(l.size, 700); X.textBaseline = 'alphabetic';
-    l.lay.forEach((row, ri) => row.forEach(it => { const w = l.words[it.i]; if (t < w.start - 0.02) return; X.fillStyle = dark ? (t < w.end + 0.1 ? '#ffd84a' : '#f4ead6') : (t < w.end + 0.1 ? '#c4151c' : INK); X.fillText(w.w, -l.tw / 2 + it.x, -bh / 2 + 22 + l.size * 0.95 + ri * l.lh); }));
+    l.lay.forEach((row, ri) => row.forEach(it => { const w = l.words[it.i]; if (t < w.start - 0.02) return; X.fillStyle = dark ? (t < w.end + 0.1 ? '#ffd84a' : '#f4ead6') : (t < w.end + 0.1 ? '#c4151c' : INK); X.fillText(w.w, -l.tw / 2 + it.x, -(l.lay.length * l.lh) / 2 + l.size * 0.85 + ri * l.lh); }));
     X.restore();
   } else if (l.type === 'sfx') {
     const lt = t - l.t0; X.save(); X.translate(l.x, l.y); X.rotate(l.rot || 0); const pulse = 1 + (l.pulse ? Math.sin(lt * l.pulse * TAU) * 0.06 : 0); X.scale(k * pulse * (l.sc || 1), k * pulse * (l.sc || 1));
@@ -122,7 +122,7 @@ function drawRings(t, pg) { for (const r of S.rings) { if (r.page != null && r.p
 // ------------------------------------------------------------------ frame
 function pageAt(t) { let i = 0; S.pages.forEach((p, k) => { if (t >= p.t0) i = k; }); return i; }
 function inkWipe(t) { // black ink sweeps down to cover, then drains away on the new page
-  for (let k = 1; k < S.pages.length; k++) { const t0 = S.pages[k].t0, d = 0.3, u = (t - (t0 - d)) / (2 * d); if (u < 0 || u > 1) continue; const down = u < 0.5; const p = down ? easeIO(u * 2) : easeIO((u - 0.5) * 2);
+  for (let k = 1; k < S.pages.length; k++) { if (S.pages[k].wipe === false) continue; const t0 = S.pages[k].t0, d = 0.3, u = (t - (t0 - d)) / (2 * d); if (u < 0 || u > 1) continue; const down = u < 0.5; const p = down ? easeIO(u * 2) : easeIO((u - 0.5) * 2);
     X.save(); X.fillStyle = '#04040a'; X.beginPath(); const y0 = down ? 0 : p * (H + 120) - 60, y1 = down ? p * (H + 120) - 60 : H + 60; X.moveTo(-10, y0 + (down ? -80 : 0));
     for (let i = 0; i <= 36; i++) { const x = i / 36 * (W + 20) - 10, dr = (noise(i * 0.7 + k * 5) * 90 + Math.sin(i * 1.7 + k) * 25); if (down) X.lineTo(x, y1 + dr * p); else X.lineTo(x, y0 + dr * (1 - p)); }
     if (down) { X.lineTo(W + 10, -80); X.lineTo(-10, -80); } else { X.lineTo(W + 10, H + 80); X.lineTo(-10, H + 80); }
@@ -154,10 +154,10 @@ function render(t) {
 function init(spec, tl, build) {
   grain = makeGrain(); S = { spec, tl, pages: [], panels: [], letters: [], cams: [], shakes: [], flashes: [], glitches: [], rings: [], beats: [], events: [] };
   const lineOf = id => tl.lines.find(l => l.id === id), lineIdx = id => tl.lines.findIndex(l => l.id === id);
-  const api = { L, S, tl, line: lineOf, idx: lineIdx, word: (id, k) => tl.words.filter(w => w.line === lineIdx(id))[k], ev: (t, type, extra) => S.events.push({ t, type, ...extra }) };
+  const api = { L, S, tl, spec, line: lineOf, idx: lineIdx, word: (id, k) => tl.words.filter(w => w.line === lineIdx(id))[k], ev: (t, type, extra) => S.events.push({ t, type, ...extra }) };
   build(api); prepLetters(); S.panels.sort((a, b) => a.enter - b.enter);
   for (const P of S.panels) api.ev(P.enter, P.kind === 'cut' ? 'cut' : 'slam', { big: !!P.big });
-  for (let k = 1; k < S.pages.length; k++) api.ev(S.pages[k].t0 - 0.3, 'whoosh');
+  for (let k = 1; k < S.pages.length; k++) if (S.pages[k].wipe !== false) api.ev(S.pages[k].t0 - 0.3, 'whoosh');
   S.events.sort((a, b) => a.t - b.t);
   return { events: S.events, duration: tl.duration };
 }
